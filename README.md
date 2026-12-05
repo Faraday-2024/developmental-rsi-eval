@@ -15,6 +15,7 @@ EXP-001 固定 Qwen2.5 1.5B/7B 权重，在 GSM8K 和 ARC-Challenge 上评估答
 - [无 GPU 阶段推进记录](docs/no_gpu_work.md) · [设计灵敏度表](docs/power_sensitivity.md)
 - [来源与许可证审计](docs/source_audit.md) · [实验账本](EXPERIMENTS.md) · [实际执行报告](reports/EXP-001.md)
 - [每次实验的审查与审批规则](docs/experiment_review_policy.md)
+- [EXP-001～007 逐项相关工作检索与方案修订（2026-12-05）](docs/related_work/experiment_literature_review_2026-12-05.md)：28 项论文/工具来源、21 个官方仓库记录；候选方案仍需修订和审批。
 
 ## 先用 CPU 核对交付物
 

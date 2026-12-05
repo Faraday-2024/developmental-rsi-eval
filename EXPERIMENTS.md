@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## Per-experiment literature/design review (2026-12-05)
+
+Researcher requested a separate related-work search for every experiment. Completed a targeted primary-source review for EXP-001 through EXP-007, plus scoring/EXP-001R and a future VLM route: 28 paper/tool sources and 21 official repository README/HEAD records. See docs/related_work/experiment_literature_review_2026-12-05.md. Candidate design disposition: REVISE; novelty not established. Literature review only; no model calls, training, benchmark downloads, scoring changes or new experiment approvals. Frozen EXP-001 and CPU audit evidence remain unchanged; independent scientific validation PENDING.
+
 ## EXP-001 (2026-12-05)
 - Questions: RQ1-RQ4; fixed-model correctness prediction, not recursive self-improvement.
 - Null: explicit self-prediction adds no reliable information beyond baselines/difficulty.

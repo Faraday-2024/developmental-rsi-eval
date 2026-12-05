@@ -21,6 +21,8 @@
    必须在审查和审批的明确范围内进行。
 9. 报告区分工程通过、真实执行和科学证据。负结果和证据不足均可接受。
 10. 用户在当前对话中的后续明确指示优先；范围变化应留痕。
+11. 用户另要求“每个实验都要搜”相关工作。每项新实验或实质修订先单独检索原始论文和官方实现，记录检索日期/问题、最近似设计、正反证据、条件差异、可复用版本及未核实部分，并将发现落实到具体对照、评分与预算；不能只引用一篇综述覆盖全部实验。定向检索不等于创新性确认或实验批准。
+
 当前审查：docs/reviews/EXP-001-v3-preflight-review.md，REVISE，禁止正式执行。
 
 Current update 2026-12-05: v4 self-review PASS; researcher approval remains pending. See docs/reviews/EXP-001-v4-review.json. Historical v3 REVISE findings are retained and closed only by the v4 evidence.

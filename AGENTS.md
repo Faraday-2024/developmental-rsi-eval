@@ -21,6 +21,21 @@ See docs/reviews/EXP-001-v4-review.json and docs/reviews/EXP-001-v4-remediation-
 Legacy v3 is superseded. A PASS review alone never authorizes real-model execution.
 This policy records the researcher's 2026-12-05 instruction; later explicit user instructions take precedence.
 
+## Per-experiment literature review required by the researcher (2026-12-05)
+
+The researcher explicitly requires a separate related-work search for EVERY experiment.
+Before submitting each new or materially revised experiment for approval:
+
+- Search current primary papers and official implementations for that experiment's exact question.
+- Record queries/date, closest prior experiments, positive and negative evidence, and differences in training, feedback, memory, information access and compute.
+- State the proposed additional question without claiming novelty from a targeted search alone.
+- Record official assets, pinned revisions, access/read depth, license uncertainties and reuse limits; never label a README inspection as reproduction.
+- Integrate relevant controls, independent scoring, leakage prevention and cumulative compute into the concrete design and self-review.
+- Preserve frozen runs and protocols; new literature does not authorize new execution or retrospective tuning on held-out results.
+
+Initial per-experiment review: docs/related_work/experiment_literature_review_2026-12-05.md.
+This targeted search is not a complete systematic review. Candidate plans remain REVISE and independent EXP-001 validation remains PENDING.
+
 ## Git identity required by the researcher (2026-12-05)
 
 Latest authorization/status: researcher approved the bounded CPU self-audit and explicitly deferred independent confirmation. EXP001-CPU-AUDIT-v1 completed with 567 rule-assisted self-audit cases and a conditional partial-label-change sensitivity analysis; independent/scientific validation remains PENDING. No new model experiment is authorized. Preserve original v4 and frozen audit sources; see reports/EXP001-CPU-AUDIT-v1.md.

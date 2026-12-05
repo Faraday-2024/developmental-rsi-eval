@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "逐项定向检索，不是穷尽性系统综述；论文/工具记录共 28 项，其中 P26 是官方工具文档。",
+  "execution": "No new model calls, training, upstream execution or benchmark downloads.",
+  "experiment_coverage": {
+    "EXP-001": [
+      "P01",
+      "P02",
+      "P03",
+      "P04"
+    ],
+    "EXP-002": [
+      "P05",
+      "P06",
+      "P07",
+      "P08"
+    ],
+    "EXP-003": [
+      "P03",
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P24"
+    ],
+    "EXP-004": [
+      "P08",
+      "P13",
+      "P14",
+      "P15",
+      "P16",
+      "P17",
+      "P23"
+    ],
+    "EXP-005": [
+      "P13",
+      "P18",
+      "P19",
+      "P20",
+      "P21",
+      "P23"
+    ],
+    "EXP-006": [
+      "P01",
+      "P03",
+      "P04",
+      "P12",
+      "P22",
+      "P25"
+    ],
+    "EXP-007": [
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P17",
+      "P22",
+      "P24"
+    ],
+    "EXP-001-AUDIT": [
+      "P26"
+    ],
+    "EXP-001R": [
+      "P25"
+    ],
+    "FUTURE-VLM": [
+      "P27",
+      "P28"
+    ]
+  },
+  "sources": [
+    {
+      "id": "P01",
+      "title": "Language Models (Mostly) Know What They Know",
+      "year": 2022,
+      "publication": "arXiv",
+      "primary_url": "https://arxiv.org/abs/2207.05221",
+      "experiments": [
+        "EXP-001",
+        "EXP-006"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P02",
+      "title": "Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback",
+      "year": 2023,
+      "publication": "EMNLP",
+      "primary_url": "https://aclanthology.org/2023.emnlp-main.330/",
+      "experiments": [
+        "EXP-001"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P03",
+      "title": "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs",
+      "year": 2024,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2306.13063",
+      "experiments": [
+        "EXP-001",
+        "EXP-003",
+        "EXP-006"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/MiaoXiong2320/llm-uncertainty"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P04",
+      "title": "Evaluating and Improving LLM Self-Modeling",
+      "year": 2026,
+      "publication": "EMNLP",
+      "primary_url": "https://aclanthology.org/2026.emnlp-main.522/",
+      "experiments": [
+        "EXP-001",
+        "EXP-006",
+        "EXP-007"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；官方仓库 README/版本，原准备阶段另读过配置与依赖",
+      "official_asset_urls": [
+        "https://github.com/safety-research/self-modeling-eval"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P05",
+      "title": "ProcessBench: Identifying Process Errors in Mathematical Reasoning",
+      "year": 2025,
+      "publication": "ACL",
+      "primary_url": "https://aclanthology.org/2025.acl-long.50/",
+      "experiments": [
+        "EXP-002",
+        "EXP-007"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；论文 PDF 搜索摘录与作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/QwenLM/ProcessBench"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P06",
+      "title": "CriticBench: Benchmarking LLMs for Critique-Correct Reasoning",
+      "year": 2024,
+      "publication": "Findings of ACL",
+      "primary_url": "https://aclanthology.org/2024.findings-acl.91/",
+      "experiments": [
+        "EXP-002",
+        "EXP-007"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；论文 PDF 代码链接与作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/CriticBench/CriticBench"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P07",
+      "title": "CriticEval: Evaluating Large Language Model as Critic",
+      "year": 2024,
+      "publication": "NeurIPS",
+      "primary_url": "https://arxiv.org/abs/2402.13764",
+      "experiments": [
+        "EXP-002",
+        "EXP-007"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；会议 PDF 代码链接与官方仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/open-compass/CriticEval"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P08",
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "year": 2024,
+      "publication": "ICLR",
+      "primary_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html",
+      "experiments": [
+        "EXP-002",
+        "EXP-004"
+      ],
+      "read_scope": "会议原始摘要；未核实官方代码入口",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P09",
+      "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "year": 2023,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2302.09664",
+      "experiments": [
+        "EXP-003"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；旧作者仓库 README/版本（README 声明弃用）",
+      "official_asset_urls": [
+        "https://github.com/lorenzkuhn/semantic_uncertainty"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P10",
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "year": 2024,
+      "publication": "Nature",
+      "primary_url": "https://www.nature.com/articles/s41586-024-07421-0",
+      "experiments": [
+        "EXP-003"
+      ],
+      "read_scope": "出版方搜索条目的摘要/代码声明及作者仓库 README/版本；出版方 HTML/PDF 直开失败，未全文复核",
+      "official_asset_urls": [
+        "https://github.com/jlko/semantic_uncertainty"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P11",
+      "title": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+      "year": 2025,
+      "publication": "NeurIPS",
+      "primary_url": "https://arxiv.org/abs/2506.09038",
+      "experiments": [
+        "EXP-003"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；官方仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/facebookresearch/AbstentionBench"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P12",
+      "title": "Selective Question Answering under Domain Shift",
+      "year": 2020,
+      "publication": "ACL",
+      "primary_url": "https://aclanthology.org/2020.acl-main.503/",
+      "experiments": [
+        "EXP-003",
+        "EXP-006"
+      ],
+      "read_scope": "原始会议摘要；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/amitakamath/calibrated-qa"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P13",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "year": 2023,
+      "publication": "NeurIPS",
+      "primary_url": "https://arxiv.org/abs/2303.17651",
+      "experiments": [
+        "EXP-004",
+        "EXP-005"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/madaan/self-refine"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P14",
+      "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+      "year": 2024,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2305.11738",
+      "experiments": [
+        "EXP-004"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；官方 CRITIC 子目录 README/父仓库版本",
+      "official_asset_urls": [
+        "https://github.com/microsoft/ProphetNet/tree/master/CRITIC"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P15",
+      "title": "Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts",
+      "year": 2024,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2305.13300",
+      "experiments": [
+        "EXP-004"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者代码/ConflictQA README/版本",
+      "official_asset_urls": [
+        "https://github.com/OSU-NLP-Group/LLM-Knowledge-Conflict"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P16",
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "year": 2024,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2310.13548",
+      "experiments": [
+        "EXP-004"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；未核实官方代码入口",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P17",
+      "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+      "year": 2024,
+      "publication": "TACL",
+      "primary_url": "https://arxiv.org/abs/2406.01297",
+      "experiments": [
+        "EXP-004",
+        "EXP-007"
+      ],
+      "read_scope": "原始综述摘要/研究问题分类；不以综述替代具体实验论文",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P18",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "year": 2023,
+      "publication": "NeurIPS",
+      "primary_url": "https://arxiv.org/abs/2303.11366",
+      "experiments": [
+        "EXP-005"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/noahshinn/reflexion"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P19",
+      "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+      "year": 2024,
+      "publication": "ACL",
+      "primary_url": "https://aclanthology.org/2024.acl-long.747/",
+      "experiments": [
+        "EXP-005"
+      ],
+      "read_scope": "原始论文摘要；LoCoMo 官方 README/版本",
+      "official_asset_urls": [
+        "https://github.com/snap-research/locomo"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P20",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "year": 2025,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2410.10813",
+      "experiments": [
+        "EXP-005"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；官方 README/版本及 cleaned 数据更新说明",
+      "official_asset_urls": [
+        "https://github.com/xiaowu0162/LongMemEval"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P21",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "year": 2026,
+      "publication": "arXiv; Work in Progress",
+      "primary_url": "https://arxiv.org/abs/2605.12493",
+      "experiments": [
+        "EXP-005"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者项目页和官方仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/xiaowu0162/LongMemEval-V2"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P22",
+      "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection",
+      "year": 2025,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2410.13787",
+      "experiments": [
+        "EXP-006",
+        "EXP-007"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/felixbinder/introspection_self_prediction"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P23",
+      "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+      "year": 2025,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2409.12917",
+      "experiments": [
+        "EXP-004",
+        "EXP-005"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；本次未核实官方训练实现，第三方 SCoRe 复现不算官方资产",
+      "official_asset_urls": [],
+      "reproduced": false
+    },
+    {
+      "id": "P24",
+      "title": "Causal Evidence that Language Models use Confidence to Drive Behavior",
+      "year": 2026,
+      "publication": "Nature Machine Intelligence",
+      "primary_url": "https://arxiv.org/abs/2603.22161v3",
+      "experiments": [
+        "EXP-003",
+        "EXP-007"
+      ],
+      "read_scope": "arXiv HTML 摘要与模型、阶段、activation steering、代码可用性等相关方法段；出版方论文记录/摘要搜索结果；OSF 内容未成功打开",
+      "official_asset_urls": [
+        "https://osf.io/resw4/"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P25",
+      "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+      "year": 2025,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2410.05229",
+      "experiments": [
+        "EXP-001R",
+        "EXP-006"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；Apple 官方仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/apple/ml-gsm-symbolic"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P26",
+      "title": "Math-Verify",
+      "year": 2026,
+      "publication": "官方工具文档，年份为本次查阅年份",
+      "primary_url": "https://github.com/huggingface/Math-Verify",
+      "experiments": [
+        "EXP-001-AUDIT"
+      ],
+      "read_scope": "官方 README/版本；未安装、未检验其评分准确性",
+      "official_asset_urls": [
+        "https://github.com/huggingface/Math-Verify"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P27",
+      "title": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+      "year": 2020,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/1910.01442",
+      "experiments": [
+        "FUTURE-VLM"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "official_asset_urls": [
+        "https://github.com/chuangg/CLEVRER"
+      ],
+      "reproduced": false
+    },
+    {
+      "id": "P28",
+      "title": "PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+      "year": 2025,
+      "publication": "ICLR",
+      "primary_url": "https://arxiv.org/abs/2501.16411",
+      "experiments": [
+        "FUTURE-VLM"
+      ],
+      "read_scope": "原始摘要/论文元数据；未逐页复核全文；官方项目页与机构仓库 README/版本（数据链接需进一步核对）",
+      "official_asset_urls": [
+        "https://github.com/physical-superintelligence-lab/PhysBench"
+      ],
+      "reproduced": false
+    }
+  ],
+  "exclusions": [
+    "第三方 SCoRe 复现未作为官方实现",
+    "新闻、非作者解读和论文清单不作为实验结论证据",
+    "搜索到的题名与 arXiv 编号不符的候选已排除"
+  ],
+  "limitations": [
+    "多数来源仅查阅原始摘要及官方说明；不是全文系统综述或复现报告",
+    "P10 出版方正文直开失败，P24 OSF 资产内容未成功打开",
+    "仓库许可证检测不代表数据、模型或 API 使用许可",
+    "文献检索不授予实验执行批准，也不确认创新性"
+  ]
+}
