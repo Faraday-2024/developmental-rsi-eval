@@ -21,6 +21,11 @@ jobs:
       - run: python scripts/power_sensitivity.py
       - run: python scripts/verify_formal_result.py
       - run: python scripts/reproduce_cpu_audit.py --integrity-only
+      - name: Reconstruct bounded RSI feasibility evidence without inference
+        run: |
+          python scripts/verify_rsi_runtime_sources.py
+          python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1
+          python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1b
   cpu-tests:
     runs-on: ubuntu-22.04
     timeout-minutes: 20

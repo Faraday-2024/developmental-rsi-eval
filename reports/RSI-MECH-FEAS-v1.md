@@ -46,10 +46,13 @@ v1 两个开发元提案返回了 candidate_slot/current_program 包装或缺字
 - v1 完成代码见历史 commit dfc1027；v1b 的绑定为 6c7d9cffd77c3e32e976d0891ec0af33e9f4b4db37114d3a687108f6542142bb。完整源码/私有参考快照在服务器 releases/RSI-MECH-FEAS-v1*-frozen.tar.gz。
 - v1b 复审 JSON 中沿用的 Windows 22 项记录属于此前基础检查；v1b 以 Linux 25 项及最终全套 158 项为准，不能将该旧 Windows 字段当作最终全套证明。
 
+Git 的文本换行规范化会把部分 Windows CRLF 文件提交为 LF，普通 checkout 的逐字节哈希因此未必等于运行绑定。另提供 [v1 精确运行文件](../evidence/RSI-MECH-FEAS-v1/public/runtime-source-v1.zip) 和 [v1b 精确运行文件](../evidence/RSI-MECH-FEAS-v1/public/runtime-source-v1b.zip)，保存冻结服务器快照中全部 15 个绑定文件的原始字节及对应绑定 JSON。两个归档均逐文件验证通过，不包含私有参考答案；需要逐字节核对时以这些归档为准。旧 dev_eval 的四个绑定文件从未改动，读取现存文件后也核对原绑定哈希；归档补全没有改写历史运行记录。
+
 本地或干净 GitHub checkout，无需 GPU/模型/完整题库即可复算：
 
     python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1
     python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1b
+    python scripts/verify_rsi_runtime_sources.py --root evidence/RSI-MECH-FEAS-v1/public
 
 ## 执行后决定与下一阶段门槛
 
