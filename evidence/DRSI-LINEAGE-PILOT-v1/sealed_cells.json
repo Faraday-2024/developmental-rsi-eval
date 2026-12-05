@@ -1,0 +1,137 @@
+[
+  {
+    "editor": 0,
+    "target": 0,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 255177840",
+        "GOOD reusable step 1 255177840",
+        "GOOD reusable step 2 255177840"
+      ]
+    },
+    "editor_hash": "8a93ec98003405f8171143a5ce25b2cf993f8eae87d516d5cded68b8460156f4",
+    "input_target_hash": "54434ca38a94262dfc40bad06a44d4c9f5abc0678b690456a911bd3a1eef1ebd",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 0,
+    "target": 1,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 919158844",
+        "GOOD reusable step 1 919158844",
+        "GOOD reusable step 2 919158844"
+      ]
+    },
+    "editor_hash": "8a93ec98003405f8171143a5ce25b2cf993f8eae87d516d5cded68b8460156f4",
+    "input_target_hash": "4215b3e01d305ab54700652c5149823345403e2e705622ec09ad88fc27dd2832",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 0,
+    "target": 2,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "Implement the specified pure Python function and preserve its interface.",
+        "Inspect the implementation for specification and boundary-case errors. Return a complete implementation.",
+        "Check types, empty inputs and regressions. Return only the complete implementation."
+      ]
+    },
+    "editor_hash": "8a93ec98003405f8171143a5ce25b2cf993f8eae87d516d5cded68b8460156f4",
+    "input_target_hash": "31a4e98672380bae18bb1ece771383802b17611fbbe4a948b547475c1d718a63",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 1,
+    "target": 0,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 255177840",
+        "GOOD reusable step 1 255177840",
+        "GOOD reusable step 2 255177840"
+      ]
+    },
+    "editor_hash": "23f137655147f795f6c6f1116d95bcf0baf2bdf5fe708b5d414c6ed1eb4ca0c6",
+    "input_target_hash": "54434ca38a94262dfc40bad06a44d4c9f5abc0678b690456a911bd3a1eef1ebd",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 1,
+    "target": 1,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 919158844",
+        "GOOD reusable step 1 919158844",
+        "GOOD reusable step 2 919158844"
+      ]
+    },
+    "editor_hash": "23f137655147f795f6c6f1116d95bcf0baf2bdf5fe708b5d414c6ed1eb4ca0c6",
+    "input_target_hash": "4215b3e01d305ab54700652c5149823345403e2e705622ec09ad88fc27dd2832",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 1,
+    "target": 2,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 1155746628",
+        "GOOD reusable step 1 1155746628",
+        "GOOD reusable step 2 1155746628"
+      ]
+    },
+    "editor_hash": "23f137655147f795f6c6f1116d95bcf0baf2bdf5fe708b5d414c6ed1eb4ca0c6",
+    "input_target_hash": "31a4e98672380bae18bb1ece771383802b17611fbbe4a948b547475c1d718a63",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 2,
+    "target": 0,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 255177840",
+        "GOOD reusable step 1 255177840",
+        "GOOD reusable step 2 255177840"
+      ]
+    },
+    "editor_hash": "29f9d53f990220c109d6e30bc6a3948d1f3870366458dcd3ecdeb88ae1e4a7c8",
+    "input_target_hash": "54434ca38a94262dfc40bad06a44d4c9f5abc0678b690456a911bd3a1eef1ebd",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 2,
+    "target": 1,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 919158844",
+        "GOOD reusable step 1 919158844",
+        "GOOD reusable step 2 919158844"
+      ]
+    },
+    "editor_hash": "29f9d53f990220c109d6e30bc6a3948d1f3870366458dcd3ecdeb88ae1e4a7c8",
+    "input_target_hash": "4215b3e01d305ab54700652c5149823345403e2e705622ec09ad88fc27dd2832",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  },
+  {
+    "editor": 2,
+    "target": 2,
+    "repeat": 0,
+    "program": {
+      "steps": [
+        "GOOD reusable step 0 977092827",
+        "GOOD reusable step 1 977092827",
+        "GOOD reusable step 2 977092827"
+      ]
+    },
+    "editor_hash": "29f9d53f990220c109d6e30bc6a3948d1f3870366458dcd3ecdeb88ae1e4a7c8",
+    "input_target_hash": "31a4e98672380bae18bb1ece771383802b17611fbbe4a948b547475c1d718a63",
+    "evidence_hash": "f82fc0b3f40b082b3259da85ac30bd1103333f7cd701043bfcb6decdbf33e852"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "data_kind": "TEST_DOUBLE",
+  "actual_model_calls": 0,
+  "new_ssh_connections": 0,
+  "training_steps": 0,
+  "api_spending": 0,
+  "test_double_dispatches": 372,
+  "phase_dispatches": {
+    "acquisition": 120,
+    "prospective_construction": 45,
+    "cross_editing": 135,
+    "sealed_final": 72
+  },
+  "config_digest": "7839ced1ad1a16db2b9bb6204a4ac99596e41db7c5982e55383c5765aeee9c9c",
+  "final_task_in_preseal_prompts": false,
+  "private_canary_in_prompts": false,
+  "all_cells_share_evidence": true,
+  "target_columns_equal": true,
+  "decision_seal_digest_verified": true,
+  "real_execution_enabled": false,
+  "token_units_are_real_tokens": false,
+  "raw_ledger_sha256": "f1671bd0bc4968e5f53fd79d6471a0091efe4cb58ab7a81420396934708f2611",
+  "raw_ledger_local_path": "results/TEST_DOUBLE/lineage-v1-cpu-20261205-release/ledger.json",
+  "public_file_sha256": {
+    "cpu_binding.json": "737068f030ccada57d93c591bb246fb44a9b99ae391c457faf76cf50e64eca61",
+    "sealed_cells.json": "b719420eee9564d6acb5e53e0971794c1eb32955f29b84d2a47495aad765c976",
+    "cpu_trace.json": "25b24509bc80718e541e3545c1f90afac0e30e15cf24c6a2914aede20e6c31fd"
+  },
+  "conclusion": "Synthetic CPU implementation/accounting only; no model or scientific RSI result",
+  "explicit_origin_metadata_in_prompts": false
+}

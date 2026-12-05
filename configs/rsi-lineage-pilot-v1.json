@@ -1,0 +1,19 @@
+{
+  "study_id": "DRSI-LINEAGE-PILOT-v1",
+  "purpose": "ENGINEERING_PILOT_NOT_CONFIRMATORY_RSI",
+  "design": {"roots": 2, "probes": 1, "repeats": 1, "development_tasks": 1, "final_tasks": 2},
+  "budget": {
+    "max_calls": 372,
+    "input_tokens_per_call": 3072,
+    "output_tokens_per_call": 512,
+    "max_input_tokens": 1142784,
+    "max_output_tokens": 190464,
+    "wall_seconds": 7200
+  },
+  "api_spending": 0,
+  "training_steps": 0,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "generation": {"max_context_tokens": 4096},
+  "actual_execution_approved": false
+}

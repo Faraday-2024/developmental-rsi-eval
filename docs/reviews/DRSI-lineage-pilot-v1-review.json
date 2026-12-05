@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "study_id": "DRSI-LINEAGE-PILOT-v1",
+  "reviewer_provenance": "Codex self-review; no independent scientific adjudication",
+  "cpu_prototype_status": "PASS_TEST_DOUBLE_ONLY",
+  "real_experiment_admission": "REVISE",
+  "actual_execution_approved": false,
+  "novelty_confirmed": false,
+  "contribution_decision": "Reject generic cross-play or co-adaptation as novelty; retain the prospective conditional prediction for design work only",
+  "N1_disposition_preserved": "STOP",
+  "protocol": "docs/protocol_rsi_lineage_pilot_v1.md",
+  "literature_review": "docs/related_work/lineage_pilot_novelty_review_2026-12-05.md",
+  "cpu_evidence": "evidence/DRSI-LINEAGE-PILOT-v1/cpu_report.json",
+  "resolved_design_findings": [
+    "All editors freeze before construction of any prospective target",
+    "Construction tasks are disjoint from editor acquisition, shared support and final evaluation",
+    "Every column has the same target and all editors see the same retained-assets packet",
+    "No private test fields or final task IDs enter preseal prompts in the TEST_DOUBLE run",
+    "All nine edit decisions seal before any final evaluation",
+    "Editable candidate count, review branch and execution-chain length change actual control flow",
+    "Worst-case graph and dispatch accounting agree at 372, without assuming duplicate calls are free",
+    "Source dependence limits portability, but is not by itself proof of RSI failure"
+  ],
+  "local_validation": {
+    "targeted_windows_cpu": {"passed": 61, "skipped": 2, "skip_reason": "Linux resource-capped execution"},
+    "additional_real_cli_guard_test": {"passed": 1},
+    "final_new_module_windows_tests": {"passed": 15},
+    "full_windows_suite": "Not passed: audit venv lacked torch/matplotlib; initial pyarrow collection error was remedied locally; Windows full run interrupted before completion",
+    "linux_full_suite": "GitHub CPU workflow runs on this delivery; inspect the exact commit's Actions result",
+    "real_model_calls": 0,
+    "test_double_dispatches": 372,
+    "cpu_fingerprint_contract": "35 source files normalized CRLF to LF; CPU replay only, not a REAL runtime binding"
+  },
+  "remaining_real_execution_findings": [
+    {
+      "id": "R1",
+      "severity": "critical",
+      "finding": "No pinned real task manifest, canonical checks, negative controls or exclusion of all previously seen tasks has been prepared for this revision",
+      "required_resolution": "Freeze and validate the ten-role data split without using new model outcomes to choose tasks"
+    },
+    {
+      "id": "R2",
+      "severity": "critical",
+      "finding": "REAL CLI remains disabled; actual model/tokenizer, exact-byte runtime, Linux isolation and whole-run loading/timeout supervisor are not bound",
+      "required_resolution": "Implement and review the exact server-specific launch path and true token counter; create no actual approval before this is concrete"
+    },
+    {
+      "id": "R3",
+      "severity": "critical_for_formal_science",
+      "finding": "Two source lineages and one repeat cannot establish a population effect, equivalence, unique co-adaptation mechanism or sustained recursion",
+      "required_resolution": "Keep any future pilot descriptive; formal study additionally requires a substantive contribution, precision plan and separately reviewed sample/cost design"
+    }
+  ],
+  "proposed_pilot_caps_not_allocated": {
+    "model_calls": 372,
+    "input_tokens": 1142784,
+    "output_tokens": 190464,
+    "wall_seconds": 7200,
+    "api_spending": 0,
+    "training_steps": 0
+  },
+  "actual_new_execution": {"model_calls": 0, "ssh_connections": 0, "gpu_hours": 0, "training_steps": 0, "api_spending": 0},
+  "old_rsi_development_calls": 249,
+  "old_exp001_formal_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "old_labels_and_runtime_sources_changed": false,
+  "approval_artifact_created": false
+}

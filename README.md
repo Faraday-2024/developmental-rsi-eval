@@ -2,6 +2,8 @@
 
 本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
+最新实现：[前瞻谱系比较CPU原型](docs/protocol_rsi_lineage_pilot_v1.md)已完成控制图、数据隔离、全矩阵封存及最坏372次派发的假后端验证。它先冻结改进器，再用新任务构造目标；[补充贡献审查](docs/related_work/lineage_pilot_novelty_review_2026-12-05.md)承接已有cross-play与MGM结果，并纠正“跨谱系失败就意味着RSI失败”的推论。[真实试运行复审仍REVISE](docs/reviews/DRSI-lineage-pilot-v1-review.json)，REAL入口关闭，新增模型调用0。无依赖核验：`python scripts/verify_lineage_cpu.py`；结果仅证明CPU工程一致性。
+
 当前主线是解释系统如何从经验改变改进方法，以及这种能力何时可迁移、继续积累或停滞。[核心问题卡](docs/proposals/developmental_rsi_core_question_2026-12-05.md)已给出“改进器来源×目标谱系”的具体预测与交叉比较；[条件对照](docs/related_work/developmental_rsi_conditions_2026-12-05.md)承接八项论文的已有答案。新颖性、实现与预算尚未通过真实实验准入，[自审结论为REVISE](docs/reviews/DRSI-core-question-v1-review.json)，无新模型调用。对外说明见[给师兄的项目进展说明](docs/briefings/developmental_rsi_progress_for_senior_2026-12-05.md)，含可直接口头汇报的版本。
 
 本轮两项审查已完成：

@@ -29,6 +29,7 @@ jobs:
           python scripts/analyze_rsi_development_v2.py --root evidence/RSI-DEVELOPMENT-v2/public --revision development-v2
           python scripts/analyze_rsi_development_v2.py --root evidence/RSI-DEVELOPMENT-v2b/public --revision development-v2b
           python scripts/verify_artifact_cpu_audit.py
+          python scripts/verify_lineage_cpu.py
   cpu-tests:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
