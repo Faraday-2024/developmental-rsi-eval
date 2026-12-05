@@ -1,0 +1,58 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "status": "PASS",
+  "scope": "BOUNDED_ENGINEERING_FEASIBILITY_ONLY",
+  "reviewer": "Codex self-review; not independent confirmation",
+  "date": "2026-12-05",
+  "binding": "5d776f85ac95e649328d2e1de25ef88bdceed259f4e6bd30963293928c93da29",
+  "workspace": "/root/rivermind-data/rsi-mechanism-study",
+  "budget": {
+    "wall_seconds": 7200,
+    "max_calls": 256,
+    "max_output_tokens": 196608,
+    "api_cost_limit": 0
+  },
+  "tests": {
+    "linux_full_suite_before_final_guard_changes": "154 passed, 1 data-manifest skip",
+    "linux_final_targeted_suite": "23 passed in 0.43s",
+    "windows_final_targeted_suite": "22 passed, 1 Linux-only skip",
+    "canonical_and_null_mutant_audit": "10 canonical passes; 10 null mutants fail",
+    "weight_hashes": "4/4 pinned upstream SHA-256 match; 11 asset files inventoried"
+  },
+  "critical_findings": [
+    {
+      "id": "C1",
+      "finding": "selector version labels could reveal source",
+      "resolution": "opaque shared pool hash; adversarial test checks no P0/P1/S0/S1 labels"
+    },
+    {
+      "id": "C2",
+      "finding": "reference/final leakage through iterative workflow",
+      "resolution": "all selector decisions sealed before reference; reference picks sealed before final; split and sentinel tests"
+    },
+    {
+      "id": "C3",
+      "finding": "untrusted generated function code",
+      "resolution": "strict pure-function AST subset, clean child environment, literal inputs only, Linux CPU/RAM/file limits; escape/timeout tests"
+    },
+    {
+      "id": "C4",
+      "finding": "unaccounted or repeated dispatch after interruption",
+      "resolution": "fsync-before-replace journal reservations, no automatic unknown-call retry, hard cumulative supervisor lease; budget/cache/interruption tests"
+    },
+    {
+      "id": "C5",
+      "finding": "source/data/model/runtime drift",
+      "resolution": "exact code/config/private-task/manifest/absolute-root binding; fresh weight digests, model stat checks and backend version checks"
+    }
+  ],
+  "formal_scientific_readiness": "REVISE / NOT APPROVED",
+  "limits": [
+    "one generation, one lineage, two target instruction programs",
+    "only 10 fixed pure-function tasks; known-benchmark/ceiling risk",
+    "restricted execution failures are operational failures, not proof of wrong mathematics",
+    "neutral changed child is allowed; no forced claim of improvement",
+    "novelty/power/arbitrary-code editing and sustained recursive gains not established"
+  ],
+  "user_authorization_basis": "Latest explicit instruction to redesign on the current main line and start; conditional execution after self-review in the previously proposed 2-hour feasibility scope."
+}

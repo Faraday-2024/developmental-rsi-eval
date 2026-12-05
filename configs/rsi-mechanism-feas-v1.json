@@ -1,0 +1,33 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "phase": "FEASIBILITY_NOT_CONFIRMATORY",
+  "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "runtime_expected": {"torch": "2.8.0+cu128", "transformers": "4.57.1"},
+  "generation": {
+    "max_context_tokens": 4096,
+    "precision": "bfloat16",
+    "batch_size": 1,
+    "engine": "transformers/sdpa"
+  },
+  "budget": {
+    "wall_seconds": 7200,
+    "max_calls": 256,
+    "max_output_tokens": 196608,
+    "api_cost_limit": 0
+  },
+  "design": {
+    "lineages": 1,
+    "evolution_generations": 1,
+    "heldout_targets": 2,
+    "candidates_per_pool": 2,
+    "support_tasks": 2,
+    "reference_tasks": 2,
+    "final_tasks": 4,
+    "target_program": "fixed draft+revision calls with editable instructions",
+    "editor_program": "bounded propose/select instructions",
+    "archive_rule": "best valid nonidentical non-degrading development child, allow neutral stepping stone",
+    "main_scope": "engineering feasibility only; no scientific RSI confirmation",
+    "formal_statistics": false
+  }
+}
