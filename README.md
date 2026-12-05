@@ -1,6 +1,7 @@
 # Developmental RSI：固定模型的自我评价评测
 
 研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
+后续方向：[贡献筛选与旧计划淘汰决定](docs/related_work/research_direction_screening_2026-12-05.md)。旧七项不再按清单排期；先承接已有成果、核实尚未解决的问题，再提出最小判别实验。
 最新进展：[CPU 自审与敏感性报告](reports/EXP001-CPU-AUDIT-v1.md)。567 条规则辅助自审已完成，独立确认仍待后续；零新增模型调用。
 EXP-001 固定 Qwen2.5 1.5B/7B 权重，在 GSM8K 和 ARC-Challenge 上评估答前/答后概率。
 

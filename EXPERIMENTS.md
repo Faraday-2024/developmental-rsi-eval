@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## Research direction corrected by the researcher (2026-12-05)
+
+Literature review must screen out already answered/explained questions and build on the strengths and limitations of prior methods. The earlier candidate priority order is superseded: EXP-001R and EXP-002 through EXP-007 are withdrawn from the execution queue as generic study goals. Historical evidence and necessary control resources remain intact; independent scoring confirmation is maintenance of EXP-001, not authorization for a new run. See docs/related_work/research_direction_screening_2026-12-05.md for specific prior mechanisms, eliminated ideas and the contribution gate. One focused due-diligence question remains HOLD; no confirmed gap, new experiment approval or model calls.
+
 ## Per-experiment literature/design review (2026-12-05)
 
 Researcher requested a separate related-work search for every experiment. Completed a targeted primary-source review for EXP-001 through EXP-007, plus scoring/EXP-001R and a future VLM route: 28 paper/tool sources and 21 official repository README/HEAD records. See docs/related_work/experiment_literature_review_2026-12-05.md. Candidate design disposition: REVISE; novelty not established. Literature review only; no model calls, training, benchmark downloads, scoring changes or new experiment approvals. Frozen EXP-001 and CPU audit evidence remain unchanged; independent scientific validation PENDING.

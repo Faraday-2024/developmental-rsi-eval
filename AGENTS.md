@@ -36,6 +36,18 @@ Before submitting each new or materially revised experiment for approval:
 Initial per-experiment review: docs/related_work/experiment_literature_review_2026-12-05.md.
 This targeted search is not a complete systematic review. Candidate plans remain REVISE and independent EXP-001 validation remains PENDING.
 
+## Research contribution gate required by the researcher (2026-12-05)
+
+The researcher clarified that literature review must ELIMINATE redundant research, not merely add citations and controls to an existing experiment list.
+
+- Start from the closest prior methods, demonstrated mechanisms, strengths and limitations. Check follow-up work before treating a paper's limitations as open problems.
+- Do not schedule generic self-evaluation, error diagnosis, feedback, memory or transfer experiments already answered or sufficiently explained in prior work. Model/dataset/prompt substitutions and module combinations alone do not establish a contribution.
+- Require a specific unresolved question, its practical/scientific significance, the additional contribution, competing predictions and a minimal experiment that distinguishes them.
+- Reuse existing explanations, implementations and strongest baselines. Reproduction is limited to necessary controls, engineering validation or resolving a concrete uncertainty for the new contribution; justify its purpose and budget.
+- Abandon covered or unidentifiable candidates instead of preserving old IDs. An author's future-work paragraph is not proof of a current research gap.
+- Current planning decision: old EXP-001R and EXP-002 through EXP-007 are withdrawn from the execution queue; historical runs remain immutable and EXP-001 independent scoring confirmation remains pending.
+- See docs/related_work/research_direction_screening_2026-12-05.md. Its focused candidate is HOLD, not a confirmed gap, PASS review or execution approval.
+
 ## Git identity required by the researcher (2026-12-05)
 
 Latest authorization/status: researcher approved the bounded CPU self-audit and explicitly deferred independent confirmation. EXP001-CPU-AUDIT-v1 completed with 567 rule-assisted self-audit cases and a conditional partial-label-change sensitivity analysis; independent/scientific validation remains PENDING. No new model experiment is authorized. Preserve original v4 and frozen audit sources; see reports/EXP001-CPU-AUDIT-v1.md.
