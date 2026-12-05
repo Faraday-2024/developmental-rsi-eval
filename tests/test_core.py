@@ -118,3 +118,15 @@ def test_no_gpu(monkeypatch):
 
 def test_metric_empty_shape_mismatch():
     with pytest.raises(ValueError):metrics([],[.5])
+
+def test_unambiguous_marked_arc_with_explanation():
+    assert arc_answer("#### D. compression",4)=="D"
+    assert arc_answer("D. compression",4)=="D"
+    assert arc_answer("#### A\nExplanation.\n#### B",4) is None
+    assert arc_answer("A. first\nB. second",4) is None
+
+def test_explicit_boxed_and_nonfinal_markers():
+    assert numeric_answer(r"The result is \boxed{7}.")=="7"
+    assert numeric_answer("#### 42\nExplanation.")=="42"
+    assert numeric_answer("#### 42\n#### 43") is None
+    assert numeric_answer("incidental reasoning 42") is None

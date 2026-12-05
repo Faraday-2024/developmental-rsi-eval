@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 from .backend import WorkerClient, InferenceError
 from .common import atomic_json, code_digest, digest, read_json
 from .data import load_plan
-from .prompts import VERSION, task, prediction
+from .prompts import VERSION, task, prediction, SYSTEM_TASK, SYSTEM_PROBABILITY
 from .scoring import probability, score
 from .stats import fit_baselines
 from .store import Store, Budget, BudgetExceeded
@@ -87,7 +87,8 @@ def execute(config, items, gold, assets, models, mode, store, budget, client_fac
                             "dataset_revision":item["dataset_revision"],"split":item["split"],
                             "item_id":item["item_id"],"key":item["key"],"role":item["role"],
                             "prompt_version":VERSION,"seed":config["seed"],"method":method,
-                            "prompt":prompt,"prompt_sha256":digest(prompt),
+                            "prompt":prompt,"system_prompt":SYSTEM_TASK if method=="B2" else SYSTEM_PROBABILITY,
+                            "prompt_sha256":digest({"system":SYSTEM_TASK if method=="B2" else SYSTEM_PROBABILITY,"user":prompt}),
                             "answer_raw":answer["answer_raw"] if answer else None,
                             "answer_parsed":answer["answer_parsed"] if answer else None,
                             "correctness":answer["correctness"] if answer else None,

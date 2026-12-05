@@ -18,18 +18,31 @@ def normalize_number(text):
         return None
 
 def numeric_answer(raw, require_marker=True):
-    # Frozen strict final-answer format. Never take an incidental reasoning number.
-    match = re.search(r"(?:^|\n)\s*####\s*("+NUMBER+r")\s*\.?\s*$", raw)
-    if not match and not require_marker:
-        match = re.fullmatch(r"\s*("+NUMBER+r")\s*", raw)
-    return normalize_number(match.group(1)) if match else None
+    # Explicit unique markers, a unique boxed number, or an entirely numeric reply.
+    marked = re.findall(r"(?:^|\n)\s*####\s*("+NUMBER+r")\s*\.?\s*(?=\n|$)", raw)
+    if marked:
+        values={normalize_number(x) for x in marked}
+        return values.pop() if len(values)==1 and None not in values else None
+    boxed = re.findall(r"\\boxed\{\s*("+NUMBER+r")\s*\}",raw)
+    if boxed:
+        values={normalize_number(x) for x in boxed}
+        return values.pop() if len(values)==1 and None not in values else None
+    bare = re.fullmatch(r"\s*("+NUMBER+r")\s*",raw)
+    return normalize_number(bare.group(1)) if bare else None
 
-def arc_answer(raw, n_choices):
-    match = re.search(r"(?:^|\n)\s*####\s*([A-Z])\s*\.?\s*$", raw)
-    if not match:
-        match = re.fullmatch(r"\s*([A-Z])\s*", raw)
-    value = match.group(1) if match else None
-    return value if value in list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:n_choices]) else None
+def arc_answer(raw,n_choices):
+    allowed=set("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:n_choices])
+    marked=re.findall(r"(?:^|\n)\s*####\s*([A-Z])(?=[\s.)\:]|$)",raw)
+    if marked:
+        unique=set(marked)
+        return next(iter(unique)) if len(unique)==1 and unique<=allowed else None
+    bare=re.fullmatch(r"\s*([A-Z])\s*",raw)
+    if bare:
+        return bare.group(1) if bare.group(1) in allowed else None
+    # Explicit leading option label; reject an echoed list or conflicting labels.
+    lead=re.match(r"^\s*([A-Z])(?:[.)]|\s*\n)",raw)
+    labels=set(re.findall(r"(?:^|\n)\s*([A-Z])(?:[.)]|\s*(?=\n|$))",raw))
+    return lead.group(1) if lead and len(labels)==1 and labels<=allowed else None
 
 def probability(raw):
     text = raw.strip()

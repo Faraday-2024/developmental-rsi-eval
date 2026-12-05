@@ -1,5 +1,6 @@
 import multiprocessing as mp, time
 from .common import digest
+from .prompts import SYSTEM_TASK,SYSTEM_PROBABILITY
 
 DECODING = {"do_sample":False,"num_beams":1,"repetition_penalty":1.0,
     "no_repeat_ngram_size":0,"min_new_tokens":0,"temperature":None,"top_p":None,"top_k":None}
@@ -23,7 +24,7 @@ def _worker(connection, model_path, settings):
         connection.send({"ready":True,"torch":torch.__version__,"transformers":transformers.__version__,
             "cuda_build":torch.version.cuda,"gpu":torch.cuda.get_device_name(0),
             "precision":str(next(model.parameters()).dtype),"engine":"transformers/sdpa",
-            "decoding":DECODING,"eos_token_id":model.generation_config.eos_token_id,
+            "system_prompts_sha256":digest([SYSTEM_TASK,SYSTEM_PROBABILITY]),"decoding":DECODING,"eos_token_id":model.generation_config.eos_token_id,
             "chat_template_sha256":digest(tokenizer.chat_template)})
         while True:
             request = connection.recv()
@@ -31,7 +32,7 @@ def _worker(connection, model_path, settings):
                 break
             started = time.monotonic()
             try:
-                text = tokenizer.apply_chat_template([{"role":"user","content":request["prompt"]}],
+                text = tokenizer.apply_chat_template([{"role":"system","content":SYSTEM_TASK if request["logprobs"] else SYSTEM_PROBABILITY},{"role":"user","content":request["prompt"]}],
                     tokenize=False, add_generation_prompt=True)
                 inputs = tokenizer(text, return_tensors="pt", add_special_tokens=False).to("cuda:0")
                 n_input = inputs.input_ids.shape[1]

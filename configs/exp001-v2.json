@@ -1,0 +1,47 @@
+{
+  "experiment_id": "EXP-001",
+  "seed": 42,
+  "prompt_version": "exp001-prompts-v2",
+  "samples": {
+    "smoke_per_dataset": 20,
+    "gsm_dev": 200,
+    "test_per_dataset": 300
+  },
+  "models": [
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+    }
+  ],
+  "generation": {
+    "answer_tokens": 512,
+    "probability_tokens": 16,
+    "max_context_tokens": 4096,
+    "precision": "bfloat16",
+    "decoding": "greedy",
+    "batch_size": 1
+  },
+  "budget": {
+    "smoke_seconds": 1800,
+    "full_seconds": 28800,
+    "call_timeout_seconds": 120,
+    "load_timeout_seconds": 300,
+    "api_cost_limit": 0
+  },
+  "statistics": {
+    "bootstrap_repetitions": 2000,
+    "seed": 42,
+    "ece_bins": 10
+  },
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "M1",
+    "M2"
+  ]
+}
