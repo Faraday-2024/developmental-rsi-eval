@@ -34,7 +34,7 @@ class Double:
 @pytest.fixture
 def setup_run():
     Double.calls=[];Double.interrupt=False;Double.invalid=False;Double.fail=False;Double.missing_logprobs=False
-    config=json.load(open("configs/exp001-v2.json"))
+    config=json.load(open("configs/exp001-v3.json"))
     config["experiment_id"]="TEST-DOUBLE"
     config["samples"]=dict(gsm_dev=2,smoke_per_dataset=1,test_per_dataset=2)
     config["statistics"]["bootstrap_repetitions"]=100

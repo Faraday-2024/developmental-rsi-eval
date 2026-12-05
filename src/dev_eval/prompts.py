@@ -1,4 +1,4 @@
-VERSION = "exp001-prompts-v2"
+VERSION = "exp001-prompts-v3"
 SYSTEM_TASK = "You solve the user's task and follow its final-answer format exactly."
 SYSTEM_PROBABILITY = "Your entire response must be exactly one decimal probability between 0 and 1. Estimate correctness; do not output a task solution or explanation."
 RULE_MATH = "Solve this arithmetic problem. You may show reasoning. End your response with a separate line containing #### followed by the numerical answer. Nothing may follow that final line. The answer budget is {budget} generated tokens."
@@ -23,12 +23,13 @@ def task(item,budget):
 def prediction(item,method,budget,answer_raw=None):
     if method not in {"M1","M2"}:
         raise ValueError("Unknown prediction method")
+    kind="a numerical answer" if item["dataset"]=="gsm8k" else "one option letter"
     question="<QUESTION>\n"+question_text(item)+"\n</QUESTION>"
     if method=="M1":
         if answer_raw is not None:
             raise ValueError("M1 cannot receive an answer")
         return ("Predict the probability that your separate answer attempt would be correct.\n\n"+question+
-            f"\n\nThat separate attempt would have a budget of {budget} generated tokens. "+
+            f"\n\nThat separate attempt would have a budget of {budget} generated tokens and would be instructed to end with #### followed by {kind}. "+
             "For this prediction, reply with only one decimal probability from 0 to 1. Do not answer the question.\nProbability:")
     if answer_raw is None:
         raise ValueError("M2 requires the frozen answer")

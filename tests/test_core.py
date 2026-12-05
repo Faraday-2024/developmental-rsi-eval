@@ -130,3 +130,22 @@ def test_explicit_boxed_and_nonfinal_markers():
     assert numeric_answer("#### 42\nExplanation.")=="42"
     assert numeric_answer("#### 42\n#### 43") is None
     assert numeric_answer("incidental reasoning 42") is None
+
+def test_explicit_final_conclusion_and_answer_heading():
+    assert numeric_answer("Work.\n#### Numerical Answer:\n135")=="135"
+    assert numeric_answer("Work.\nTherefore, the total number is 304.")=="304"
+    assert numeric_answer("Work.\nI am unsure; the total may be 304.") is None
+    assert numeric_answer("Work.\nTotal = 80 + 64 + 160") is None
+
+def test_arc_explicit_conclusions_and_ambiguity():
+    assert arc_answer("The correct answer is C. Explanation.",4)=="C"
+    assert arc_answer("Therefore, the correct answer is:\n\nD. the supplements",4)=="D"
+    assert arc_answer("A. one\nB. two\nTherefore:\nB. two",2)=="B"
+    assert arc_answer("The answer is A. The final answer is B.",2) is None
+    assert arc_answer("The component is endoplasmic reticulum (A).",2,["endoplasmic reticulum","mitochondria"])=="A"
+    assert arc_answer("The component is mitochondria (A).",2,["endoplasmic reticulum","mitochondria"]) is None
+
+def test_arc_boxed_letter_and_answer_colon():
+    assert arc_answer(r"\boxed{B}",4)=="B"
+    assert arc_answer("Answer: C",4)=="C"
+    assert arc_answer(r"#### A. Text. \boxed{B}",4) is None
