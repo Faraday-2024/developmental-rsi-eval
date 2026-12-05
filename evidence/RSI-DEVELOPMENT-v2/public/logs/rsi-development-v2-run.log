@@ -1,0 +1,73 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.17it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.20it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.26it/s]
+{
+  "phase": "DEVELOPMENT_ONLY_NOT_RSI_EVIDENCE",
+  "final_split_exists": false,
+  "readiness": "REVISE",
+  "issues": [
+    "BASELINE_EXECUTION_INCOMPATIBLE",
+    "NO_JOINT_OBSERVED_P_S_INTERVENTION",
+    "EXECUTION_COMPATIBILITY_UNRESOLVED",
+    "NO_DEVELOPMENT_SCORE_DISCRIMINATION"
+  ],
+  "baseline": {
+    "support_pass_rate": 0.5,
+    "mean_test_fraction": 0.644927536231884,
+    "development_outcomes": [
+      {
+        "task_id": "HumanEval/33",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 10,
+        "total_tests": 10
+      },
+      {
+        "task_id": "HumanEval/77",
+        "status": "ERROR",
+        "passed": false,
+        "passed_tests": 0,
+        "total_tests": 0
+      },
+      {
+        "task_id": "HumanEval/106",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 8,
+        "total_tests": 8
+      },
+      {
+        "task_id": "HumanEval/109",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 15,
+        "total_tests": 15
+      },
+      {
+        "task_id": "HumanEval/114",
+        "status": "REJECTED",
+        "passed": false,
+        "passed_tests": 0,
+        "total_tests": 0
+      },
+      {
+        "task_id": "HumanEval/132",
+        "status": "OK",
+        "passed": false,
+        "passed_tests": 20,
+        "total_tests": 23
+      }
+    ]
+  },
+  "components": {},
+  "candidate_test_fractions": [],
+  "model_calls": 12,
+  "output_tokens": 1087,
+  "grants_formal_execution": false,
+  "limitations": [
+    "single sampled proposal per editor is not a causal capability comparison",
+    "different instructions/outputs are not proof of improvement",
+    "development selection and evaluation share data; no generalization claim"
+  ]
+}
+/opt/conda/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

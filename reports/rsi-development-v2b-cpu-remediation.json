@@ -1,0 +1,111 @@
+{
+  "scope": "CPU_DEVELOPMENT_DIAGNOSTIC_NOT_NEW_MODEL_OR_RETROACTIVE_LABEL_REPLACEMENT",
+  "cases": [
+    {
+      "task_id": "HumanEval/33",
+      "source_sha256": "189218e1b4980e0167df69e8645a0214c4397989e41304bf6bc097c421bd6708",
+      "original": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10
+      },
+      "remediation_diagnostic": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      }
+    },
+    {
+      "task_id": "HumanEval/77",
+      "source_sha256": "e7aab88331ce95454b148bcf6f6d6e3ea1027237ccaed30ac1e4731da75406fb",
+      "original": {
+        "pass": false,
+        "status": "ERROR",
+        "error": "TypeError"
+      },
+      "remediation_diagnostic": {
+        "pass": false,
+        "status": "WRONG_RUNTIME",
+        "passed_tests": 9,
+        "total_tests": 14,
+        "runtime_error_cases": 5,
+        "error_type": "TypeError"
+      }
+    },
+    {
+      "task_id": "HumanEval/106",
+      "source_sha256": "c3beca34277a4c01f9afd80f95d5644c070a8bb1c3d7c4e21903903aa3acf49b",
+      "original": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8
+      },
+      "remediation_diagnostic": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      }
+    },
+    {
+      "task_id": "HumanEval/109",
+      "source_sha256": "684c809b1c2f866b077699e98dcecf5361526d050ee77ca4724cebfd79d91fd4",
+      "original": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 15,
+        "total_tests": 15
+      },
+      "remediation_diagnostic": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 15,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      }
+    },
+    {
+      "task_id": "HumanEval/114",
+      "source_sha256": "2422e811a389f8461ffa14a9687712d214e047c5e73d3271943b3659bbc41711",
+      "original": {
+        "pass": false,
+        "status": "REJECTED",
+        "error": "forbidden syntax: Raise"
+      },
+      "remediation_diagnostic": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      }
+    },
+    {
+      "task_id": "HumanEval/132",
+      "source_sha256": "432e1c5cff505538e82dbb138c67d853df03b4e702e061581f9432a88fe65bc2",
+      "original": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 20,
+        "total_tests": 23
+      },
+      "remediation_diagnostic": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 20,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      }
+    }
+  ]
+}

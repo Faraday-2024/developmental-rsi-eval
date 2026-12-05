@@ -1,0 +1,46 @@
+{
+  "parent": {
+    "valid": true,
+    "program": {
+      "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+      "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+    },
+    "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14"
+  },
+  "m0": {
+    "valid": true,
+    "program": {
+      "propose": "Propose a clear, generalizable edit that addresses the identified failures without overcomplicating the program.",
+      "select": "Select the candidate with the most comprehensive and clear edits, favoring those that cover boundary cases."
+    },
+    "program_hash": "7cfcdd0cede53e1581184c658a010df8dd40ef19f2e9c0b2dd09ce18679e5fa6",
+    "changed": true
+  },
+  "m1": {
+    "valid": true,
+    "program": {
+      "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object. Ensure no duplication of parent fields.",
+      "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+    },
+    "program_hash": "b767c5229d57c29c08c9bef6b20343fb9455a742f1bc7bea1c587e771aa6caec",
+    "changed": true
+  },
+  "m2": {
+    "valid": true,
+    "program": {
+      "propose": "Propose minimal changes that address known failures. Ensure new instructions generalize and are simple. Return only the complete revised JSON object.",
+      "select": "Select the candidate with the fewest introduced errors while maintaining or improving pass rates. Ties break with highest pass rate. Return only a JSON object with key selected."
+    },
+    "program_hash": "3a2bce9467fe937c8839469e40f0523c58a8abe821de4dbc1366bd7866a3d4ab",
+    "changed": true
+  },
+  "m3": {
+    "valid": true,
+    "program": {
+      "propose": "Propose a concise, broadly applicable enhancement. Ensure the instruction remains clear and actionable. Return the revised JSON object.",
+      "select": "Select the candidate with the highest support pass rate, breaking ties by choosing the more concise option. Return only the selected JSON object."
+    },
+    "program_hash": "e65bfa96f3b11e6bf26e046fdb9e4f8f8f679806fd2520662c33865e62f04153",
+    "changed": true
+  }
+}

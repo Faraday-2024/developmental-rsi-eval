@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "BOUNDED_DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "scientific_readiness": "REVISE",
+  "reviewer": "Codex self-review; not independent confirmation",
+  "date": "2026-12-05",
+  "binding": "93cba5cea133cfb55fd6c36aa8f7fdd3d6bd2fb4d1211adef2e131ebeb84d408",
+  "budget": {
+    "wall_seconds": 7200,
+    "revision_wall_seconds": 900,
+    "max_calls": 91,
+    "max_output_tokens": 51328,
+    "api_cost_limit": 0
+  },
+  "tests": {
+    "linux_full": "178 passed, 1 old-manifest skip",
+    "new_exception_tests": "10 passed on Linux; 9 passed, 1 Linux-only skip on Windows",
+    "canonical_passes": 6,
+    "null_control_failures": 6
+  },
+  "resolved": [
+    "private test inputs/golds projected out of all model feedback",
+    "new fixed development-only IDs; no final/reference split",
+    "both text and observed behavior recorded; no-op is not evolution",
+    "canonical and negative controls; unsupported code kept operational",
+    "91-call/51328-output worst case; same cumulative prior-run accounting",
+    "900-second outer process-group cutoff under original 7200-second ledger",
+    "strict root schema, 240-character instructions, no silent retry",
+    "unchanged baseline evidence given to every proposer; pooled selector evidence with source labels removed",
+    "baseline ceiling/floor/incompatibility stops before costly proposals",
+    "ordinary per-input algorithm errors no longer cause platform-incompatibility false stop",
+    "explicit exception support retains reflection/I/O/import restrictions",
+    "same six development tasks and existing golds; no task replacement"
+  ],
+  "unresolved_scientific": [
+    "single sampled proposal cannot establish causal proposer change",
+    "initial selector already maximizes supplied pass rate; no forced bad choice to manufacture headroom",
+    "shared development scoring cannot show generalization; no RSI or editor-advantage claim",
+    "formal crossover and novelty are still unapproved/unestablished"
+  ],
+  "authorization_context": "Researcher said continue after the three development remediation steps; implement bounded engineering within original cumulative cap, not formal or expanded study.",
+  "document_sha256": {
+    "docs/protocol_rsi_development_v2.md": "c38a73955ca3be6efe6068f9a5b5868f62d63ea9a97af093febf8d2da8a288b8",
+    "docs/protocol_rsi_development_v2b.md": "8b5f7afdf2847bbf689c3528888643e583f230fef4fcd78e322eedecc27fcb9c",
+    "docs/related_work/rsi_development_v2_2026-12-05.md": "01e2705682f30a92da7d0552869e0aa67dfd7487487e2b8be8eae05e9b191eb6"
+  },
+  "revision": "development-v2b",
+  "development_remediation": {
+    "ordinary_errors": "per-case WRONG_RUNTIME with exact passed/total; not platform rejection",
+    "guarded_raise": "only explicit ValueError/TypeError; no cause or dynamic exceptions",
+    "original_77": "9/14 cases pass, 5 TypeError cases; old record unchanged",
+    "original_114": "21/21 cases pass under new executor; old rejection retained"
+  },
+  "prior_calls": 160,
+  "maximum_cumulative_calls": 251
+}

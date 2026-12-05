@@ -1,0 +1,23 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "limit_seconds": 7200,
+  "spent_seconds": 466.3465353930369,
+  "sessions": [
+    {
+      "elapsed_seconds": 61.84155479259789,
+      "outcome": "COMPLETED"
+    },
+    {
+      "elapsed_seconds": 205.22924125101417,
+      "outcome": "COMPLETED"
+    },
+    {
+      "elapsed_seconds": 29.391902985982597,
+      "outcome": "COMPLETED"
+    },
+    {
+      "elapsed_seconds": 169.88383636344224,
+      "outcome": "COMPLETED"
+    }
+  ]
+}

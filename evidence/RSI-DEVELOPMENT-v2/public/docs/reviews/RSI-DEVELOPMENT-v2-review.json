@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "scope": "BOUNDED_DEVELOPMENT_DIAGNOSTIC_ONLY",
+  "scientific_readiness": "REVISE",
+  "reviewer": "Codex self-review; not independent confirmation",
+  "date": "2026-12-05",
+  "binding": "50566a75c89a7853a838bb3381c96dc76c0de9e5561e1852bd04fe2d764e3998",
+  "budget": {
+    "wall_seconds": 7200,
+    "revision_wall_seconds": 900,
+    "max_calls": 91,
+    "max_output_tokens": 51328,
+    "api_cost_limit": 0
+  },
+  "tests": {
+    "linux_full": "168 passed, 1 old-manifest skip",
+    "linux_targeted": "35 passed",
+    "windows_targeted": "34 passed, 1 Linux-only skip",
+    "canonical_passes": 6,
+    "null_control_failures": 6
+  },
+  "resolved": [
+    "private test inputs/golds projected out of all model feedback",
+    "new fixed development-only IDs; no final/reference split",
+    "both text and observed behavior recorded; no-op is not evolution",
+    "canonical and negative controls; unsupported code kept operational",
+    "91-call/51328-output worst case; same cumulative prior-run accounting",
+    "900-second outer process-group cutoff under original 7200-second ledger",
+    "strict root schema, 240-character instructions, no silent retry",
+    "unchanged baseline evidence given to every proposer; pooled selector evidence with source labels removed",
+    "baseline ceiling/floor/incompatibility stops before costly proposals"
+  ],
+  "unresolved_scientific": [
+    "single sampled proposal cannot establish causal proposer change",
+    "initial selector already maximizes supplied pass rate; no forced bad choice to manufacture headroom",
+    "shared development scoring cannot show generalization; no RSI or editor-advantage claim",
+    "formal crossover and novelty are still unapproved/unestablished"
+  ],
+  "authorization_context": "Researcher said continue after the three development remediation steps; implement bounded engineering within original cumulative cap, not formal or expanded study.",
+  "document_sha256": {
+    "docs/protocol_rsi_development_v2.md": "c38a73955ca3be6efe6068f9a5b5868f62d63ea9a97af093febf8d2da8a288b8",
+    "docs/related_work/rsi_development_v2_2026-12-05.md": "01e2705682f30a92da7d0552869e0aa67dfd7487487e2b8be8eae05e9b191eb6"
+  }
+}

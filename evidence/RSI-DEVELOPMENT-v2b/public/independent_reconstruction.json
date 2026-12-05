@@ -1,0 +1,41 @@
+{
+  "status": "PASS_ENGINEERING_RECONSTRUCTION_ONLY",
+  "binding": "93cba5cea133cfb55fd6c36aa8f7fdd3d6bd2fb4d1211adef2e131ebeb84d408",
+  "model_calls": 89,
+  "input_tokens": 57837,
+  "output_tokens": 8403,
+  "roles": {
+    "task_draft": 36,
+    "task_revise": 36,
+    "propose_editor": 4,
+    "propose_target": 5,
+    "select": 8
+  },
+  "cumulative_calls": 249,
+  "cumulative_output_tokens": 22768,
+  "revision_wall_seconds": 169.88383636344224,
+  "cumulative_wall_seconds": 466.3465353930369,
+  "peak_vram_bytes": 15633235968,
+  "readiness": "REVISE",
+  "issues": [
+    "NO_JOINT_OBSERVED_P_S_INTERVENTION",
+    "EXECUTION_COMPATIBILITY_UNRESOLVED"
+  ],
+  "final_split_exists": false,
+  "best_visible_development_pass_rate": 0.6666666666666666,
+  "selector_regret_on_visible_development_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "caveat": "zero visible regret is not evidence of generalization or optimal hidden-test selection",
+  "scientific_validation": "NOT_ESTABLISHED",
+  "private_gold_independently_validated": false
+}

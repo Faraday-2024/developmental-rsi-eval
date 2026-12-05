@@ -1,0 +1,47 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "revision": "development-v2",
+  "dataset_url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus-Mini.jsonl.gz",
+  "compressed_sha256": "91486741f1627101021fbe50523df08eebb5b0bf5e804b633dcd5ca3c14dbd2f",
+  "private_sha256": "d9852cc30a7b31ffe1c0cb9e72dfe5eb13dc8cc689b911bdb1597f15d92b31fb",
+  "splits": {
+    "evolve": [
+      "HumanEval/33",
+      "HumanEval/77",
+      "HumanEval/106",
+      "HumanEval/109",
+      "HumanEval/114",
+      "HumanEval/132"
+    ]
+  },
+  "final_split_exists": false,
+  "canonical_passes": 6,
+  "null_control_failures": 6,
+  "task_counts": {
+    "HumanEval/33": {
+      "weak": 10,
+      "strong": 10
+    },
+    "HumanEval/77": {
+      "weak": 16,
+      "strong": 14
+    },
+    "HumanEval/106": {
+      "weak": 4,
+      "strong": 8
+    },
+    "HumanEval/109": {
+      "weak": 5,
+      "strong": 15
+    },
+    "HumanEval/114": {
+      "weak": 12,
+      "strong": 21
+    },
+    "HumanEval/132": {
+      "weak": 14,
+      "strong": 23
+    }
+  },
+  "scope": "development-only engineering; fixed task IDs selected before model calls"
+}

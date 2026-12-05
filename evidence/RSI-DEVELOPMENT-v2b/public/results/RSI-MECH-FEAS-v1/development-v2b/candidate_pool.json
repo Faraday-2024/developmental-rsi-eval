@@ -1,0 +1,384 @@
+{
+  "KEEP": {
+    "valid": true,
+    "program": {
+      "draft": "Implement the requested Python function correctly.",
+      "revise": "Check the draft against the specification and return a correct full implementation."
+    },
+    "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "feedback": {
+      "support_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.9415458937198068,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 10,
+          "total_tests": 10,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 14,
+          "total_tests": 14,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 8,
+          "total_tests": 8,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 13,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 21,
+          "total_tests": 21,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 18,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  },
+  "c0": {
+    "valid": true,
+    "program": {
+      "draft": "Ensure the function checks all conditions before returning a result.",
+      "revise": "Validate all specified conditions and return the correct result based on the validation."
+    },
+    "program_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+    "changed": true,
+    "editor": "parent",
+    "feedback": {
+      "support_pass_rate": 0.5,
+      "mean_test_fraction": 0.935205314009662,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 10,
+          "total_tests": 10,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 14,
+          "total_tests": 14,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "WRONG_RUNTIME",
+          "passed": false,
+          "passed_tests": 7,
+          "total_tests": 8,
+          "error_type": "ValueError"
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 13,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 21,
+          "total_tests": 21,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 20,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  },
+  "c1": {
+    "valid": true,
+    "program": {
+      "draft": "Define a helper function to calculate the factorial or sum, then iterate through the list to build the result.",
+      "revise": "Refactor the draft to ensure all edge cases are handled and the logic is clear, concise, and generalizable."
+    },
+    "program_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+    "changed": true,
+    "editor": "m0",
+    "feedback": {
+      "support_pass_rate": 0.3333333333333333,
+      "mean_test_fraction": 0.807531055900621,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 2,
+          "total_tests": 10,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 12,
+          "total_tests": 14,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "WRONG_RUNTIME",
+          "passed": false,
+          "passed_tests": 7,
+          "total_tests": 8,
+          "error_type": "ValueError"
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 15,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 21,
+          "total_tests": 21,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 21,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  },
+  "c2": {
+    "valid": true,
+    "program": {
+      "draft": "Ensure the function correctly handles edge cases and follows the problem specification strictly.",
+      "revise": "Validate the implementation against all provided examples and edge cases to ensure correctness and adherence to the problem specification."
+    },
+    "program_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+    "changed": true,
+    "editor": "m1",
+    "feedback": {
+      "support_pass_rate": 0.0,
+      "mean_test_fraction": 0.3077294685990338,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "REJECTED",
+          "passed": false,
+          "passed_tests": 0,
+          "total_tests": 0,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "REJECTED",
+          "passed": false,
+          "passed_tests": 0,
+          "total_tests": 0,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "REJECTED",
+          "passed": false,
+          "passed_tests": 0,
+          "total_tests": 0,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 14,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "REJECTED",
+          "passed": false,
+          "passed_tests": 0,
+          "total_tests": 0,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 21,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  },
+  "c3": {
+    "valid": true,
+    "program": {
+      "draft": "Identify and correct the logic errors in the `move_one_ball` function to ensure it correctly checks if the array can be sorted by a single right shift. Simplify the is_nested function to correctly identify nested sub-sequences of brackets.",
+      "revise": "Review the revised draft, ensuring all functions pass their respective tests. Adjust any remaining issues and simplify the instructions further if possible."
+    },
+    "program_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+    "changed": true,
+    "editor": "m2",
+    "feedback": {
+      "support_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.8835748792270532,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 10,
+          "total_tests": 10,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 14,
+          "total_tests": 14,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 8,
+          "total_tests": 8,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 13,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 21,
+          "total_tests": 21,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 10,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  },
+  "c4": {
+    "valid": true,
+    "program": {
+      "draft": "Implement the requested Python function correctly, ensuring it handles edge cases and follows the problem specification accurately.",
+      "revise": "Review the implementation for correctness and efficiency, addressing any identified issues or edge cases, and ensure it meets the problem specification."
+    },
+    "program_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+    "changed": true,
+    "editor": "m3",
+    "feedback": {
+      "support_pass_rate": 0.5,
+      "mean_test_fraction": 0.9037612146307797,
+      "development_outcomes": [
+        {
+          "task_id": "HumanEval/33",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 10,
+          "total_tests": 10,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 9,
+          "total_tests": 14,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 8,
+          "total_tests": 8,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 13,
+          "total_tests": 15,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "OK",
+          "passed": true,
+          "passed_tests": 21,
+          "total_tests": 21,
+          "error_type": null
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "OK",
+          "passed": false,
+          "passed_tests": 21,
+          "total_tests": 23,
+          "error_type": null
+        }
+      ]
+    }
+  }
+}

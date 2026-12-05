@@ -1,10 +1,12 @@
 # Developmental RSI：固定模型的自我评价评测
 
-最新真实执行：[RSI 生成—选择可行性报告](reports/RSI-MECH-FEAS-v1.md)。已完成重设计、实现、自审和两版真实运行：148 次调用、累计 267.07 秒，Linux 全套 158 passed / 1 skipped。原样返回的改进器使四组干预退化；工程复算通过，正式机制研究 REVISE，未作 RSI 科学结论。
+最新真实执行：[RSI 开发整改报告](reports/RSI-DEVELOPMENT-v2.md)。新增101次调用、199.28秒；修正异常分类，产生不同改进器和有分差的目标候选。当前池没有超过原目标的候选，所有选择器合理保留KEEP；不能据相同选择认定选择能力失败。Linux全套178 passed / 1 skipped。正式机制研究仍REVISE，未作RSI科学结论。
 
-研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
+上一轮：[RSI 生成—选择可行性报告](reports/RSI-MECH-FEAS-v1.md)。原样返回的改进器使四组干预退化。四轮累计249次调用、466.35秒，均在原共享预算内；原始证据保留。
+
+历史EXP-001研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
 后续方向：[贡献筛选与旧计划淘汰决定](docs/related_work/research_direction_screening_2026-12-05.md)。旧七项不再按清单排期；先承接已有成果、核实尚未解决的问题，再提出最小判别实验。
-当前建议：[RSI 层面的已有结论与改进器生成—选择机制实验](docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md)。承接局部元改进的正面证据及近期编辑优势研究，优先定位收益发生或流失的环节；方案 REVISE，未启动新实验。
+当前主线：[RSI 层面的已有结论与改进器生成—选择机制实验](docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md)。承接局部元改进的正面证据及近期编辑优势研究，优先定位收益发生或流失的环节；开发诊断已运行，正式方案仍REVISE。
 最新进展：[CPU 自审与敏感性报告](reports/EXP001-CPU-AUDIT-v1.md)。567 条规则辅助自审已完成，独立确认仍待后续；零新增模型调用。
 EXP-001 固定 Qwen2.5 1.5B/7B 权重，在 GSM8K 和 ARC-Challenge 上评估答前/答后概率。
 

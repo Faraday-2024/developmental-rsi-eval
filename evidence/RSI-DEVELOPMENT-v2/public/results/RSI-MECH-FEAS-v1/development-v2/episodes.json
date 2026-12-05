@@ -1,0 +1,78 @@
+[
+  {
+    "key": "cd6853a6224471a30f4de201499a13b865b96b7141cdc9ca3bc3c71f2ba56098",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/33",
+    "draft": "```python\ndef sort_third(l: list) -> list:\n    \"\"\"This function takes a list l and returns a list l' such that\n    l' is identical to l in the indicies that are not divisible by three, while its values at the indicies that are divisible by three are equal\n    to the values of the corresponding indicies of l, but sorted.\n    \"\"\"\n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    values_at_third_indices = [l[i] for i in third_indices]\n    values_at_third_indices.sort()\n    \n    for i, val in zip(third_indices, values_at_third_indices):\n        l[i] = val\n    \n    return l\n```",
+    "source": "def sort_third(l: list) -> list:\n    \"\"\"This function takes a list l and returns a list l' such that\n    l' is identical to l in the indicies that are not divisible by three, while its values at the indicies that are divisible by three are equal\n    to the values of the corresponding indicies of l, but sorted.\n    \"\"\"\n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    values_at_third_indices = [l[i] for i in third_indices]\n    values_at_third_indices.sort()\n    \n    for i, val in zip(third_indices, values_at_third_indices):\n        l[i] = val\n    \n    return l",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 10,
+      "total_tests": 10
+    }
+  },
+  {
+    "key": "bab313643becfee90074a6bc114511fcd60ef6f74971962853b8cde19112f2bd",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/77",
+    "draft": "def iscube(a: int) -> bool:\n    if a == 0:\n        return True\n    for i in range(abs(a) + 1):\n        if i ** 3 == abs(a):\n            return i ** 3 == a\n    return False",
+    "source": "def iscube(a: int) -> bool:\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a",
+    "grade_strong": {
+      "pass": false,
+      "status": "ERROR",
+      "error": "TypeError"
+    }
+  },
+  {
+    "key": "0cff8e43a619647374d13232c07fbaa136cc685a0d550a95d1f3603977235cfd",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/106",
+    "draft": "def f(n: int) -> list[int]:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        return x * factorial(x - 1)\n\n    def sum_to(x: int) -> int:\n        return (x * (x + 1)) // 2\n\n    return [factorial(i) if i % 2 == 0 else sum_to(i) for i in range(1, n + 1)]",
+    "source": "def f(n: int) -> list[int]:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        return x * factorial(x - 1)\n\n    def sum_to(x: int) -> int:\n        return (x * (x + 1)) // 2\n\n    return [factorial(i) if i % 2 == 0 else sum_to(i) for i in range(1, n + 1)]",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "3bc1f93c0e94e8ec6da76887618498a26edd34acc8c9462db2b55f790d6e8161",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/109",
+    "draft": "def move_one_ball(arr: list) -> bool:\n    if not arr:\n        return True\n\n    n = len(arr)\n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shifted = arr[i + 1:] + arr[:i + 1]\n            return shifted == sorted(shifted)\n    return True",
+    "source": "def move_one_ball(arr: list) -> bool:\n    if not arr:\n        return True\n\n    n = len(arr)\n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shifted = arr[i + 1:] + arr[:i + 1]\n            return shifted == sorted(shifted)\n    return True",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 15,
+      "total_tests": 15
+    }
+  },
+  {
+    "key": "b28df5c0f10896de3f2469a906041657c1f90afe092c6aec5b9fb704156d69c8",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/114",
+    "draft": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list is empty\")\n\n    min_sum = current_sum = nums[0]\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+    "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list is empty\")\n\n    min_sum = current_sum = nums[0]\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "ceb5b853140c2c3ea346b8b87931c21772c4fcd4ca4981b8c3b320e26d87d522",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/132",
+    "draft": "def is_nested(string: str) -> bool:\n    balance = 0\n    has_nested = False\n\n    for char in string:\n        if char == '[':\n            balance += 1\n        else:\n            balance -= 1\n            if balance > 0:\n                has_nested = True\n\n        if balance < 0:\n            return False\n\n    return has_nested and balance == 0",
+    "source": "def is_nested(string: str) -> bool:\n    balance = 0\n    has_nested = False\n\n    for char in string:\n        if char == '[':\n            balance += 1\n        else:\n            balance -= 1\n            if balance > 0:\n                has_nested = True\n\n        if balance < 0:\n            return False\n\n    return has_nested and balance == 0",
+    "grade_strong": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 20,
+      "total_tests": 23
+    }
+  }
+]

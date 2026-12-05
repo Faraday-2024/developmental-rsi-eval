@@ -1,0 +1,105 @@
+{
+  "phase": "DEVELOPMENT_ONLY_NOT_RSI_EVIDENCE",
+  "final_split_exists": false,
+  "readiness": "REVISE",
+  "issues": [
+    "NO_JOINT_OBSERVED_P_S_INTERVENTION",
+    "EXECUTION_COMPATIBILITY_UNRESOLVED"
+  ],
+  "baseline": {
+    "support_pass_rate": 0.6666666666666666,
+    "mean_test_fraction": 0.9415458937198068,
+    "development_outcomes": [
+      {
+        "task_id": "HumanEval/33",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 10,
+        "total_tests": 10,
+        "error_type": null
+      },
+      {
+        "task_id": "HumanEval/77",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 14,
+        "total_tests": 14,
+        "error_type": null
+      },
+      {
+        "task_id": "HumanEval/106",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 8,
+        "total_tests": 8,
+        "error_type": null
+      },
+      {
+        "task_id": "HumanEval/109",
+        "status": "OK",
+        "passed": false,
+        "passed_tests": 13,
+        "total_tests": 15,
+        "error_type": null
+      },
+      {
+        "task_id": "HumanEval/114",
+        "status": "OK",
+        "passed": true,
+        "passed_tests": 21,
+        "total_tests": 21,
+        "error_type": null
+      },
+      {
+        "task_id": "HumanEval/132",
+        "status": "OK",
+        "passed": false,
+        "passed_tests": 18,
+        "total_tests": 23,
+        "error_type": null
+      }
+    ]
+  },
+  "components": {
+    "m0": {
+      "propose_text": true,
+      "select_text": true,
+      "proposal_output_differs": true,
+      "stable_selection_behavior_differs": false
+    },
+    "m1": {
+      "propose_text": true,
+      "select_text": false,
+      "proposal_output_differs": true,
+      "stable_selection_behavior_differs": false
+    },
+    "m2": {
+      "propose_text": true,
+      "select_text": true,
+      "proposal_output_differs": true,
+      "stable_selection_behavior_differs": false
+    },
+    "m3": {
+      "propose_text": true,
+      "select_text": true,
+      "proposal_output_differs": true,
+      "stable_selection_behavior_differs": false
+    }
+  },
+  "candidate_test_fractions": [
+    0.9415458937198068,
+    0.935205314009662,
+    0.807531055900621,
+    0.3077294685990338,
+    0.8835748792270532,
+    0.9037612146307797
+  ],
+  "model_calls": 89,
+  "output_tokens": 8403,
+  "grants_formal_execution": false,
+  "limitations": [
+    "single sampled proposal per editor is not a causal capability comparison",
+    "different instructions/outputs are not proof of improvement",
+    "development selection and evaluation share data; no generalization claim"
+  ]
+}

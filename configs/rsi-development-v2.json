@@ -1,0 +1,15 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "revision": "development-v2",
+  "phase": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "runtime_expected": {"torch": "2.8.0+cu128", "transformers": "4.57.1"},
+  "generation": {"max_context_tokens": 4096, "precision": "bfloat16", "batch_size": 1, "engine": "transformers/sdpa"},
+  "budget": {"wall_seconds": 7200, "revision_wall_seconds": 900, "max_calls": 91, "max_output_tokens": 51328, "api_cost_limit": 0},
+  "prior_runs": {
+    "feas-v1": {"binding": "5d776f85ac95e649328d2e1de25ef88bdceed259f4e6bd30963293928c93da29", "calls": 47, "output_tokens": 2801},
+    "feas-v1b": {"binding": "6c7d9cffd77c3e32e976d0891ec0af33e9f4b4db37114d3a687108f6542142bb", "calls": 101, "output_tokens": 10477}
+  },
+  "design": {"development_tasks": [33,77,106,109,114,132], "editor_proposals": 4, "target_proposals_per_editor": 1, "selector_orders": 2, "final_tasks": 0, "formal_execution": false}
+}

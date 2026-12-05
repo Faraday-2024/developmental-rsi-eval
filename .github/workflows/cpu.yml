@@ -26,6 +26,8 @@ jobs:
           python scripts/verify_rsi_runtime_sources.py
           python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1
           python scripts/analyze_rsi_mechanism.py --root evidence/RSI-MECH-FEAS-v1/public --run-id feas-v1b
+          python scripts/analyze_rsi_development_v2.py --root evidence/RSI-DEVELOPMENT-v2/public --revision development-v2
+          python scripts/analyze_rsi_development_v2.py --root evidence/RSI-DEVELOPMENT-v2b/public --revision development-v2b
   cpu-tests:
     runs-on: ubuntu-22.04
     timeout-minutes: 20

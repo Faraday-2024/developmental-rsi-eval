@@ -1,0 +1,37 @@
+{
+  "sha256": "93cba5cea133cfb55fd6c36aa8f7fdd3d6bd2fb4d1211adef2e131ebeb84d408",
+  "binding": {
+    "files": {
+      "configs/rsi-development-v2b.json": "dbe8f65d1735cd47a66cb015e00cb0bdd8db487223d5a7ead24d8951abbc8f54",
+      "manifests/rsi-development-v2b.json": "e99c16f179d2a9e0357c712b6f67c43c06461952057c4196c33ffe1988e4147a",
+      "manifests/rsi-model-assets-v1.json": "e2a4fbc6b6cef40c4fc32da2329d80de6508cced6d2b0aa54395e10df53d2001",
+      "src/dev_eval/backend.py": "671529a9aff0b58da8dc66afa65dac53acd00bb059578d6dcd542cbc376e547b",
+      "src/dev_eval/common.py": "29c8249b2b95d56ebcb041924705bd4300f3dfedeef5a93b58ae059d20d8f8b2",
+      "src/dev_eval/store.py": "342d594c3dbb123a321de1aa21227323b858a827a348f697708cbf8e87e602b8",
+      "src/dev_eval/supervision.py": "68099cc15928fbef1a5abc9ab2aa32667dc57c516cb7a1729cb404736e56b193",
+      "src/rsi_development_v2b/__init__.py": "8f580c57e976769654802a0ceebadb51712bde21a9d34980903d2a690b0aa2c0",
+      "src/rsi_development_v2b/executor.py": "23a26a6d1cae93bf049b04013a19f86e7e8bd5b4f2ecbc8ac380ea2cbc7dcc98",
+      "src/rsi_development_v2b/run.py": "3b02c0f552962ccecf4ac661a74b431403fee7880f2c26161dc75f86eaa626fe",
+      "src/rsi_development_v2b/study.py": "7cb749b81497f839544d015d020d6dbfcf99a74537de45667262945d0777d515",
+      "src/rsi_mechanism/__init__.py": "a7d4e1f61ab0929de750290058c97621940f91bd772b6b9dcc81ca9b8a262203",
+      "src/rsi_mechanism/backend.py": "f2a374d6cc6a5d2f437701700b389ee7bb24addee78bbc07f09e24721c519055",
+      "src/rsi_mechanism/core.py": "74c9c2bb0972d5edc7b3c70c16c9db7804c3acef3f9987b44495104dba738d73",
+      "src/rsi_mechanism/engine.py": "b4a72b9ac05a835593d11024e9d23031adaa34f0c4c59c0ea87b7962c182d2fd",
+      "src/rsi_mechanism/journal.py": "32fbe0378883011a5f14b9a1fcf0a39bed91e09dea9e3356eab0a5410dd8cdc4",
+      "src/rsi_mechanism/prepare.py": "8fd2cc5a4e724de126a0ad9b4ef70c7069de8bfbe74969aa4b8d3a5d3409692a",
+      "src/rsi_mechanism/run.py": "e035fac3bf78dd345d3e290ffab4e08513bcde582951ba5d7bcb54f0399705d5",
+      "src/rsi_mechanism/sandbox.py": "a5e69a870bcbcae9c84ba5c35e42c702dd354cc5a921de0cbf74e8962799ee49"
+    },
+    "private_sha256": "d9852cc30a7b31ffe1c0cb9e72dfe5eb13dc8cc689b911bdb1597f15d92b31fb",
+    "workspace": "/root/rivermind-data/rsi-mechanism-study",
+    "budget": {
+      "wall_seconds": 7200,
+      "revision_wall_seconds": 900,
+      "max_calls": 91,
+      "max_output_tokens": 51328,
+      "api_cost_limit": 0
+    },
+    "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  }
+}

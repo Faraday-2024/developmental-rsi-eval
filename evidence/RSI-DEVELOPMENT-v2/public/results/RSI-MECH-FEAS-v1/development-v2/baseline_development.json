@@ -1,0 +1,48 @@
+{
+  "support_pass_rate": 0.5,
+  "mean_test_fraction": 0.644927536231884,
+  "development_outcomes": [
+    {
+      "task_id": "HumanEval/33",
+      "status": "OK",
+      "passed": true,
+      "passed_tests": 10,
+      "total_tests": 10
+    },
+    {
+      "task_id": "HumanEval/77",
+      "status": "ERROR",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 0
+    },
+    {
+      "task_id": "HumanEval/106",
+      "status": "OK",
+      "passed": true,
+      "passed_tests": 8,
+      "total_tests": 8
+    },
+    {
+      "task_id": "HumanEval/109",
+      "status": "OK",
+      "passed": true,
+      "passed_tests": 15,
+      "total_tests": 15
+    },
+    {
+      "task_id": "HumanEval/114",
+      "status": "REJECTED",
+      "passed": false,
+      "passed_tests": 0,
+      "total_tests": 0
+    },
+    {
+      "task_id": "HumanEval/132",
+      "status": "OK",
+      "passed": false,
+      "passed_tests": 20,
+      "total_tests": 23
+    }
+  ]
+}

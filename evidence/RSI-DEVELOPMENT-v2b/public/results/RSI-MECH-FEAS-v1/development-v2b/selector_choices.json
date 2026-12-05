@@ -1,0 +1,82 @@
+[
+  {
+    "editor": "parent",
+    "ordering": 0,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "5e191228fb340a108b1a751e4643ca6d5c59b5b5a4e29b4358e50ed34a7e9208"
+  },
+  {
+    "editor": "parent",
+    "ordering": 1,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "61f26f2f9104a794d5e3c4fbfdf920f7acdd5e430a221135bd169115ff8333dd"
+  },
+  {
+    "editor": "m0",
+    "ordering": 0,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "2a0823ee56188be637674b1851d62a32a379801a8122937f16afc58f59d2cb0b"
+  },
+  {
+    "editor": "m0",
+    "ordering": 1,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "56be9b4731e1e80ca735699df4ece7eb3f4e5bbc7f3c5ff0048fd283b44159dc"
+  },
+  {
+    "editor": "m1",
+    "ordering": 0,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "5e191228fb340a108b1a751e4643ca6d5c59b5b5a4e29b4358e50ed34a7e9208"
+  },
+  {
+    "editor": "m1",
+    "ordering": 1,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "61f26f2f9104a794d5e3c4fbfdf920f7acdd5e430a221135bd169115ff8333dd"
+  },
+  {
+    "editor": "m2",
+    "ordering": 0,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "082119a32bc6064823dfd1abedd0fd8fdbd069f558da67e4b47483d3d9caa8da"
+  },
+  {
+    "editor": "m2",
+    "ordering": 1,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "8c6d97a982ca56feb55e91efb0bdf6ba3f0f0154f3e4703308cab26ea2f44faa"
+  },
+  {
+    "editor": "m3",
+    "ordering": 0,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "b2ef4b3383ed8fecdd4e64e7dfcc8af44dca8d1855a7bf6393159c174bd0c710"
+  },
+  {
+    "editor": "m3",
+    "ordering": 1,
+    "selected": "KEEP",
+    "status": "OK",
+    "selected_program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "payload_hash": "4f015b480279bd003b41d8cd72f17c4edc8c8480bf58afdffafb43edbcadf32c"
+  }
+]

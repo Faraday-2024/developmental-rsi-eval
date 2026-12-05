@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## RSI-DEVELOPMENT-v2 / v2b (2026-12-05): development remediation executed
+
+Researcher requested continuation of the three development remediations. v2 stopped after 12 calls due to mixed ordinary runtime error/platform rejection. Separate v2b self-review and exact binding permitted explicit ValueError/TypeError raises and per-case ordinary error reporting; old code and records unchanged. Same six fresh development tasks, no final split. v2b completed 89 calls, four meta proposals and five target proposals; none exceeded KEEP's visible 4/6 task score or 0.941546 mean case fraction. Ten selector decisions all kept KEEP, zero regret on visible scores, no evidence of selector oversight. 36 episodes: 30 OK, 2 WRONG_RUNTIME, 4 contract REJECTED. Formal readiness REVISE. New 101 calls/9490 output tokens/199.275739 seconds; cumulative with original feasibility 249 calls/22768 output tokens/466.346535 seconds under original cap. Linux 178 passed/1 missing-old-manifest skip; engineering reconstruction PASS, independent scientific confirmation pending. Report: reports/RSI-DEVELOPMENT-v2.md.
+
 ## RSI-MECH-FEAS-v1 / v1b (2026-12-05): redesigned, implemented and executed
 
 Researcher instructed redesign and start on the current RSI main line; later supplied 30126 GPU instance. One shared bounded feasibility study, Qwen2.5-7B / 4090 D BF16. v1: 47 calls, request/output-wrapper issue; v1b: 101 calls on fresh disjoint tasks, valid schema but identical meta program. Total 148 calls, 13278 output tokens, 267.070796 seconds, API 0, training 0. Original records preserved. Final Linux suite 158 passed / 1 missing-old-manifest skip. Exact trace/metric reconstruction PASS; scientific readiness REVISE (degenerate P/S intervention and material restricted-code rejection). Added development-only admission checks; no formal RSI claim. Report: reports/RSI-MECH-FEAS-v1.md. Old EXP-001 evidence unchanged.
