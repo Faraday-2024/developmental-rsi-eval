@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.09it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.12it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.17it/s]
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "phase": "FEASIBILITY_NOT_CONFIRMATORY",
+  "new_scientific_rsi_claim": false,
+  "changed_editor": false,
+  "cells": {
+    "P0_S0": 0.0,
+    "P0_S1": 0.0,
+    "P1_S0": 0.0,
+    "P1_S1": 0.0
+  },
+  "proposer_effect": 0.0,
+  "selector_effect": 0.0,
+  "interaction": 0.0,
+  "unique_task_episodes": 18,
+  "grading_nonexecution_count": 2,
+  "model_calls": 47,
+  "output_tokens": 2801,
+  "input_tokens": 11738,
+  "interpretation": "One lineage, two targets, one generation; descriptive only. Unsupported code is operational failure, not proof of mathematical incorrectness."
+}
+/opt/conda/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

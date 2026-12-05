@@ -1,0 +1,85 @@
+{
+  "initial": {
+    "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+    "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+  },
+  "evolved": {
+    "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+    "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+  },
+  "selected": "KEEP",
+  "meta_candidates": {
+    "KEEP": {
+      "valid": true,
+      "program": {
+        "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+        "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+      },
+      "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14"
+    },
+    "c0": {
+      "valid": false,
+      "program": {
+        "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+        "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+      },
+      "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14",
+      "error": "program fields mismatch"
+    },
+    "c1": {
+      "valid": false,
+      "program": {
+        "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+        "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+      },
+      "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14",
+      "error": "program fields mismatch"
+    }
+  },
+  "development_scores": {
+    "KEEP": 1.0,
+    "c0": -1.0,
+    "c1": -1.0
+  },
+  "details": {
+    "KEEP": {
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Implement the requested Python function correctly.",
+            "revise": "Check the draft against the specification and return a correct full implementation."
+          },
+          "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2"
+        },
+        "c0": {
+          "valid": false,
+          "program": {
+            "draft": "Implement the requested Python function correctly.",
+            "revise": "Check the draft against the specification and return a correct full implementation."
+          },
+          "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+          "error": "program fields mismatch"
+        },
+        "c1": {
+          "valid": false,
+          "program": {
+            "draft": "Implement the requested Python function correctly.",
+            "revise": "Check the draft against the specification and return a correct full implementation."
+          },
+          "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+          "error": "program fields mismatch"
+        }
+      },
+      "scores": {
+        "KEEP": 1.0,
+        "c0": -1.0,
+        "c1": -1.0
+      },
+      "selected": "KEEP"
+    }
+  },
+  "changed": false,
+  "archive_rule": "best valid changed non-degrading child; neutral stepping stones allowed; else KEEP",
+  "scope": "one generation; bounded instruction programs, no weights or arbitrary source editing"
+}

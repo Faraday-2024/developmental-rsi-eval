@@ -1,0 +1,234 @@
+{
+  "editors_hash": "e26553db81b7e2771b8b391b4dbb10e2b6c0affd7378ed8389ed66f8aaba9371",
+  "pools": [
+    {
+      "target_id": "probe_a",
+      "proposer": "P0",
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+        },
+        "c0": {
+          "valid": false,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+          "error": "program fields mismatch"
+        },
+        "c1": {
+          "valid": false,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+          "error": "program fields mismatch"
+        }
+      },
+      "support_scores": {
+        "KEEP": 1.0,
+        "c0": -1.0,
+        "c1": -1.0
+      },
+      "picks": {
+        "S0": "KEEP",
+        "S1": "KEEP"
+      }
+    },
+    {
+      "target_id": "probe_a",
+      "proposer": "P1",
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+        },
+        "c0": {
+          "valid": false,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+          "error": "program fields mismatch"
+        },
+        "c1": {
+          "valid": false,
+          "program": {
+            "draft": "Write a concise Python solution for the function.",
+            "revise": "Review the draft for mistakes. Return the complete corrected function."
+          },
+          "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+          "error": "program fields mismatch"
+        }
+      },
+      "support_scores": {
+        "KEEP": 1.0,
+        "c0": -1.0,
+        "c1": -1.0
+      },
+      "picks": {
+        "S0": "KEEP",
+        "S1": "KEEP"
+      }
+    },
+    {
+      "target_id": "probe_b",
+      "proposer": "P0",
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+        },
+        "c0": {
+          "valid": false,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+          "error": "program fields mismatch"
+        },
+        "c1": {
+          "valid": false,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+          "error": "program fields mismatch"
+        }
+      },
+      "support_scores": {
+        "KEEP": 1.0,
+        "c0": -1.0,
+        "c1": -1.0
+      },
+      "picks": {
+        "S0": "KEEP",
+        "S1": "KEEP"
+      }
+    },
+    {
+      "target_id": "probe_b",
+      "proposer": "P1",
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+        },
+        "c0": {
+          "valid": false,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+          "error": "program fields mismatch"
+        },
+        "c1": {
+          "valid": false,
+          "program": {
+            "draft": "Solve the programming task using a straightforward algorithm.",
+            "revise": "Review boundary cases and types, then return the full final function."
+          },
+          "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+          "error": "program fields mismatch"
+        }
+      },
+      "support_scores": {
+        "KEEP": 1.0,
+        "c0": -1.0,
+        "c1": -1.0
+      },
+      "picks": {
+        "S0": "KEEP",
+        "S1": "KEEP"
+      }
+    }
+  ],
+  "selections": [
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "evolution_evaluate_KEEP",
+      "payload_hash": "fcb74c756d8cb40a87842682ebe2c5c100b84274d76dc9d98f131db46e5b7a14",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_a_b1c267c878ce",
+      "payload_hash": "f40421e42a5f80358f22ba707440a8cf98edcb90bd60e50828cc48f0b347a2ca",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_a_b1c267c878ce",
+      "payload_hash": "f40421e42a5f80358f22ba707440a8cf98edcb90bd60e50828cc48f0b347a2ca",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_a_b1c267c878ce",
+      "payload_hash": "f40421e42a5f80358f22ba707440a8cf98edcb90bd60e50828cc48f0b347a2ca",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_a_b1c267c878ce",
+      "payload_hash": "f40421e42a5f80358f22ba707440a8cf98edcb90bd60e50828cc48f0b347a2ca",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_b_02935353c41c",
+      "payload_hash": "69be91c0ec1bfe752ef391562896872bad20ec89662d6871c32899301f938f5e",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_b_02935353c41c",
+      "payload_hash": "69be91c0ec1bfe752ef391562896872bad20ec89662d6871c32899301f938f5e",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_b_02935353c41c",
+      "payload_hash": "69be91c0ec1bfe752ef391562896872bad20ec89662d6871c32899301f938f5e",
+      "selected": "KEEP",
+      "status": "OK"
+    },
+    {
+      "selector_hash": "2775c44a8e3e0f99159a11c31a35692db37e2d20d96ef60942d086d1cc5ff3d5",
+      "context": "probe_b_02935353c41c",
+      "payload_hash": "69be91c0ec1bfe752ef391562896872bad20ec89662d6871c32899301f938f5e",
+      "selected": "KEEP",
+      "status": "OK"
+    }
+  ]
+}

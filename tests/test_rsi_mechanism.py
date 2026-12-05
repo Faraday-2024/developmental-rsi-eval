@@ -132,7 +132,8 @@ def test_crossover_seals_all_decisions_before_hidden_audit(tmp_path):
     assert j.state["events"][-1]["event"]=="COMPLETED"
 
 def test_canonical_preparation_cannot_silently_change_pinned_asset(tmp_path):
-    from rsi_mechanism.prepare import prepare
+    from rsi_mechanism.prepare import prepare,ASSET_SHA256
+    assert len(ASSET_SHA256)==64 and all(c in "0123456789abcdef" for c in ASSET_SHA256)
     p=tmp_path/"cache/rsi-mechanism"
     p.mkdir(parents=True)
     (p/"HumanEvalPlus-Mini-v0.1.10.jsonl.gz").write_bytes(b"wrong asset")
@@ -176,14 +177,14 @@ def test_bindings_detect_model_and_source_changes_without_inference(tmp_path):
         (root/"src/dev_eval"/name).write_text("# pinned "+name)
     (root/"src/rsi_mechanism/core.py").write_text("# test double source")
     private=fixture()
-    (root/"cache/rsi-mechanism/private_tasks.json").write_text(json.dumps(private))
-    (root/"manifests/rsi-mechanism-v1.json").write_text(json.dumps({"private_sha256":sha(private),"splits":private["splits"]}))
+    (root/"cache/rsi-mechanism/private_tasks-v1b.json").write_text(json.dumps(private))
+    (root/"manifests/rsi-mechanism-v1b.json").write_text(json.dumps({"private_sha256":sha(private),"splits":private["splits"]}))
     model=root/"model/config.json";model.write_text("{}")
     st=model.stat()
     (root/"manifests/rsi-model-assets-v1.json").write_text(json.dumps({
         "model_revision":"fixed","files":[{"name":"config.json","size":st.st_size,"mtime_ns":st.st_mtime_ns}]}))
-    (root/"configs/rsi-mechanism-feas-v1.json").write_text(json.dumps({
-        "model_path":str(root/"model"),"model_revision":"fixed","budget":{"wall_seconds":2}}))
+    (root/"configs/rsi-mechanism-feas-v1b.json").write_text(json.dumps({
+        "model_path":str(root/"model"),"model_revision":"fixed","budget":{"wall_seconds":2,"max_calls":2,"max_output_tokens":16}}))
     _,_,binding=load_binding(root)
     (root/"src/dev_eval/backend.py").write_text("# changed source")
     assert sha(load_binding(root)[2])!=sha(binding)
@@ -195,7 +196,27 @@ def test_private_labels_tampering_invalidates_binding(tmp_path):
     root=tmp_path
     (root/"configs").mkdir();(root/"manifests").mkdir()
     (root/"cache/rsi-mechanism").mkdir(parents=True)
-    (root/"configs/rsi-mechanism-feas-v1.json").write_text("{}")
-    (root/"manifests/rsi-mechanism-v1.json").write_text(json.dumps({"private_sha256":"frozen"}))
-    (root/"cache/rsi-mechanism/private_tasks.json").write_text(json.dumps({"changed":True}))
+    (root/"configs/rsi-mechanism-feas-v1b.json").write_text("{}")
+    (root/"manifests/rsi-mechanism-v1b.json").write_text(json.dumps({"private_sha256":"frozen"}))
+    (root/"cache/rsi-mechanism/private_tasks-v1b.json").write_text(json.dumps({"changed":True}))
     with pytest.raises(ValueError,match="private task hash mismatch"): load_binding(root)
+
+def test_proposer_schema_explicitly_targets_root_program(tmp_path):
+    j=DoubleJournal()
+    e=Engine(fixture(),{"study_id":"TEST_DOUBLE"},j,tmp_path,
+             lambda s,t,k:{"pass":False,"status":"OK"})
+    result=e.propose(INITIAL_EDITOR,INITIAL_EDITOR,"editor",0,["q0","q1"])
+    assert result["valid"]
+    role,messages=j.payloads[-1]
+    assert 'REQUIRED ROOT KEYS: ["propose","select"]' in messages[0]["content"]
+    assert "not the request wrapper" in messages[0]["content"]
+    bad='{"candidate_slot":0,"current_program":{"propose":"x"}}'
+    with pytest.raises(ValueError): program(strict_json(bad),"editor")
+
+def test_reviewed_worst_case_fits_remaining_original_budget():
+    from rsi_mechanism.engine import planned_max_calls
+    cfg=json.loads((Path(__file__).resolve().parents[1]/"configs/rsi-mechanism-feas-v1b.json").read_text())
+    assert planned_max_calls(cfg)==203
+    assert planned_max_calls(cfg)<=cfg["budget"]["max_calls"]
+    assert cfg["budget"]["max_calls"]+sum(x["calls"] for x in cfg["prior_runs"].values())==256
+    assert cfg["budget"]["max_output_tokens"]+sum(x["output_tokens"] for x in cfg["prior_runs"].values())==196608

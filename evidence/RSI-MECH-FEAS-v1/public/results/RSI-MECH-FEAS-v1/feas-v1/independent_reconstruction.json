@@ -1,0 +1,57 @@
+{
+  "status": "PASS_ENGINEERING_TRACE_AND_EXACT_RECONSTRUCTION",
+  "run_id": "feas-v1",
+  "binding": "5d776f85ac95e649328d2e1de25ef88bdceed259f4e6bd30963293928c93da29",
+  "scientific_validation": "NOT_ESTABLISHED",
+  "cells": {
+    "P0_S0": 0.0,
+    "P0_S1": 0.0,
+    "P1_S0": 0.0,
+    "P1_S1": 0.0
+  },
+  "effects": {
+    "proposer_effect": 0.0,
+    "selector_effect": 0.0,
+    "interaction": 0.0
+  },
+  "initial_target_scores": {
+    "probe_a": 0.75,
+    "probe_b": 0.75
+  },
+  "ceiling_risk": false,
+  "floor_risk": false,
+  "changed_editor": false,
+  "valid_target_proposals": 0,
+  "target_proposal_slots": 8,
+  "selector_status": {
+    "OK": 9
+  },
+  "grading_status": {
+    "OK": 16,
+    "ERROR": 1,
+    "REJECTED": 1
+  },
+  "roles": {
+    "propose_editor": 2,
+    "propose_target": 6,
+    "task_draft": 18,
+    "task_revise": 18,
+    "select": 3
+  },
+  "finish_reason": {
+    "stop": 47
+  },
+  "model_calls": 47,
+  "input_tokens": 11738,
+  "output_tokens": 2801,
+  "generation_seconds": 52.29389303829521,
+  "peak_vram_bytes": 15330816000,
+  "cumulative_calls": 148,
+  "cumulative_output_tokens": 13278,
+  "cumulative_wall_seconds": 267.07079604361206,
+  "limitations": [
+    "one lineage, one generation, two small instruction-program targets",
+    "known pure-function subset; operational Python restriction failures kept explicit",
+    "no confirmatory test, causal neural claim or sustained RSI conclusion"
+  ]
+}

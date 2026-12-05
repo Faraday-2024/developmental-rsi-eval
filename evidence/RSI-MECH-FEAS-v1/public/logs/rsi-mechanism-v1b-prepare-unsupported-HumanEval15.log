@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/rivermind-data/rsi-mechanism-study/src/rsi_mechanism/prepare.py", line 60, in <module>
+    prepare(p.parse_args().root)
+  File "/root/rivermind-data/rsi-mechanism-study/src/rsi_mechanism/prepare.py", line 35, in prepare
+    raise RuntimeError("Unsupported canonical reference; never silently replace task: "+ident+" "+str(result))
+RuntimeError: Unsupported canonical reference; never silently replace task: HumanEval/15 {'status': 'ERROR', 'error': 'Unsupported'}

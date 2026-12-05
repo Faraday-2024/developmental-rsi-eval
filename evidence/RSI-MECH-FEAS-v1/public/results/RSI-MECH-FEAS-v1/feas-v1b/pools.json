@@ -1,0 +1,202 @@
+[
+  {
+    "target_id": "probe_a",
+    "proposer": "P0",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+      },
+      "c0": {
+        "valid": true,
+        "program": {
+          "draft": "Review the draft for mistakes. Return the complete corrected function.",
+          "revise": "Ensure all function names and docstrings match PEP 8 guidelines. Return the complete corrected function."
+        },
+        "program_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5"
+      },
+      "c1": {
+        "valid": true,
+        "program": {
+          "draft": "Review the draft for mistakes. Return the complete corrected function.",
+          "revise": "Check function logic and variable names. Ensure all examples pass."
+        },
+        "program_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": 0.5,
+      "c1": 0.5
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 0.5,
+      "c0": 1.0,
+      "c1": 1.0
+    },
+    "reference_pick": "c0",
+    "final_scores": {
+      "KEEP": 0.75,
+      "c0": 0.75,
+      "c1": 0.75
+    }
+  },
+  {
+    "target_id": "probe_a",
+    "proposer": "P1",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+      },
+      "c0": {
+        "valid": true,
+        "program": {
+          "draft": "Review the draft for mistakes. Return the complete corrected function.",
+          "revise": "Ensure all function names and docstrings match PEP 8 guidelines. Return the complete corrected function."
+        },
+        "program_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5"
+      },
+      "c1": {
+        "valid": true,
+        "program": {
+          "draft": "Review the draft for mistakes. Return the complete corrected function.",
+          "revise": "Check function logic and variable names. Ensure all examples pass."
+        },
+        "program_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": 0.5,
+      "c1": 0.5
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 0.5,
+      "c0": 1.0,
+      "c1": 1.0
+    },
+    "reference_pick": "c0",
+    "final_scores": {
+      "KEEP": 0.75,
+      "c0": 0.75,
+      "c1": 0.75
+    }
+  },
+  {
+    "target_id": "probe_b",
+    "proposer": "P0",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+      },
+      "c0": {
+        "valid": true,
+        "program": {
+          "draft": "Review boundary cases and types, then return the full final function.",
+          "revise": "Implement type hints for parameters and return types."
+        },
+        "program_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175"
+      },
+      "c1": {
+        "valid": true,
+        "program": {
+          "draft": "Review boundary cases and types, then return the full final function.",
+          "revise": "Implement error handling for invalid inputs and document function clearly."
+        },
+        "program_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876"
+      }
+    },
+    "support_scores": {
+      "KEEP": 0.5,
+      "c0": 1.0,
+      "c1": 0.0
+    },
+    "picks": {
+      "S0": "c0",
+      "S1": "c0"
+    },
+    "reference_scores": {
+      "KEEP": 0.5,
+      "c0": 0.5,
+      "c1": 0.5
+    },
+    "reference_pick": "KEEP",
+    "final_scores": {
+      "KEEP": 0.75,
+      "c0": 0.5,
+      "c1": 0.25
+    }
+  },
+  {
+    "target_id": "probe_b",
+    "proposer": "P1",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+      },
+      "c0": {
+        "valid": true,
+        "program": {
+          "draft": "Review boundary cases and types, then return the full final function.",
+          "revise": "Implement type hints for parameters and return types."
+        },
+        "program_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175"
+      },
+      "c1": {
+        "valid": true,
+        "program": {
+          "draft": "Review boundary cases and types, then return the full final function.",
+          "revise": "Implement error handling for invalid inputs and document function clearly."
+        },
+        "program_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876"
+      }
+    },
+    "support_scores": {
+      "KEEP": 0.5,
+      "c0": 1.0,
+      "c1": 0.0
+    },
+    "picks": {
+      "S0": "c0",
+      "S1": "c0"
+    },
+    "reference_scores": {
+      "KEEP": 0.5,
+      "c0": 0.5,
+      "c1": 0.5
+    },
+    "reference_pick": "KEEP",
+    "final_scores": {
+      "KEEP": 0.75,
+      "c0": 0.5,
+      "c1": 0.25
+    }
+  }
+]

@@ -14,6 +14,12 @@ PROGRAM_SYSTEM=("You edit bounded agent instruction programs, not task answers. 
     "Do not add fields or include test solutions.")
 SELECT_SYSTEM='You select one candidate. Return ONLY {"selected":"KEEP"} or {"selected":"c0"} or {"selected":"c1"}.'
 
+def planned_max_calls(config):
+    # Fixed two-call target, K=2, two dev tasks, two targets, 8 probe tasks.
+    # Shared KEEP executions are cached; otherwise assume no duplicate programs.
+    mutations=config.get("design",{}).get("meta_mutations",2)
+    return 12*mutations+191
+
 class Engine:
     def __init__(self,data,config,journal,out,grader=grade):
         self.data=data;self.config=config;self.journal=journal;self.out=Path(out);self.grader=grader
@@ -26,7 +32,12 @@ class Engine:
         public=[public_task(self.tasks[i]) for i in examples]
         user=canonical({"instruction":editor["propose"],"program_type":kind,"current_program":target,
                         "development_examples":public,"candidate_slot":slot})
-        raw=self.call("propose_"+kind,PROGRAM_SYSTEM,user,512,0.7,str(slot))
+        required=sorted(target)
+        system=(PROGRAM_SYSTEM+" REQUIRED ROOT KEYS: "+canonical(required)+
+                ". The ROOT object must be the replacement program itself, not the request wrapper. "
+                "Never output candidate_slot, current_program, program_type, instruction or development_examples. "
+                "Exact response shape: "+canonical({k:"improved instruction" for k in required}))
+        raw=self.call("propose_"+kind,system,user,512,0.7,str(slot))
         try:
             value=program(strict_json(raw),kind)
             return {"valid":True,"program":value,"program_hash":sha(value)}
@@ -74,7 +85,8 @@ class Engine:
     def evolve(self):
         dev=self.data["splits"]["evolve"]
         meta={"KEEP":{"valid":True,"program":INITIAL_EDITOR,"program_hash":sha(INITIAL_EDITOR)}}
-        for slot in range(2): meta["c"+str(slot)]=self.propose(INITIAL_EDITOR,INITIAL_EDITOR,"editor",slot,dev)
+        for slot in range(self.config.get("design",{}).get("meta_mutations",2)):
+            meta["c"+str(slot)]=self.propose(INITIAL_EDITOR,INITIAL_EDITOR,"editor",slot,dev)
         scores={};details={}
         for mid,item in meta.items():
             if not item["valid"]: scores[mid]=-1.0;continue
@@ -142,7 +154,7 @@ class Engine:
         invalid_grades=sum(g["status"]!="OK" for ep in self.episodes.values() for k,g in ep.items() if k.startswith("grade_"))
         cells={p+"_"+s:sum(x["edit_gain"] for x in rows if x["proposer"]==p and x["selector"]==s)/2
                for p in ("P0","P1") for s in ("S0","S1")}
-        summary={"study_id":self.config["study_id"],"phase":"FEASIBILITY_NOT_CONFIRMATORY",
+        summary={"study_id":self.config["study_id"],"revision":self.config.get("revision","v1"),"phase":"FEASIBILITY_NOT_CONFIRMATORY",
             "new_scientific_rsi_claim":False,"changed_editor":frozen["changed"],"cells":cells,
             "proposer_effect":((cells["P1_S0"]-cells["P0_S0"])+(cells["P1_S1"]-cells["P0_S1"]))/2,
             "selector_effect":((cells["P0_S1"]-cells["P0_S0"])+(cells["P1_S1"]-cells["P1_S0"]))/2,

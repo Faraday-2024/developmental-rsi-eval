@@ -1,0 +1,79 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "status": "PASS",
+  "scope": "BOUNDED_ENGINEERING_FEASIBILITY_ONLY",
+  "reviewer": "Codex self-review; not independent confirmation",
+  "date": "2026-12-05",
+  "binding": "6c7d9cffd77c3e32e976d0891ec0af33e9f4b4db37114d3a687108f6542142bb",
+  "workspace": "/root/rivermind-data/rsi-mechanism-study",
+  "budget": {
+    "shared_wall_seconds": 7200,
+    "remaining_calls": 209,
+    "remaining_output_tokens": 193807,
+    "prior_calls": 47,
+    "prior_output_tokens": 2801,
+    "planned_worst_case_calls": 203,
+    "api_cost_limit": 0
+  },
+  "tests": {
+    "linux_full_suite_before_final_guard_changes": "154 passed, 1 data-manifest skip",
+    "linux_final_targeted_suite": "25 passed in 0.46s",
+    "windows_final_targeted_suite": "22 passed, 1 Linux-only skip",
+    "canonical_and_null_mutant_audit": "10 canonical passes; 10 null mutants fail",
+    "weight_hashes": "4/4 pinned upstream SHA-256 match; 11 asset files inventoried",
+    "fresh_data": "10 canonical implementations pass, 10 null mutants fail; zero overlap with v1"
+  },
+  "critical_findings": [
+    {
+      "id": "C1",
+      "finding": "selector version labels could reveal source",
+      "resolution": "opaque shared pool hash; adversarial test checks no P0/P1/S0/S1 labels"
+    },
+    {
+      "id": "C2",
+      "finding": "reference/final leakage through iterative workflow",
+      "resolution": "all selector decisions sealed before reference; reference picks sealed before final; split and sentinel tests"
+    },
+    {
+      "id": "C3",
+      "finding": "untrusted generated function code",
+      "resolution": "strict pure-function AST subset, clean child environment, literal inputs only, Linux CPU/RAM/file limits; escape/timeout tests"
+    },
+    {
+      "id": "C4",
+      "finding": "unaccounted or repeated dispatch after interruption",
+      "resolution": "fsync-before-replace journal reservations, no automatic unknown-call retry, hard cumulative supervisor lease; budget/cache/interruption tests"
+    },
+    {
+      "id": "C5",
+      "finding": "source/data/model/runtime drift",
+      "resolution": "exact code/config/private-task/manifest/absolute-root binding; fresh weight digests, model stat checks and backend version checks"
+    },
+    {
+      "id": "C6",
+      "finding": "request wrapper confused with output program in v1 development outputs",
+      "resolution": "explicit root keys and response schema; strict parser unchanged; new regression test; untouched fresh task split"
+    },
+    {
+      "id": "C7",
+      "finding": "asset hash transcription had 65 characters",
+      "resolution": "exact 64-character digest matched original manifest and actual asset; static format regression test; no v1b inference before fix"
+    },
+    {
+      "id": "C8",
+      "finding": "remaining cap must fit worst-case full flow",
+      "resolution": "one meta mutation, K=2 target candidates; 203 worst-case dispatches fit 209 remaining; prior accounting checked at startup"
+    }
+  ],
+  "formal_scientific_readiness": "REVISE / NOT APPROVED",
+  "limits": [
+    "one generation, one lineage, two target instruction programs",
+    "only 10 fixed pure-function tasks; known-benchmark/ceiling risk",
+    "restricted execution failures are operational failures, not proof of wrong mathematics",
+    "neutral changed child is allowed; no forced claim of improvement",
+    "novelty/power/arbitrary-code editing and sustained recursive gains not established"
+  ],
+  "user_authorization_basis": "Latest explicit instruction to redesign on the current main line and start; conditional execution after self-review in the previously proposed 2-hour feasibility scope.",
+  "revision": "v1b",
+  "prior_run_disposition": "v1 completed but degenerate after invalid proposals; immutable, not a scientific negative result"
+}

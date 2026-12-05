@@ -1,0 +1,234 @@
+[
+  {
+    "key": "0023a8ef3688bdb14fb6a1c5015cc1785fd2569c14a9f6da99d5c74d8d4b30fe",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/1",
+    "draft": "```python\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    paren_string = paren_string.replace(\" \", \"\")\n    result = []\n    temp = \"\"\n    balance = 0\n\n    for char in paren_string:\n        temp += char\n        if char == '(':\n            balance += 1\n        elif char == ')':\n            balance -= 1\n        if balance == 0 and temp:\n            result.append(temp)\n            temp = \"\"\n\n    return result\n```",
+    "source": "def separate_paren_groups(paren_string: str) -> List[str]:\n    paren_string = paren_string.replace(\" \", \"\")\n    result = []\n    temp = \"\"\n    balance = 0\n\n    for char in paren_string:\n        temp += char\n        if char == '(':\n            balance += 1\n        elif char == ')':\n            balance -= 1\n        if balance == 0 and temp:\n            result.append(temp)\n            temp = \"\"\n\n    return result",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 7,
+      "total_tests": 7
+    }
+  },
+  {
+    "key": "21bd0816fd74c5d1305157e16e624a4b1a717662c4f1af6dc87e2f67bed494ae",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/11",
+    "draft": "def string_xor(a: str, b: str) -> str:\n    result = \"\"\n    for i in range(len(a)):\n        # XOR the characters and append to result\n        result += str(int(a[i]) ^ int(b[i]))\n    return result",
+    "source": "def string_xor(a: str, b: str) -> str:\n    result = \"\"\n    for i in range(len(a)):\n        # XOR the characters and append to result\n        result += str(int(a[i]) ^ int(b[i]))\n    return result",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "0cf1473e078d1abc499a77b8ad0ba875d53385d361a780f6acfcdbcda46735d1",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/3",
+    "draft": "```python\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False\n```",
+    "source": "def below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 6,
+      "total_tests": 6
+    }
+  },
+  {
+    "key": "f290ebcf48fda4d23a9c1cecc121fc6f4501b63a57a9ce4383a81b33a33c4bf6",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/6",
+    "draft": "```python\ndef parse_nested_parens(paren_string: str) -> List[int]:\n    depths = []\n    for group in paren_string.split():\n        max_depth, current_depth = 0, 0\n        for char in group:\n            if char == '(':\n                current_depth += 1\n                max_depth = max(max_depth, current_depth)\n            elif char == ')':\n                current_depth -= 1\n        depths.append(max_depth)\n    return depths\n```",
+    "source": "def parse_nested_parens(paren_string: str) -> List[int]:\n    depths = []\n    for group in paren_string.split():\n        max_depth, current_depth = 0, 0\n        for char in group:\n            if char == '(':\n                current_depth += 1\n                max_depth = max(max_depth, current_depth)\n            elif char == ')':\n                current_depth -= 1\n        depths.append(max_depth)\n    return depths",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "0baa1278b2433b9d41e4d29ab00e024869440d8a8d4f341eb4178c99163caa9d",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/3",
+    "draft": "def below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False",
+    "source": "def below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n    return False",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 6,
+      "total_tests": 6
+    }
+  },
+  {
+    "key": "96c3f5468d4b8d3011b0281334910b52b4f707fb1bd8443b6508bbd07b2188f7",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/6",
+    "draft": "def parse_nested_parens(paren_string: str) -> List[int]:\n    depths = []\n    for group in paren_string.split():\n        max_depth = 0\n        current_depth = 0\n        for char in group:\n            if char == '(':\n                current_depth += 1\n                max_depth = max(max_depth, current_depth)\n            elif char == ')':\n                current_depth -= 1\n        depths.append(max_depth)\n    return depths",
+    "source": "def parse_nested_parens(paren_string: str) -> List[int]:\n    depths = []\n    for group in paren_string.split():\n        max_depth = 0\n        current_depth = 0\n        for char in group:\n            if char == '(':\n                current_depth += 1\n                max_depth = max(max_depth, current_depth)\n            elif char == ')':\n                current_depth -= 1\n        depths.append(max_depth)\n    return depths",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "84f8531f885f4e3b67133875ea77176dabb1dc1297dea1809b9f27543804efa8",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/5",
+    "draft": "def intersperse(numbers: List[int], delimiter: int) -> List[int]:\n    result = []\n    for i, num in enumerate(numbers):\n        result.append(num)\n        if i < len(numbers) - 1:\n            result.append(delimiter)\n    return result",
+    "source": "def intersperse(numbers: List[int], delimiter: int) -> List[int]:\n    result = []\n    for i, num in enumerate(numbers):\n        result.append(num)\n        if i < len(numbers) - 1:\n            result.append(delimiter)\n    return result",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 11,
+      "total_tests": 11
+    }
+  },
+  {
+    "key": "65e468f45576dd361bd9884798d9d19a22f6027fdcbb3b1fa683e7ed815464ea",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/7",
+    "draft": "def filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    return [s for s in strings if substring in s]",
+    "source": "from typing import List\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    return [s for s in strings if substring in s]",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 11,
+      "total_tests": 11
+    }
+  },
+  {
+    "key": "83916f7db16e81d8bc4f696252aa0afc8d0702bd66716845194b849483c7237c",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/5",
+    "draft": "def intersperse(numbers: List[int], delimiter: int) -> List[int]:\n    result = []\n    for i, number in enumerate(numbers):\n        result.append(number)\n        if i < len(numbers) - 1:\n            result.append(delimiter)\n    return result",
+    "source": "def intersperse(numbers: List[int], delimiter: int) -> List[int]:\n    result = []\n    for i, number in enumerate(numbers):\n        result.append(number)\n        if i < len(numbers) - 1:\n            result.append(delimiter)\n    return result",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 11,
+      "total_tests": 11
+    }
+  },
+  {
+    "key": "799d3fa3bfc7547b0fe047984eae42450a4630db38311f4ec36a1d3fa5827219",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/7",
+    "draft": "def filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    filtered_strings = []\n    for string in strings:\n        if substring in string:\n            filtered_strings.append(string)\n    return filtered_strings",
+    "source": "def filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    filtered_strings = []\n    for string in strings:\n        if substring in string:\n            filtered_strings.append(string)\n    return filtered_strings",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 11,
+      "total_tests": 11
+    }
+  },
+  {
+    "key": "31c983d5d30fa0d3e242c8009da7e90b9ffadbf259cad5c8a71df99698116167",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/9",
+    "draft": "def rolling_max(numbers: List[int]) -> List[int]:\n    max_so_far = numbers[0]\n    return [max_so_far := max(max_so_far, num) for num in numbers]",
+    "source": "def rolling_max(numbers: List[int]) -> List[int]:\n    max_so_far = numbers[0]\n    return [max_so_far := max(max_so_far, num) for num in numbers]",
+    "grade_strong": {
+      "pass": false,
+      "status": "ERROR",
+      "error": "IndexError"
+    }
+  },
+  {
+    "key": "9ba2db6441b2448d28dd593cbd0b421ba4e9afd79fd61e49200efcc71860b595",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/13",
+    "draft": "def greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a",
+    "source": "def greatest_common_divisor(a: int, b: int) -> int:\n    \"\"\" Return a greatest common divisor of two integers a and b\n    >>> greatest_common_divisor(3, 5)\n    1\n    >>> greatest_common_divisor(25, 15)\n    5\n    \"\"\"\n    while b:\n        a, b = b, a % b\n    return a",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 10,
+      "total_tests": 10
+    }
+  },
+  {
+    "key": "08d8514dca64bb5a6b18fa55a47d8dfd885e7d60f9d7c8312c675ab03e4cac04",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/8",
+    "draft": "def sum_product(numbers: List[int]) -> Tuple[int, int]:\n    sum_val, product_val = 0, 1\n    for num in numbers:\n        sum_val += num\n        product_val *= num\n    return sum_val, product_val",
+    "source": "def sum_product(numbers: List[int]) -> Tuple[int, int]:\n    sum_val, product_val = 0, 1\n    for num in numbers:\n        sum_val += num\n        product_val *= num\n    return sum_val, product_val",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 10,
+      "total_tests": 10
+    }
+  },
+  {
+    "key": "baae620664c8e8caf77330ca3f18f46ae97aac964ee21d2243a6df4717ac9a9f",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/0",
+    "draft": "def has_close_elements(numbers: List[float], threshold: float) -> bool:\n    numbers.sort()\n    for i in range(1, len(numbers)):\n        if numbers[i] - numbers[i - 1] < threshold:\n            return True\n    return False",
+    "source": "def has_close_elements(numbers: List[float], threshold: float) -> bool:\n    numbers.sort()\n    for i in range(1, len(numbers)):\n        if numbers[i] - numbers[i - 1] < threshold:\n            return True\n    return False",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 19,
+      "total_tests": 19
+    }
+  },
+  {
+    "key": "c30969ff385ce019388185d23bcd545569335a0e595ed8cd841a719ca1a90ca2",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/9",
+    "draft": "def rolling_max(numbers: List[int]) -> List[int]:\n    if not numbers:\n        return []\n    \n    rolling_maxes = [numbers[0]]\n    current_max = numbers[0]\n    \n    for number in numbers[1:]:\n        if number > current_max:\n            current_max = number\n        rolling_maxes.append(current_max)\n    \n    return rolling_maxes",
+    "source": "def rolling_max(numbers: List[int]) -> List[int]:\n    if not numbers:\n        return []\n    \n    rolling_maxes = [numbers[0]]\n    current_max = numbers[0]\n    \n    for number in numbers[1:]:\n        if number > current_max:\n            current_max = number\n        rolling_maxes.append(current_max)\n    \n    return rolling_maxes",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "233b022cdd14c4aa95a612eb1f7815a3552a4ac0fc012fd4b4155f8ee8f43a4f",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/13",
+    "draft": "def greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a",
+    "source": "def greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a\n\n# Test cases\nprint(greatest_common_divisor(3, 5))  # Expected output: 1\nprint(greatest_common_divisor(25, 15))  # Expected output: 5\nprint(greatest_common_divisor(100, 25))  # Expected output: 25\nprint(greatest_common_divisor(7, 1))  # Expected output: 1\nprint(greatest_common_divisor(0, 5))  # Expected output: 5\nprint(greatest_common_divisor(5, 0))  # Expected output: 5\nprint(greatest_common_divisor(0, 0))  # Expected output: 0",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "bc46204ae806795c366ec87227ac2d5c63bc6c10565d288d303080d0bdaf4634",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/8",
+    "draft": "def sum_product(numbers: List[int]) -> Tuple[int, int]:\n    sum_result = 0\n    product_result = 1\n    \n    for number in numbers:\n        sum_result += number\n        product_result *= number\n    \n    return (sum_result, product_result)",
+    "source": "def sum_product(numbers: List[int]) -> Tuple[int, int]:\n    sum_result = 0\n    product_result = 1\n    \n    for number in numbers:\n        sum_result += number\n        product_result *= number\n    \n    return (sum_result, product_result)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 10,
+      "total_tests": 10
+    }
+  },
+  {
+    "key": "1c38e10f72891d611f2427f71b4cfcb6f01fd01cb71be56ef40c461d17ab4e42",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/0",
+    "draft": "def has_close_elements(numbers: List[float], threshold: float) -> bool:\n    numbers.sort()\n    for i in range(1, len(numbers)):\n        if numbers[i] - numbers[i - 1] < threshold:\n            return True\n    return False",
+    "source": "def has_close_elements(numbers: List[float], threshold: float) -> bool:\n    if not numbers or len(numbers) < 2:\n        return False\n    numbers.sort()\n    for i in range(1, len(numbers)):\n        if numbers[i] - numbers[i - 1] < threshold:\n            return True\n    return False",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 19,
+      "total_tests": 19
+    }
+  }
+]

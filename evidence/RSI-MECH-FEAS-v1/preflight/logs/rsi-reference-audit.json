@@ -1,0 +1,72 @@
+[
+  {
+    "task_id": "HumanEval/0",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 7,
+    "strong_cases": 19
+  },
+  {
+    "task_id": "HumanEval/1",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 4,
+    "strong_cases": 7
+  },
+  {
+    "task_id": "HumanEval/3",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 6,
+    "strong_cases": 16
+  },
+  {
+    "task_id": "HumanEval/5",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 3,
+    "strong_cases": 11
+  },
+  {
+    "task_id": "HumanEval/6",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 3,
+    "strong_cases": 5
+  },
+  {
+    "task_id": "HumanEval/7",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 4,
+    "strong_cases": 11
+  },
+  {
+    "task_id": "HumanEval/8",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 5,
+    "strong_cases": 10
+  },
+  {
+    "task_id": "HumanEval/9",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 4,
+    "strong_cases": 9
+  },
+  {
+    "task_id": "HumanEval/11",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 3,
+    "strong_cases": 8
+  },
+  {
+    "task_id": "HumanEval/13",
+    "canonical_pass": true,
+    "null_mutant_pass": false,
+    "weak_cases": 4,
+    "strong_cases": 10
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "phase": "FEASIBILITY_NOT_CONFIRMATORY",
+  "new_scientific_rsi_claim": false,
+  "changed_editor": false,
+  "cells": {
+    "P0_S0": 0.0,
+    "P0_S1": 0.0,
+    "P1_S0": 0.0,
+    "P1_S1": 0.0
+  },
+  "proposer_effect": 0.0,
+  "selector_effect": 0.0,
+  "interaction": 0.0,
+  "unique_task_episodes": 18,
+  "grading_nonexecution_count": 2,
+  "model_calls": 47,
+  "output_tokens": 2801,
+  "input_tokens": 11738,
+  "interpretation": "One lineage, two targets, one generation; descriptive only. Unsupported code is operational failure, not proof of mathematical incorrectness."
+}

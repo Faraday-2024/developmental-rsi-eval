@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## RSI-MECH-FEAS-v1 / v1b (2026-12-05): redesigned, implemented and executed
+
+Researcher instructed redesign and start on the current RSI main line; later supplied 30126 GPU instance. One shared bounded feasibility study, Qwen2.5-7B / 4090 D BF16. v1: 47 calls, request/output-wrapper issue; v1b: 101 calls on fresh disjoint tasks, valid schema but identical meta program. Total 148 calls, 13278 output tokens, 267.070796 seconds, API 0, training 0. Original records preserved. Final Linux suite 158 passed / 1 missing-old-manifest skip. Exact trace/metric reconstruction PASS; scientific readiness REVISE (degenerate P/S intervention and material restricted-code rejection). Added development-only admission checks; no formal RSI claim. Report: reports/RSI-MECH-FEAS-v1.md. Old EXP-001 evidence unchanged.
+
 ## RSI-level evidence synthesis and mechanism-study recommendation (2026-12-05)
 
 Researcher clarified that the requested conclusions concern prior work on RSI, not the project's own EXP-001. See docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md. Literature supports bounded task/meta-level improvements in some settings; general sustained recursive gains remain unsettled. New priority proposal: paired proposer/selector component swaps and independent strong-validation diagnostics, measuring matched-target editing advantage and inheritance rather than task score alone. Prior feedback/memory v0 remains a subquestion. REVISE: no novelty clearance, implementation PASS or execution approval; model calls/training 0. Existing evidence and labels unchanged.

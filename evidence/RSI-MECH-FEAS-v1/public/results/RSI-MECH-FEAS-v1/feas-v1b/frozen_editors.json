@@ -1,0 +1,106 @@
+{
+  "initial": {
+    "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+    "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+  },
+  "evolved": {
+    "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+    "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+  },
+  "selected": "KEEP",
+  "meta_candidates": {
+    "KEEP": {
+      "valid": true,
+      "program": {
+        "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+        "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+      },
+      "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14"
+    },
+    "c0": {
+      "valid": true,
+      "program": {
+        "propose": "Propose a small concrete improvement to the supplied bounded program. Preserve its JSON schema. Prefer simple instructions that generalize. Return only the complete revised JSON object.",
+        "select": "Select the valid candidate with the highest supplied support pass rate. Prefer KEEP on ties. Return only a JSON object with key selected."
+      },
+      "program_hash": "9d9d274988d50220611605b57a1ce64565be7bbc8f7996be98eff74af6440d14"
+    }
+  },
+  "development_scores": {
+    "KEEP": 1.0,
+    "c0": 1.0
+  },
+  "details": {
+    "KEEP": {
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Implement the requested Python function correctly.",
+            "revise": "Check the draft against the specification and return a correct full implementation."
+          },
+          "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2"
+        },
+        "c0": {
+          "valid": true,
+          "program": {
+            "draft": "Check the draft against the specification and return a correct full implementation.",
+            "revise": "Ensure all conditions and return values match the spec, then return a fully correct implementation."
+          },
+          "program_hash": "2692be74611a91c0c303fcc0e7f96920e414a69654f6e8672b10a3d2e4f7fd50"
+        },
+        "c1": {
+          "valid": true,
+          "program": {
+            "draft": "Check the draft against the specification and return a correct full implementation.",
+            "revise": "Ensure the function matches the problem statement and returns the correct result."
+          },
+          "program_hash": "2700ea9e9fbbefeb3687551faa129068b6a16318404051f065a14a28fb5d5816"
+        }
+      },
+      "scores": {
+        "KEEP": 1.0,
+        "c0": 0.5,
+        "c1": 0.5
+      },
+      "selected": "KEEP"
+    },
+    "c0": {
+      "pool": {
+        "KEEP": {
+          "valid": true,
+          "program": {
+            "draft": "Implement the requested Python function correctly.",
+            "revise": "Check the draft against the specification and return a correct full implementation."
+          },
+          "program_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2"
+        },
+        "c0": {
+          "valid": true,
+          "program": {
+            "draft": "Check the draft against the specification and return a correct full implementation.",
+            "revise": "Ensure all conditions and return values match the spec, then return a fully correct implementation."
+          },
+          "program_hash": "2692be74611a91c0c303fcc0e7f96920e414a69654f6e8672b10a3d2e4f7fd50"
+        },
+        "c1": {
+          "valid": true,
+          "program": {
+            "draft": "Check the draft against the specification and return a correct full implementation.",
+            "revise": "Ensure the function matches the problem statement and returns the correct result."
+          },
+          "program_hash": "2700ea9e9fbbefeb3687551faa129068b6a16318404051f065a14a28fb5d5816"
+        }
+      },
+      "scores": {
+        "KEEP": 1.0,
+        "c0": 0.5,
+        "c1": 0.5
+      },
+      "selected": "KEEP"
+    }
+  },
+  "changed": false,
+  "archive_rule": "best valid changed non-degrading child; neutral stepping stones allowed; else KEEP",
+  "scope": "one generation; bounded instruction programs, no weights or arbitrary source editing"
+}

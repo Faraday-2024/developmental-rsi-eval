@@ -1,0 +1,7 @@
+{
+  "ready": true,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "precision": "torch.bfloat16"
+}

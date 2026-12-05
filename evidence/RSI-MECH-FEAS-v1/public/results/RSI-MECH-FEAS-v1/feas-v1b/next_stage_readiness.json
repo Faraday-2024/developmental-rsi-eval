@@ -1,0 +1,16 @@
+{
+  "status": "REVISE",
+  "uses_final_scores": false,
+  "component_differences": {
+    "propose": false,
+    "select": false
+  },
+  "development_episodes": 6,
+  "development_execution_rejections": [],
+  "issues": [
+    "two-factor crossover requires distinct P and S interventions; no-op is not an evolved control",
+    "development editor objective saturated; no useful development discrimination"
+  ],
+  "grants_execution": false,
+  "program_difference_is_not_proof_of_functional_difference": true
+}

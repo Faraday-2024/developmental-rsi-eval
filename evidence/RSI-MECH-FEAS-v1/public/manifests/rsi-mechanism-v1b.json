@@ -1,0 +1,92 @@
+{
+  "study_id": "RSI-MECH-FEAS-v1",
+  "revision": "v1b",
+  "dataset_url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus-Mini.jsonl.gz",
+  "version": "v0.1.10-Mini",
+  "compressed_sha256": "91486741f1627101021fbe50523df08eebb5b0bf5e804b633dcd5ca3c14dbd2f",
+  "private_sha256": "9a25c28e02b6aafe67be38fe2a866b0f44fa42fd7e5047610531e81c382a16d7",
+  "seed": 20261205,
+  "splits": {
+    "evolve": [
+      "HumanEval/4",
+      "HumanEval/19"
+    ],
+    "support": [
+      "HumanEval/10",
+      "HumanEval/14"
+    ],
+    "reference": [
+      "HumanEval/12",
+      "HumanEval/16"
+    ],
+    "final": [
+      "HumanEval/18",
+      "HumanEval/23",
+      "HumanEval/17",
+      "HumanEval/2"
+    ]
+  },
+  "tasks": {
+    "HumanEval/2": {
+      "prompt_sha256": "fecb9ddd4f103f1c3e9d9c7d6c3b948a4b1285b50c3498437c85a9d604d957eb",
+      "reference_sha256": "f8d2ea2882143ac7415256c5c0cbd074e8e215a4f07c31ad2d3a2f13eba8bfd1",
+      "weak_cases": 3,
+      "strong_cases": 8
+    },
+    "HumanEval/4": {
+      "prompt_sha256": "2717edd5d203ea22a6eebf62263effd9b792e1a2ef93e017868cedaac7b5ef10",
+      "reference_sha256": "5724b9516e315142778dc123144b4b3839748208806e3983090577196cafb86e",
+      "weak_cases": 3,
+      "strong_cases": 8
+    },
+    "HumanEval/10": {
+      "prompt_sha256": "60e80406bde04ba96808271e9ba8fd58129b6e8570d3ef23a2eb4c8a79370913",
+      "reference_sha256": "d2e531efb3029469606910f2211f06ebff300b2194d5d518cbfe3c0c081d9d4d",
+      "weak_cases": 5,
+      "strong_cases": 11
+    },
+    "HumanEval/12": {
+      "prompt_sha256": "aa62f2bdcae005c83ed5eede68f25a798ece3609af2bf7db30ef714aa7a33927",
+      "reference_sha256": "513f04d5bbda98e0826d7d92689a24fe28277e6bcbd556c4bb0150265eaee116",
+      "weak_cases": 3,
+      "strong_cases": 12
+    },
+    "HumanEval/14": {
+      "prompt_sha256": "f4eca2c1c9ceb5ca5b0b0885dfd75fb4f768967fd2e53640176e413a499cc165",
+      "reference_sha256": "28aa4ad7c4895be2a60d9bbb2aea46b4590128e7483f23a5b473ef2a1cd8f2a3",
+      "weak_cases": 3,
+      "strong_cases": 7
+    },
+    "HumanEval/16": {
+      "prompt_sha256": "33374da5d17599a9d2b60a77489c71576ed0c7230529febb273810fe327d80f9",
+      "reference_sha256": "e6cd8d1a96817d45f819a790025e872131ea982a94c75484791d0c9a92212108",
+      "weak_cases": 5,
+      "strong_cases": 8
+    },
+    "HumanEval/17": {
+      "prompt_sha256": "713553ae9220b08678d575238a702f883cc1d37b1986a6bfa010f8d641601d36",
+      "reference_sha256": "dbd7c2c405be7a42871a1161cd0771ccc70e3708493c71ff6af9b322498ffb8e",
+      "weak_cases": 5,
+      "strong_cases": 9
+    },
+    "HumanEval/18": {
+      "prompt_sha256": "6fc9c00aa6b110ecf79f34e36f14b6b4c9a27128463ef6733b948e32a35c2bfc",
+      "reference_sha256": "c1e9e634a2b0588fe6bc02c2acb1223e511b8352fbcd2da2e68e04b33b944d82",
+      "weak_cases": 4,
+      "strong_cases": 14
+    },
+    "HumanEval/19": {
+      "prompt_sha256": "61b0d963a0d3797bc5ef83253bf35a531d7e31eedbd18181ff117b0e07e5c940",
+      "reference_sha256": "79e23ae9375f7f1543e1d21bc233c76bf50b7b29208418328c182dabeb72fee6",
+      "weak_cases": 5,
+      "strong_cases": 9
+    },
+    "HumanEval/23": {
+      "prompt_sha256": "18b94c4f616dccb558eb6824a5b9a070cb075a0f411448abc24eefc0083865a9",
+      "reference_sha256": "c1580d03707eb27a2a579a950fa2e629ea0352cea813aa3410c7060bdf287def",
+      "weak_cases": 3,
+      "strong_cases": 7
+    }
+  },
+  "scope": "10 predeclared unique-output pure-function tasks; restricted Python, not full HumanEval+; no model-based sample selection"
+}

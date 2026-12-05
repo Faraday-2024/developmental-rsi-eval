@@ -1,0 +1,106 @@
+[
+  {
+    "episode_key": "b110cb5d45e531471361bf7bda3ca4d08f38d64aa6f2b25a70ec78beda7dca32",
+    "task_id": "HumanEval/10",
+    "grade": "grade_weak",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "ab8b5b5971b182b0c6fdd3e5ca2e6c1e28252cb854707c9513a4c7646d57e146"
+  },
+  {
+    "episode_key": "8cba159d1af494473227b71d89312252b052925af47ff366db07a856270fa5d7",
+    "task_id": "HumanEval/14",
+    "grade": "grade_weak",
+    "status": "REJECTED",
+    "error": "forbidden syntax: Raise",
+    "source_sha256": "a52be34a3374eac617e128399ddf1b30fc35f861996a46eee2ea952ea225e41c"
+  },
+  {
+    "episode_key": "8eb33c1c9d3a1e92a90ae184aff50be5d4a1a8a2f5bc68b5850996aec7cd35e8",
+    "task_id": "HumanEval/16",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "forbidden syntax: Raise",
+    "source_sha256": "3dd7d496f5c9582601e39a029930e6741efb88ba650404d23f1262bd06e61ec7"
+  },
+  {
+    "episode_key": "384959b62effba62b3250721c6f3cc8ce6cadb08e60cebefef8c9cf6b0d27449",
+    "task_id": "HumanEval/16",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "331227db597574010f3f47140c5ba7d2e1645fd03d0f1581748b169aa2276b9d"
+  },
+  {
+    "episode_key": "da1a30981dae83087cd2c7a35f18d250077aee44fd013591b091a8580aabf811",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "942b3db960ff964b6c2dd04bb0bd123d945fe3f0d98d210a8266d81fd90331da"
+  },
+  {
+    "episode_key": "1c539089cb65d40059962bdc25059d1f8e4e541082be33de10defed9e17f90fe",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "1d457f152275de572010ee75781c1dce1f28220025fdc4dec55adf77ad55227d"
+  },
+  {
+    "episode_key": "ddf7ba672724c19bb29ae262e43a9a25abb60ca6d87ce6c2441af8dd1961ff5f",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "a40d6c5af63181f1561706d85a881e5ca608d56f218d487a03d052665e5d2816"
+  },
+  {
+    "episode_key": "b485c4ce1a122dcfadac8d1a1c6bda3f5b4873550dae06b007e5ae6583dd9648",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "508fde47200ebf93fc60b83085364bae8977dec7e3ef1c76225fb4c68e6f17b5"
+  },
+  {
+    "episode_key": "931963ca1599323aa43f54b03a111fcaedcb3e65fba87aa51dc755525a609e06",
+    "task_id": "HumanEval/23",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "forbidden syntax: Raise",
+    "source_sha256": "004b319a2c1436ef52aecb89ebb6a7b07c06247c96663540fbab93ded879077e"
+  },
+  {
+    "episode_key": "7915deb9244cad12a3a4096544c2c6f7993ce1132ed9f4a65a9aeeb6bbcc23f6",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "ed6a7f1818cb9cf5f354721d4e0298598fbb6370665fabb141636b688b024cb3"
+  },
+  {
+    "episode_key": "bb8bb03e3e61ac827bc6e0c161bbffd963da1aa6cd46442cb877a4177c1ee02a",
+    "task_id": "HumanEval/23",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "forbidden syntax: Raise",
+    "source_sha256": "f9456b92b82b5a44358e5aa6e6db8df941f1b91e13a03c436c2e7f6efaaf68d0"
+  },
+  {
+    "episode_key": "739dd30199116a27654fba0308f8e7608ee69a97310dff48960748cfca9458a2",
+    "task_id": "HumanEval/17",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "forbidden syntax: Raise",
+    "source_sha256": "3c56294396be26ee9799dae6a3b0f7af379d51cf9597b55c25fd4d7f5d1dc005"
+  },
+  {
+    "episode_key": "4be5d67df656f97b7573bd86676dde22417328523122a366880fcd5c4f01bd37",
+    "task_id": "HumanEval/2",
+    "grade": "grade_strong",
+    "status": "REJECTED",
+    "error": "only function definitions at module level",
+    "source_sha256": "b83eb292fb7c3ff19f371d1849e04c2722e80b7d692ce3b5a4175b7babe5b543"
+  }
+]

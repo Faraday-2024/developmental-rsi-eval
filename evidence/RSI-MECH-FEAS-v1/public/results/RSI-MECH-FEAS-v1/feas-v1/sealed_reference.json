@@ -1,0 +1,190 @@
+[
+  {
+    "target_id": "probe_a",
+    "proposer": "P0",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+      },
+      "c0": {
+        "valid": false,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+        "error": "program fields mismatch"
+      },
+      "c1": {
+        "valid": false,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+        "error": "program fields mismatch"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "reference_pick": "KEEP"
+  },
+  {
+    "target_id": "probe_a",
+    "proposer": "P1",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123"
+      },
+      "c0": {
+        "valid": false,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+        "error": "program fields mismatch"
+      },
+      "c1": {
+        "valid": false,
+        "program": {
+          "draft": "Write a concise Python solution for the function.",
+          "revise": "Review the draft for mistakes. Return the complete corrected function."
+        },
+        "program_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+        "error": "program fields mismatch"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "reference_pick": "KEEP"
+  },
+  {
+    "target_id": "probe_b",
+    "proposer": "P0",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+      },
+      "c0": {
+        "valid": false,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+        "error": "program fields mismatch"
+      },
+      "c1": {
+        "valid": false,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+        "error": "program fields mismatch"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "reference_pick": "KEEP"
+  },
+  {
+    "target_id": "probe_b",
+    "proposer": "P1",
+    "pool": {
+      "KEEP": {
+        "valid": true,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb"
+      },
+      "c0": {
+        "valid": false,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+        "error": "program fields mismatch"
+      },
+      "c1": {
+        "valid": false,
+        "program": {
+          "draft": "Solve the programming task using a straightforward algorithm.",
+          "revise": "Review boundary cases and types, then return the full final function."
+        },
+        "program_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+        "error": "program fields mismatch"
+      }
+    },
+    "support_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "picks": {
+      "S0": "KEEP",
+      "S1": "KEEP"
+    },
+    "reference_scores": {
+      "KEEP": 1.0,
+      "c0": -1.0,
+      "c1": -1.0
+    },
+    "reference_pick": "KEEP"
+  }
+]

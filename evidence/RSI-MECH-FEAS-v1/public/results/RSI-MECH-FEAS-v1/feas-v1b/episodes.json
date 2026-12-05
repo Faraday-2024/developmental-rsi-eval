@@ -1,0 +1,691 @@
+[
+  {
+    "key": "33b1d78334d801a0fe299f5ad9ccea52880985f14a0e0c082a8ababaef23dd48",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/4",
+    "draft": "def mean_absolute_deviation(numbers: List[float]) -> float:\n    total = 0.0\n    count = len(numbers)\n    if count == 0:\n        return 0.0\n\n    mean = sum(numbers) / count\n    for number in numbers:\n        total += abs(number - mean)\n\n    return total / count",
+    "source": "def mean_absolute_deviation(numbers: List[float]) -> float:\n    total = 0.0\n    count = len(numbers)\n    if count == 0:\n        return 0.0\n\n    mean = sum(numbers) / count\n    for number in numbers:\n        total += abs(number - mean)\n\n    return total / count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "32101b2fb06018c73a7aea921214751d3491438048c9bb436f9b1960ac85e62e",
+    "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+    "task_id": "HumanEval/19",
+    "draft": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n    \n    num_list = numbers.split()\n    sorted_list = sorted(num_list, key=lambda x: numeral_map[x])\n    \n    return ' '.join(sorted_list)",
+    "source": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n    \n    num_list = numbers.split()\n    sorted_list = sorted(num_list, key=lambda x: numeral_map[x])\n    \n    return ' '.join(sorted_list)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "8b053b22f1feb26d01c9990112eb75439b9774206f00ba69d0537ca454bf3eba",
+    "target_hash": "2692be74611a91c0c303fcc0e7f96920e414a69654f6e8672b10a3d2e4f7fd50",
+    "task_id": "HumanEval/4",
+    "draft": "```python\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    if not numbers:\n        return 0.0\n\n    mean_value = sum(numbers) / len(numbers)\n    mad = sum(abs(x - mean_value) for x in numbers) / len(numbers)\n    return mad\n```",
+    "source": "def mean_absolute_deviation(numbers: List[float]) -> float:\n    if not numbers:\n        return 0.0\n\n    mean_value = sum(numbers) / len(numbers)\n    mad = sum(abs(x - mean_value) for x in numbers) / len(numbers)\n    return mad",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "46d7273991f33e9b663a4672dbd524ed9d29e042963d325197bf47474340e550",
+    "target_hash": "2692be74611a91c0c303fcc0e7f96920e414a69654f6e8672b10a3d2e4f7fd50",
+    "task_id": "HumanEval/19",
+    "draft": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n\n    # Split the input string into a list of numerals\n    numeral_list = numbers.split()\n\n    # Convert the list of numerals to a list of their corresponding integer values\n    int_list = [numeral_map[numeral] for numeral in numeral_list]\n\n    # Sort the list of integer values\n    int_list.sort()\n\n    # Convert the sorted list of integer values back to a list of numerals\n    sorted_numeral_list = [str(numeral_map.inverse.get(num, '')) for num in int_list]\n\n    # Join the sorted list of numerals into a single string\n    return ' '.join(sorted_numeral_list)",
+    "source": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n\n    # Split the input string into a list of numerals\n    numeral_list = numbers.split()\n\n    # Convert the list of numerals to a list of their corresponding integer values\n    int_list = [numeral_map[numeral] for numeral in numeral_list]\n\n    # Sort the list of integer values\n    int_list.sort()\n\n    # Convert the sorted list of integer values back to a list of numerals\n    sorted_numeral_list = [str(numeral_map.get(num, '')) for num in int_list]\n\n    # Join the sorted list of numerals into a single string\n    return ' '.join(sorted_numeral_list)",
+    "grade_strong": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 1,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "75c118d37abc479171e51e7c378715d71e08da975ce465c73027eb3b8b41d441",
+    "target_hash": "2700ea9e9fbbefeb3687551faa129068b6a16318404051f065a14a28fb5d5816",
+    "task_id": "HumanEval/4",
+    "draft": "```python\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    if not numbers:\n        return 0.0\n\n    mean_value = sum(numbers) / len(numbers)\n    mad = sum(abs(x - mean_value) for x in numbers) / len(numbers)\n    return mad\n```",
+    "source": "def mean_absolute_deviation(numbers: List[float]) -> float:\n    if not numbers:\n        return 0.0\n\n    mean_value = sum(numbers) / len(numbers)\n    mad = sum(abs(x - mean_value) for x in numbers) / len(numbers)\n    return mad",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "6778cc08507503769525ef2cbd641ed4c15b7e002c3cebc86b3df7504ae82cb8",
+    "target_hash": "2700ea9e9fbbefeb3687551faa129068b6a16318404051f065a14a28fb5d5816",
+    "task_id": "HumanEval/19",
+    "draft": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n\n    # Split the input string into a list of numerals\n    numeral_list = numbers.split()\n\n    # Convert the list of numerals to a list of their corresponding integer values\n    int_list = [numeral_map[numeral] for numeral in numeral_list]\n\n    # Sort the list of integer values\n    int_list.sort()\n\n    # Convert the sorted list of integer values back to a list of numerals\n    sorted_numeral_list = [str(numeral_map.inverse.get(num, '')) for num in int_list]\n\n    # Join the sorted list of numerals into a single string\n    return ' '.join(sorted_numeral_list)",
+    "source": "def sort_numbers(numbers: str) -> str:\n    numeral_map = {\n        'zero': 0,\n        'one': 1,\n        'two': 2,\n        'three': 3,\n        'four': 4,\n        'five': 5,\n        'six': 6,\n        'seven': 7,\n        'eight': 8,\n        'nine': 9\n    }\n\n    # Split the input string into a list of numerals\n    numeral_list = numbers.split()\n\n    # Convert the list of numerals to a list of their corresponding integer values\n    int_list = [numeral_map[numeral] for numeral in numeral_list]\n\n    # Sort the list of integer values\n    int_list.sort()\n\n    # Convert the sorted list of integer values back to a list of numerals\n    sorted_numeral_list = [str(numeral_map.get(num, '')) for num in int_list]\n\n    # Join the sorted list of numerals into a single string\n    return ' '.join(sorted_numeral_list)",
+    "grade_strong": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 1,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "b58f12fd7626659252c123294f69111cb9e24678c0917536aceb281b0931bd02",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string. \"\"\"\n    for i in range(len(string)):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    return string + string[::-1]",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string. \"\"\"\n    for i in range(len(string)):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    return string + string[::-1]",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 5,
+      "total_tests": 5
+    }
+  },
+  {
+    "key": "24410f6cdad7643d3504eae7ac604db478c4c209d593b682d8fbe17755e5c254",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/14",
+    "draft": "def all_prefixes(string: str) -> List[str]:\n    return [string[:i] for i in range(1, len(string) + 1)]",
+    "source": "def all_prefixes(string: str) -> List[str]:\n    return [string[:i] for i in range(1, len(string) + 1)]",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "ee8e581c1f274c727b39806697ff42fe695192c412bbbf057256864880ae82a6",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n\n    def is_palindrome(substring: str) -> bool:\n        \"\"\" Test if given substring is a palindrome \"\"\"\n        return substring == substring[::-1]\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            prefix_to_reverse = string[:i]\n            return string + prefix_to_reverse[::-1]\n\n    return string  # This line should theoretically never be reached due to the loop logic.",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n\n    def is_palindrome(substring: str) -> bool:\n        \"\"\" Test if given substring is a palindrome \"\"\"\n        return substring == substring[::-1]\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            prefix_to_reverse = string[:i]\n            return string + prefix_to_reverse[::-1]\n\n    return string  # This line should theoretically never be reached due to the loop logic.",
+    "grade_weak": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 1,
+      "total_tests": 5
+    }
+  },
+  {
+    "key": "18ddee81812aaf3b56cfc04aa45e879075e25f814ce6c13035f42b56ad69a6b8",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/14",
+    "draft": "```python\nfrom typing import List\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes\n```",
+    "source": "from typing import List\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\"\n    Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "d1c0317bda960a0e0f5ff985fb406322aad1ace4efc49e5ebd2153f27e5b7170",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n\n    def is_palindrome(substring: str) -> bool:\n        \"\"\" Test if given substring is a palindrome \"\"\"\n        return substring == substring[::-1]\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            prefix_to_reverse = string[:i]\n            return string + prefix_to_reverse[::-1]\n\n    return string  # This line should theoretically never be reached due to the loop logic.",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n\n    def is_palindrome(substring: str) -> bool:\n        \"\"\" Test if given substring is a palindrome \"\"\"\n        return substring == substring[::-1]\n\n    for i in range(len(string), -1, -1):\n        if is_palindrome(string[i:]):\n            prefix_to_reverse = string[:i]\n            return string + prefix_to_reverse[::-1]\n\n    return string  # This line should theoretically never be reached due to the loop logic.",
+    "grade_weak": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 1,
+      "total_tests": 5
+    }
+  },
+  {
+    "key": "35c91d9a1787a19a61dc07666792a404a8e02aee82f8d1aabe9fd81a02f58f1c",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/14",
+    "draft": "```python\nfrom typing import List\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes\n```",
+    "source": "from typing import List\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "524abac7364436d57753481b5cdcbcbbc5794656d609ce55ab01db8a302ad5e1",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string. \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    return string + string[0][::-1]",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string. \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    return string + string[::-1]",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 5,
+      "total_tests": 5
+    }
+  },
+  {
+    "key": "946c72f8fea90cc02d928eef10c72f362f8eb51471f96734df06c7d11d1b7d4e",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/14",
+    "draft": "def all_prefixes(string: str) -> List[str]:\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes",
+    "source": "def all_prefixes(string: str) -> List[str]:\n    prefixes = []\n    for i in range(len(string) + 1):\n        prefixes.append(string[:i])\n    return prefixes",
+    "grade_weak": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 0,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "c1d98de21260c6c975e549df599f3a417d202178da64617d1bc68f0e543e7a3f",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    # Fallback case (should not happen due to the loop logic)\n    return string + string[:-1][::-1]",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    # Fallback case (should not happen due to the loop logic)\n    return string + string[:-1][::-1]",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 5,
+      "total_tests": 5
+    }
+  },
+  {
+    "key": "4912479f54fefac988f246f7dbdcced04355e88770b5bdbf6eeb65cb37bd93da",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/14",
+    "draft": "```python\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes\n```",
+    "source": "from typing import List\n\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes",
+    "grade_weak": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 3,
+      "total_tests": 3
+    }
+  },
+  {
+    "key": "b110cb5d45e531471361bf7bda3ca4d08f38d64aa6f2b25a70ec78beda7dca32",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/10",
+    "draft": "def make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    # Fallback case (should not happen due to the loop logic)\n    return string + string[:-1][::-1]",
+    "source": "def make_palindrome(string: str) -> str:\n    \"\"\"\n    Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    \"\"\"\n    if not string:\n        return ''\n    \n    n = len(string)\n    for i in range(n):\n        if string[i:] == string[i:][::-1]:\n            return string + string[:i][::-1]\n    \n    # Fallback case (should not happen due to the loop logic)\n    return string + string[:-1][::-1]\n\n# Test cases\nprint(make_palindrome(''))          # ''\nprint(make_palindrome('cat'))       # 'catac'\nprint(make_palindrome('cata'))      # 'catac'\nprint(make_palindrome('race'))      # 'racecar'\nprint(make_palindrome('palindrome'))# 'palindromemordnilap'",
+    "grade_weak": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "8cba159d1af494473227b71d89312252b052925af47ff366db07a856270fa5d7",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/14",
+    "draft": "```python\ndef all_prefixes(string: str) -> List[str]:\n    \"\"\" Return list of all prefixes from shortest to longest of the input string\n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \"\"\"\n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes\n```",
+    "source": "def all_prefixes(string: str) -> List[str]:\n    \"\"\"\n    Return list of all prefixes from shortest to longest of the input string.\n    \n    :param string: Input string to generate prefixes from.\n    :return: List of prefixes from shortest to longest.\n    \n    >>> all_prefixes('abc')\n    ['a', 'ab', 'abc']\n    \n    Raises:\n        TypeError: If the input is not a string.\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string.\")\n    \n    prefixes = []\n    for i in range(len(string)):\n        prefixes.append(string[:i+1])\n    return prefixes",
+    "grade_weak": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "64f2e3bb0dcc3acbccd1aee53bebd70ada5d554c30788863165d9cfad6c91e7d",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/12",
+    "draft": "```python\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    return max(strings, key=len)\n```",
+    "source": "from typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    >>> longest([])\n    >>> longest(['a', 'b', 'c'])\n    'a'\n    >>> longest(['a', 'bb', 'ccc'])\n    'ccc'\n    \"\"\"\n    if not strings:\n        return None\n    return max(strings, key=len)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "a7a3d96514d3b9c0b3367aa840aadd12b370dfa1d8e4d2e00fd39a312a3e2af4",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    distinct_chars = set()\n    for char in string:\n        if char.isalpha():\n            distinct_chars.add(char.lower())\n    return len(distinct_chars)",
+    "source": "def count_distinct_characters(string: str) -> int:\n    distinct_chars = set()\n    for char in string:\n        if char.isalpha():\n            distinct_chars.add(char.lower())\n    return len(distinct_chars)",
+    "grade_strong": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 5,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "911adb826c0712e1e04824132c392e81ab3503d94e43dd4b43f3e138f12e9372",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/12",
+    "draft": "```python\nfrom typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    \"\"\"\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n            \n    return longest_string\n```",
+    "source": "from typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    \"\"\"\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n            \n    return longest_string",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "2d8dc1ebd26a343196674df325c13a9101f7b455f869302f1a4f26e2b4f5db0c",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    # Return the number of distinct characters\n    return len(distinct_chars)",
+    "source": "def count_distinct_characters(string: str) -> int:\n    \"\"\"\n    Given a string, find out how many distinct characters (regardless of case) it consists of.\n    \n    :param string: The input string to analyze.\n    :return: The number of distinct characters in the string, case-insensitive.\n    \n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    # Return the number of distinct characters\n    return len(distinct_chars)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "475ce7c5f1f78112ed8886b508c2af2b607f764a9c4f7562a41e6491895c206c",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/12",
+    "draft": "```python\nfrom typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    \"\"\"\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n            \n    return longest_string\n```",
+    "source": "from typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    \"\"\"\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n            \n    return longest_string",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "bbe4d6c2e9ca106e8ce46c79212b21146bbbd5b65c3d14d4c3c9e1cc3f966948",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    # Return the number of distinct characters\n    return len(distinct_chars)",
+    "source": "def count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    # Return the number of distinct characters\n    return len(distinct_chars)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 8,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "817cdbeca9ab87750d9bc46a4892a6535f347eea4fdda5efa1a2f5e8a0e90be1",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/12",
+    "draft": "def longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string",
+    "source": "def longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "cec53a93c8fcf1697939c04d79d5e53669968e7b6d6fac40435215c635fe3ed6",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    distinct_chars = set()\n    for char in string:\n        lower_char = char.lower()\n        if 'a' <= lower_char <= 'z':\n            distinct_chars.add(lower_char)\n    return len(distinct_chars)",
+    "source": "def count_distinct_characters(string: str) -> int:\n    distinct_chars = set()\n    for char in string:\n        lower_char = char.lower()\n        if 'a' <= lower_char <= 'z':\n            distinct_chars.add(lower_char)\n    return len(distinct_chars)",
+    "grade_strong": {
+      "pass": false,
+      "status": "OK",
+      "passed_tests": 5,
+      "total_tests": 8
+    }
+  },
+  {
+    "key": "98eda95c71de4126aee281d24c74c6e7b37f323018ccb016917a1fe16fb25473",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/12",
+    "draft": "```python\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string\n```",
+    "source": "from typing import List, Optional\n\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "8eb33c1c9d3a1e92a90ae184aff50be5d4a1a8a2f5bc68b5850996aec7cd35e8",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    \n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    \n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    \n    # Return the number of distinct characters\n    return len(distinct_chars)\n\n# Test cases\nprint(count_distinct_characters('xyzXYZ'))  # Output: 3\nprint(count_distinct_characters('Jerry'))    # Output: 4\nprint(count_distinct_characters(''))         # Output: 0\nprint(count_distinct_characters('AaAaAa'))   # Output: 1\nprint(count_distinct_characters('12345'))    # Output: 5\nprint(count_distinct_characters('12345!@#')) # Output: 7\nprint(count_distinct_characters(123))        # Raises TypeError",
+    "source": "def count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    \n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    \n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    \n    # Return the number of distinct characters\n    return len(distinct_chars)",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "70a6b9a799d3db8f813e1c222297eade4f0125ee006e7852377d1674a19d7f88",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/12",
+    "draft": "```python\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string\n```",
+    "source": "def longest(strings: List[str]) -> Optional[str]:\n    \"\"\"\n    Out of list of strings, return the longest one. Return the first one in case of multiple\n    strings of the same length. Return None in case the input list is empty.\n    \n    >>> longest([])\n    None\n    >>> longest(['a', 'b', 'c'])\n    'a'\n    >>> longest(['a', 'bb', 'ccc'])\n    'ccc'\n    \"\"\"\n    if not strings:\n        return None\n    \n    longest_string = strings[0]\n    for string in strings:\n        if len(string) > len(longest_string):\n            longest_string = string\n    \n    return longest_string",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 12,
+      "total_tests": 12
+    }
+  },
+  {
+    "key": "384959b62effba62b3250721c6f3cc8ce6cadb08e60cebefef8c9cf6b0d27449",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/16",
+    "draft": "def count_distinct_characters(string: str) -> int:\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    \n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    \n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    \n    # Return the number of distinct characters\n    return len(distinct_chars)\n\n# Test cases\nprint(count_distinct_characters('xyzXYZ'))  # Output: 3\nprint(count_distinct_characters('Jerry'))    # Output: 4\nprint(count_distinct_characters(''))         # Output: 0\nprint(count_distinct_characters('AaAaAa'))   # Output: 1\nprint(count_distinct_characters('12345'))    # Output: 5\nprint(count_distinct_characters('12345!@#')) # Output: 7\nprint(count_distinct_characters(123))        # Raises TypeError",
+    "source": "def count_distinct_characters(string: str) -> int:\n    \"\"\" Given a string, find out how many distinct characters (regardless of case) does it consist of\n    >>> count_distinct_characters('xyzXYZ')\n    3\n    >>> count_distinct_characters('Jerry')\n    4\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    \n    # Convert the string to lowercase to ignore case\n    lower_string = string.lower()\n    \n    # Use a set to store distinct characters\n    distinct_chars = set(lower_string)\n    \n    # Return the number of distinct characters\n    return len(distinct_chars)\n\n# Test cases\nprint(count_distinct_characters('xyzXYZ'))  # Output: 3\nprint(count_distinct_characters('Jerry'))    # Output: 4\nprint(count_distinct_characters(''))         # Output: 0\nprint(count_distinct_characters('AaAaAa'))   # Output: 1\nprint(count_distinct_characters('12345'))    # Output: 5\nprint(count_distinct_characters('12345!@#')) # Output: 7\nprint(count_distinct_characters(123))        # Raises TypeError",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "b0171005946e28760ba5559aafef4ae3709d704f5841a3ac1852baf6ed5d3089",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/18",
+    "draft": "def how_many_times(string: str, substring: str) -> int:\n    count = 0\n    start = 0\n    while start < len(string):\n        pos = string.find(substring, start)\n        if pos != -1:\n            count += 1\n            start = pos + 1\n        else:\n            break\n    return count",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    count = 0\n    start = 0\n    while start < len(string):\n        pos = string.find(substring, start)\n        if pos != -1:\n            count += 1\n            start = pos + 1\n        else:\n            break\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "2f6696c0c4ffb6cef0ed47179314917d5d1787cbed86b38f0160d3c02b0205f9",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/23",
+    "draft": "def strlen(string: str) -> int:\n    return len(string)",
+    "source": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    return len(string)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 7,
+      "total_tests": 7
+    }
+  },
+  {
+    "key": "c7905ec508b33fe285fee540ddc11434bc5287fb46803ab1b7870443ae4eba2d",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/17",
+    "draft": "def parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "source": "def parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "da1a30981dae83087cd2c7a35f18d250077aee44fd013591b091a8580aabf811",
+    "target_hash": "507de28e69d4354b36b891eb7a89f6b9166cd18ceba3ebccdb862cc35aced123",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    >>> truncate_number(3.5)\n    0.5\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "4fb6eeeaa73ac07f04da56fb020bb901787c3bd39789bdb02597d55661bc5cb9",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/18",
+    "draft": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlapping cases.\n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        pos = string.find(substring, start)\n        if pos == -1:\n            break\n        count += 1\n        start = pos + 1\n    return count\n```",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    \"\"\"\n    Find how many times a given substring can be found in the original string. Count overlapping cases.\n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        pos = string.find(substring, start)\n        if pos == -1:\n            break\n        count += 1\n        start = pos + 1\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "9069c4702d7546f6c4a72e15126dbcbc10f78bc216aa0583a56eb95d6287b241",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/23",
+    "draft": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    return len(string)",
+    "source": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    length = 0\n    for char in string:\n        length += 1\n    return length",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 7,
+      "total_tests": 7
+    }
+  },
+  {
+    "key": "bb51fe33928090ef923e270b4a21240b3fd8ae64468c02140fb1dc6d4ee4d455",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/17",
+    "draft": "```python\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return list of integers corresponding to how many beats does each\n    note last.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quater note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats\n```",
+    "source": "def parse_music(music_string: str) -> List[int]:\n    \"\"\"\n    Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return a list of integers corresponding to how many beats\n    each note lasts.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quarter note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "1c539089cb65d40059962bdc25059d1f8e4e541082be33de10defed9e17f90fe",
+    "target_hash": "be5a78bbdfbdb752f080212284ff7438660b85bd0ce92f187d666887c6423ea5",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    an integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "bd817919e1033c0b5f432d8716c23f70edb37e450d2bfc4ef99f44687409eae2",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/18",
+    "draft": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlapping cases.\n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        pos = string.find(substring, start)\n        if pos == -1:\n            break\n        count += 1\n        start = pos + 1\n    return count\n```",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlapping cases.\n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        pos = string.find(substring, start)\n        if pos == -1:\n            break\n        count += 1\n        start = pos + 1\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "6e07264538fe480338503a363aed979fd153202dba0935038b8b3bf02beefb70",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/23",
+    "draft": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    return len(string)",
+    "source": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    return len(string)",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 7,
+      "total_tests": 7
+    }
+  },
+  {
+    "key": "084084ad0cb747037750853a755e6fa1ed8e40f29c49b49c3d2234783e08c096",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/17",
+    "draft": "```python\ndef parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return list of integers corresponding to how many beats does each\n    note last.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quater note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats\n```",
+    "source": "def parse_music(music_string: str) -> List[int]:\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return list of integers corresponding to how many beats does each\n    note last.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quater note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n    \"\"\"\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "ddf7ba672724c19bb29ae262e43a9a25abb60ca6d87ce6c2441af8dd1961ff5f",
+    "target_hash": "f85d497599b863a9c93dc81c4d67a225de1cc21d781cc624dc5dd778bd676fe3",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "aa2b2da9925f27a5417e817a68e584026bc022c0d26dbe3e6138fdebb3c7e412",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/18",
+    "draft": "def how_many_times(string: str, substring: str) -> int:\n    count = 0\n    start = 0\n    while start < len(string):\n        pos = string.find(substring, start)\n        if pos != -1:\n            count += 1\n            start = pos + 1\n        else:\n            break\n    return count",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    count = 0\n    start = 0\n    while start < len(string):\n        pos = string.find(substring, start)\n        if pos != -1:\n            count += 1\n            start = pos + 1\n        else:\n            break\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "7c5c7759488970a850bb96a47491a9fe9edea0783cec65cd1d0b98abfea238b5",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/23",
+    "draft": "def strlen(string: str) -> int:\n    count = 0\n    for char in string:\n        count += 1\n    return count",
+    "source": "def strlen(string: str) -> int:\n    count = 0\n    for char in string:\n        count += 1\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 7,
+      "total_tests": 7
+    }
+  },
+  {
+    "key": "12ea79d8a41e537f2227a8e7212e2b38c3f1353d1258342e561334074aab47db",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/17",
+    "draft": "def parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "source": "def parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "b485c4ce1a122dcfadac8d1a1c6bda3f5b4873550dae06b007e5ae6583dd9648",
+    "target_hash": "d8d7fa9c3af43843537b1db90f41b17b162c0e9274c54c8f5f936be371471cdb",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    integer_part = int(number)\n    decimal_part = number - integer_part\n    return decimal_part\n\n# Test the function\nprint(truncate_number(3.5))  # Output: 0.5\nprint(truncate_number(0.123))  # Output: 0.123\nprint(truncate_number(10.0))  # Output: 0.0\nprint(truncate_number(-3.5))  # Output: 0.5 (Note: This function only works for positive numbers)\nprint(truncate_number(4.999))  # Output: 0.999",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "0a9184985757b7f5f387ea3034ef03c931c730155548337706120b4963172e84",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/18",
+    "draft": "def how_many_times(string: str, substring: str) -> int:\n    if not string or not substring:\n        return 0\n\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        index = string.find(substring, start)\n        if index == -1:\n            break\n        count += 1\n        start = index + 1\n\n    return count",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    if not string or not substring:\n        return 0\n\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        index = string.find(substring, start)\n        if index == -1:\n            break\n        count += 1\n        start = index + 1\n\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "931963ca1599323aa43f54b03a111fcaedcb3e65fba87aa51dc755525a609e06",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/23",
+    "draft": "```python\ndef strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    return len(string)\n```",
+    "source": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    return len(string)",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "ab929ec6e96437bf0742f2d696bf985208643a2bd30ed1e56b8bd35b07a08208",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/17",
+    "draft": "```python\ndef parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats\n```",
+    "source": "from typing import List\n\n\ndef parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 9,
+      "total_tests": 9
+    }
+  },
+  {
+    "key": "7915deb9244cad12a3a4096544c2c6f7993ce1132ed9f4a65a9aeeb6bbcc23f6",
+    "target_hash": "0275928b057cd47444579e0a76673b0fd25a178cbb2c48d6b1c1e0654de32175",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    if not isinstance(number, float):\n        raise TypeError(\"Input must be a float\")\n    if number < 0:\n        raise ValueError(\"Input must be a positive float\")\n\n    integer_part = int(number)\n    decimal_part = number - integer_part\n\n    return decimal_part\n\n# Test cases\nprint(truncate_number(3.5))  # Output: 0.5\nprint(truncate_number(4.99)) # Output: 0.99\nprint(truncate_number(0.123)) # Output: 0.123\nprint(truncate_number(10.0)) # Output: 0.0\ntry:\n    print(truncate_number(-1.5)) # Should raise ValueError\nexcept ValueError as e:\n    print(e)\ntry:\n    print(truncate_number(\"1.5\")) # Should raise TypeError\nexcept TypeError as e:\n    print(e)",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    if not isinstance(number, float):\n        raise TypeError(\"Input must be a float\")\n    if number < 0:\n        raise ValueError(\"Input must be a positive float\")\n\n    integer_part = int(number)\n    decimal_part = number - integer_part\n\n    return decimal_part\n\n# Test cases\nprint(truncate_number(3.5))  # Output: 0.5\nprint(truncate_number(4.99)) # Output: 0.99\nprint(truncate_number(0.123)) # Output: 0.123\nprint(truncate_number(10.0)) # Output: 0.0\ntry:\n    print(truncate_number(-1.5)) # Should raise ValueError\nexcept ValueError as e:\n    print(e)\ntry:\n    print(truncate_number(\"1.5\")) # Should raise TypeError\nexcept TypeError as e:\n    print(e)",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  },
+  {
+    "key": "b96c347c169e1070c379367f53a114a91a1aff9b80c9d7001c4e8bdf0cf641ec",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/18",
+    "draft": "def how_many_times(string: str, substring: str) -> int:\n    if not string or not substring:\n        return 0\n\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        index = string.find(substring, start)\n        if index == -1:\n            break\n        count += 1\n        start = index + 1\n\n    return count",
+    "source": "def how_many_times(string: str, substring: str) -> int:\n    \"\"\"\n    Find how many times a given substring can be found in the original string. Count overlapping cases.\n    \n    :param string: The original string to search within.\n    :param substring: The substring to search for.\n    :return: The number of times the substring is found in the original string, including overlapping cases.\n    \n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    if not string or not substring:\n        return 0\n\n    count = 0\n    start = 0\n    while start <= len(string) - len(substring):\n        index = string.find(substring, start)\n        if index == -1:\n            break\n        count += 1\n        start = index + 1\n\n    return count",
+    "grade_strong": {
+      "pass": true,
+      "status": "OK",
+      "passed_tests": 14,
+      "total_tests": 14
+    }
+  },
+  {
+    "key": "bb8bb03e3e61ac827bc6e0c161bbffd963da1aa6cd46442cb877a4177c1ee02a",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/23",
+    "draft": "```python\ndef strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    return len(string)\n```",
+    "source": "def strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    \n    Args:\n        string (str): The string whose length is to be calculated.\n    \n    Returns:\n        int: The length of the given string.\n    \n    Raises:\n        TypeError: If the input is not a string.\n    \n    Examples:\n        >>> strlen('')\n        0\n        >>> strlen('abc')\n        3\n    \"\"\"\n    if not isinstance(string, str):\n        raise TypeError(\"Input must be a string\")\n    return len(string)",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "739dd30199116a27654fba0308f8e7608ee69a97310dff48960748cfca9458a2",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/17",
+    "draft": "```python\ndef parse_music(music_string: str) -> List[int]:\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n    return beats\n```",
+    "source": "def parse_music(music_string: str) -> List[int]:\n    \"\"\"\n    Input to this function is a string representing musical notes in a special ASCII format.\n    Your task is to parse this string and return a list of integers corresponding to how many beats\n    each note lasts.\n\n    Here is a legend:\n    'o' - whole note, lasts four beats\n    'o|' - half note, lasts two beats\n    '.|' - quarter note, lasts one beat\n\n    >>> parse_music('o o| .| o| o| .| .| .| .| o o')\n    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]\n\n    :param music_string: str - a string representing musical notes\n    :return: List[int] - a list of integers representing the beats of each note\n    \"\"\"\n\n    notes = music_string.split()\n    beats = []\n    for note in notes:\n        if note == 'o':\n            beats.append(4)\n        elif note == 'o|':\n            beats.append(2)\n        elif note == '.|':\n            beats.append(1)\n        else:\n            raise ValueError(f\"Invalid note: {note}\")\n\n    return beats",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "forbidden syntax: Raise"
+    }
+  },
+  {
+    "key": "4be5d67df656f97b7573bd86676dde22417328523122a366880fcd5c4f01bd37",
+    "target_hash": "9446ad2b62d59b5a317d60fe370d4c0fd296f0b406eb64406c4842155f342876",
+    "task_id": "HumanEval/2",
+    "draft": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    and integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    if not isinstance(number, float):\n        raise TypeError(\"Input must be a float\")\n    if number < 0:\n        raise ValueError(\"Input must be a positive float\")\n\n    integer_part = int(number)\n    decimal_part = number - integer_part\n\n    return decimal_part\n\n# Test cases\nprint(truncate_number(3.5))  # Output: 0.5\nprint(truncate_number(4.99)) # Output: 0.99\nprint(truncate_number(0.123)) # Output: 0.123\nprint(truncate_number(10.0)) # Output: 0.0\ntry:\n    print(truncate_number(-1.5)) # Should raise ValueError\nexcept ValueError as e:\n    print(e)\ntry:\n    print(truncate_number(\"1.5\")) # Should raise TypeError\nexcept TypeError as e:\n    print(e)",
+    "source": "def truncate_number(number: float) -> float:\n    \"\"\" Given a positive floating point number, it can be decomposed into\n    an integer part (largest integer smaller than given number) and decimals\n    (leftover part always smaller than 1).\n\n    Return the decimal part of the number.\n    \"\"\"\n    if not isinstance(number, float):\n        raise TypeError(\"Input must be a float\")\n    if number < 0:\n        raise ValueError(\"Input must be a positive float\")\n\n    integer_part = int(number)\n    decimal_part = number - integer_part\n\n    return decimal_part\n\n# Test cases\nprint(truncate_number(3.5))  # Output: 0.5\nprint(truncate_number(4.99)) # Output: 0.99\nprint(truncate_number(0.123)) # Output: 0.123\nprint(truncate_number(10.0)) # Output: 0.0\ntry:\n    print(truncate_number(-1.5)) # Should raise ValueError\nexcept ValueError as e:\n    print(e)\ntry:\n    print(truncate_number(\"1.5\")) # Should raise TypeError\nexcept TypeError as e:\n    print(e)",
+    "grade_strong": {
+      "pass": false,
+      "status": "REJECTED",
+      "error": "only function definitions at module level"
+    }
+  }
+]

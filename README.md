@@ -1,5 +1,7 @@
 # Developmental RSI：固定模型的自我评价评测
 
+最新真实执行：[RSI 生成—选择可行性报告](reports/RSI-MECH-FEAS-v1.md)。已完成重设计、实现、自审和两版真实运行：148 次调用、累计 267.07 秒，Linux 全套 158 passed / 1 skipped。原样返回的改进器使四组干预退化；工程复算通过，正式机制研究 REVISE，未作 RSI 科学结论。
+
 研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
 后续方向：[贡献筛选与旧计划淘汰决定](docs/related_work/research_direction_screening_2026-12-05.md)。旧七项不再按清单排期；先承接已有成果、核实尚未解决的问题，再提出最小判别实验。
 当前建议：[RSI 层面的已有结论与改进器生成—选择机制实验](docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md)。承接局部元改进的正面证据及近期编辑优势研究，优先定位收益发生或流失的环节；方案 REVISE，未启动新实验。

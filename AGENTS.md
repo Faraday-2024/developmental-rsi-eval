@@ -1,5 +1,7 @@
 # User-required experiment workflow
 
+Latest RSI execution record (2026-12-05): researcher explicitly requested redesign on the current main line and to start, then supplied GPU port 30126. Bounded RSI-MECH-FEAS-v1 and the v1b development-interface remediation completed under one shared 7200-second/256-call/196608-output-token/API-0 cap: actual 148 calls, 267.070796 seconds. Engineering reconstruction PASS; scientific readiness REVISE because the evolved editor was identical and code-execution restrictions remain material. No background experiment remains. See reports/RSI-MECH-FEAS-v1.md; do not interpret degenerate P/S effects as scientific negatives or reuse this approval for formal/expanded studies.
+
 Read docs/experiment_review_policy.md before any experiment work.
 
 The researcher requires a review before EVERY new real-model experiment:

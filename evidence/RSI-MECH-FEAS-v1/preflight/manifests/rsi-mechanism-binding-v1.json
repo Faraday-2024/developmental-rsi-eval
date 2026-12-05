@@ -1,0 +1,32 @@
+{
+  "sha256": "5d776f85ac95e649328d2e1de25ef88bdceed259f4e6bd30963293928c93da29",
+  "binding": {
+    "files": {
+      "configs/rsi-mechanism-feas-v1.json": "9c15be0bcf7c6ce81768a9abc48e4aef996ce35563988375c415f554dbf0b674",
+      "manifests/rsi-mechanism-v1.json": "767585d9830b50c06d1a01748e28eae6997d0bf2e07726e86145fde94466b0e4",
+      "manifests/rsi-model-assets-v1.json": "e2a4fbc6b6cef40c4fc32da2329d80de6508cced6d2b0aa54395e10df53d2001",
+      "src/dev_eval/backend.py": "671529a9aff0b58da8dc66afa65dac53acd00bb059578d6dcd542cbc376e547b",
+      "src/dev_eval/common.py": "29c8249b2b95d56ebcb041924705bd4300f3dfedeef5a93b58ae059d20d8f8b2",
+      "src/dev_eval/store.py": "342d594c3dbb123a321de1aa21227323b858a827a348f697708cbf8e87e602b8",
+      "src/dev_eval/supervision.py": "68099cc15928fbef1a5abc9ab2aa32667dc57c516cb7a1729cb404736e56b193",
+      "src/rsi_mechanism/__init__.py": "a7d4e1f61ab0929de750290058c97621940f91bd772b6b9dcc81ca9b8a262203",
+      "src/rsi_mechanism/backend.py": "f2a374d6cc6a5d2f437701700b389ee7bb24addee78bbc07f09e24721c519055",
+      "src/rsi_mechanism/core.py": "74c9c2bb0972d5edc7b3c70c16c9db7804c3acef3f9987b44495104dba738d73",
+      "src/rsi_mechanism/engine.py": "a8065ac83b062a3d0b89fd21cc451687fd595545077d65eb747fdf0a5e3b78c0",
+      "src/rsi_mechanism/journal.py": "32fbe0378883011a5f14b9a1fcf0a39bed91e09dea9e3356eab0a5410dd8cdc4",
+      "src/rsi_mechanism/prepare.py": "878f67081286e0488df3dcdb986b83cfffdf67b051b019c76a7ffc1ae3441f3e",
+      "src/rsi_mechanism/run.py": "11ca78bdcb4f18d5386320867726922fab321917c7a88a386c97acbe33c86b80",
+      "src/rsi_mechanism/sandbox.py": "a5e69a870bcbcae9c84ba5c35e42c702dd354cc5a921de0cbf74e8962799ee49"
+    },
+    "private_sha256": "b30916870858c1649cf64afdc8a646b8f521162766fcde65ec13920bd42b3c6c",
+    "workspace": "/root/rivermind-data/rsi-mechanism-study",
+    "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "budget": {
+      "wall_seconds": 7200,
+      "max_calls": 256,
+      "max_output_tokens": 196608,
+      "api_cost_limit": 0
+    }
+  }
+}
