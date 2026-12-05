@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "scope": "Targeted primary-source admission review of the existing prospective lineage question; not a systematic review or reproduction",
+  "queries": [
+    "recursive self improvement improver target coadaptation cross lineage prospective editor transfer",
+    "Mendel Gödel Machine cross lineage improvement",
+    "self-improvement complementarity editors",
+    "self-improvement same editor saturation",
+    "Improvement by Inheritance Measuring Recursive arxiv openreview",
+    "self-improvement co-adaptation improver",
+    "self-improvement complementary editor",
+    "nested replay improver"
+  ],
+  "primary_decision_sources": [
+    {
+      "title": "Waiting for Gödel v1",
+      "url": "https://arxiv.org/html/2612.06167v1",
+      "read_scope": "Sections 3.2-3.4 and Appendix C decomposition rechecked; original-informed-prompt evidence reused from existing review",
+      "already_answered": "Same-target informed editor comparison; target changes and instrumentation/remaining opportunities can affect subsequent gains",
+      "not_established_here": "Does not supply the exact pre-frozen multi-source future-target matrix or prove all prospective dependence questions solved"
+    },
+    {
+      "title": "Hyperagents v2",
+      "url": "https://arxiv.org/pdf/2603.19461v2",
+      "read_scope": "Sections 5.2-5.3, D.4-D.5 transfer selection and component intervention",
+      "already_answered": "Meta-program transfer and component-level source-to-new-domain comparisons; bounded accumulation studies",
+      "not_established_here": "Different protocols cannot be numerically pooled, and transfer is not proof of indefinite recursive growth"
+    },
+    {
+      "title": "Mendel Gödel Machine v1",
+      "url": "https://arxiv.org/html/2608.07645v1",
+      "read_scope": "Sections 3.1, 4.1-4.2, 5.2-5.3 and Appendix F.1/F.3 selective static reading",
+      "already_answered": "Cross-lineage evidence can transfer reusable behavior, with a modeled mechanism and empirical coding comparisons",
+      "not_established_here": "Uses donor evidence rather than exactly the proposed frozen-editor crossover; do not claim identical experiments"
+    },
+    {
+      "title": "Other-Play",
+      "url": "https://proceedings.mlr.press/v119/hu20a.html",
+      "read_scope": "Official abstract; prior section-level review reused",
+      "already_answered": "Self-play conventions can be specialized to their source partners; cross-play is an existing evaluation concept",
+      "not_established_here": "Cooperative-game evidence is not a direct causal result about code-editor recursion"
+    },
+    {
+      "title": "Is Inter-Seed Cross-Play Enough v1",
+      "url": "https://arxiv.org/html/2608.03644v1",
+      "read_scope": "Abstract and methodology/results sections via short HTML; prior section-level reading reused",
+      "already_answered": "Independent seeds are not the only portability axis; cross-implementation comparisons are already studied",
+      "not_established_here": "Two archive versions are not a representative population, and this study is not an editor assay"
+    },
+    {
+      "title": "Continually Adapting Optimizers Improve Meta-Generalization",
+      "url": "https://opt-ml.org/papers/2023/paper109.pdf",
+      "read_scope": "Abstract and prior Sections 2-4 review; official workshop PDF rechecked",
+      "already_answered": "Frozen learned optimizers can become mismatched as optimization continues; adapting them is an existing explanation",
+      "not_established_here": "Gradient/LSTM setting is not equivalent to the proposed LLM code agents"
+    },
+    {
+      "title": "AIDE2 v1",
+      "url": "https://arxiv.org/html/2609.26457v1",
+      "read_scope": "Section 3.6 ignition comparison rechecked",
+      "already_answered": "Compare outer improvers from a common inner starting agent; three-seed results do not establish an efficiency advantage",
+      "not_established_here": "Does not establish the proposed source-matching interaction or unrestricted self-acceleration"
+    },
+    {
+      "title": "The RSI Tax v1",
+      "url": "https://arxiv.org/html/2611.13524v1",
+      "read_scope": "Introduction cost definition and simple-note comparison; existing condition review reused",
+      "already_answered": "Acquisition, failed updates, verification and execution cost must be compared with cheap strong references",
+      "not_established_here": "Its reported variances/tokens are not estimates of this unperformed pair contrast"
+    }
+  ],
+  "excluded_or_discovery_only": [
+    {
+      "title": "Improvement by Inheritance: Measuring Recursive Self-Improvement in Coding Agents",
+      "discovery_url": "https://acceptodds.com/papers/iclr2027-50566",
+      "primary_forum_url": "https://openreview.net/forum?id=ZMmJDeDTXk",
+      "primary_pdf_url": "https://openreview.net/pdf?id=ZMmJDeDTXk",
+      "access": "Official forum/PDF returned verification challenge; official API2 metadata returned HTTP 403; one final exact-query search did not establish accessible primary content",
+      "used_as_decision_evidence": false,
+      "reason": "Third-party summary is not primary verification; no results, theorem or causal explanation from that summary is used to justify STOP"
+    },
+    {
+      "source": "Anonymous alternate OpenReview MGM PDF returned in search",
+      "used_as_decision_evidence": false,
+      "reason": "Use the pinned named arXiv v1 rather than mixing versions"
+    },
+    {
+      "source": "Other third-party surveys, search summaries, news and derivative notes",
+      "used_as_decision_evidence": false,
+      "reason": "Discovery only; not technical evidence"
+    }
+  ],
+  "read_scope_limits": {
+    "exact_prospective_protocol_found_and_verified": false,
+    "absence_of_exact_protocol_is_novelty_proof": false,
+    "new_upstream_code_execution": false,
+    "new_archive_or_task_data_download": false,
+    "prior_logs_can_fill_missing_counterfactual_edits": false
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "training_steps": 0,
+    "gpu_execution_hours": 0,
+    "paid_inference_api_spending": 0
+  }
+}

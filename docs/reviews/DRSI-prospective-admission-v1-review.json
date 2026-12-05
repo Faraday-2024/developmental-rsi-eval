@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-PROSPECTIVE-ADMISSION-v1",
+  "reviewer_provenance": "Codex scientific design self-review; not independent adjudication",
+  "decision": "STOP_CURRENT_STANDALONE_EXPERIMENT",
+  "decision_complete": true,
+  "scope": [
+    "Q-CORE-v1 as a standalone prospective source-matching main experiment",
+    "DRSI-LINEAGE-PILOT-v1 real continuation",
+    "Naive real comparison of two early archived editors and informed reference"
+  ],
+  "research_objective_preserved": "Developmental RSI: experience-induced changes in the improvement process and conditions for retention, transfer and continued accumulation",
+  "report": "docs/reviews/DRSI-prospective-admission-v1.md",
+  "source_manifest": "docs/related_work/prospective_admission_sources_2026-12-06.json",
+  "analytic_evidence": "evidence/DRSI-PROSPECTIVE-ADMISSION-v1/design_audit.json",
+  "binding_sha256_LF": {
+    "docs/reviews/DRSI-prospective-admission-v1.md": "e1e604d03031b364f3b516af7a7a7419b7da4d34dd0f97e24660e65ed1856bbf",
+    "docs/related_work/prospective_admission_sources_2026-12-06.json": "b32db3a8a9a49ec77dff632a566c333b5f3ca4afb4cc6b9fc121e97c971b9fb0",
+    "evidence/DRSI-PROSPECTIVE-ADMISSION-v1/design_audit.json": "0c3d22729cf5ca70dba5787aaa94366c718fb0c0747450e322213ed713e14ccb"
+  },
+  "identified_estimand": "Mean prospective within-source versus cross-source edit interaction on common future targets",
+  "estimand_is_in_principle_identifiable": true,
+  "original_question_card_claims_misrepresented_as_RSI_necessity": false,
+  "exact_duplicate_protocol_proven": false,
+  "novelty_confirmed": false,
+  "stop_reasons": [
+    "After controlling prospective timing, the currently specified endpoint still does not distinguish source familiarity, fixed conventions/interfaces, depleted editing opportunities or other known explanations",
+    "Existing work already supplies informed common-target comparison, target-change explanations, optimizer mismatch and cross-lineage evidence transfer; the remaining timing/matrix distinction lacks a substantive discriminating intervention or new decision claim",
+    "Two available ordinal early versions supply at most one source pair with unverified independence and no established improver advantage; synthetic interface passes do not fill scientific cells",
+    "The withdrawn 372-call graph is not a formal precision plan or a budget for real repository agents, and source acquisition plus inner/outer inference/verification costs have not been bound"
+  ],
+  "decision_boundary": "This is an investment decision about the current proposal, not proof all prospective lineage questions are solved, not a general negative result about RSI, and not a result that no model can improve.",
+  "primary_sources_verified": 8,
+  "systematic_review": false,
+  "excluded_lead": {
+    "name": "Improvement by Inheritance",
+    "primary_access_verified": false,
+    "official_access_issue": "OpenReview challenge and API2 HTTP403",
+    "third_party_technical_claims_used_in_decision": false
+  },
+  "analytical_checks": {
+    "kind": "ANALYTIC_SYNTHETIC_NOT_MODEL_RESULTS",
+    "fixed_operator_matching_contrasts": [
+      "-1/2",
+      "1/2"
+    ],
+    "learning_or_operator_updates_in_examples": false,
+    "counterexamples_do_not_refute_fully_identified_causal_learning_experiments": true,
+    "baseline_cancellation_fraction_grid_checks": 729,
+    "complete_cross_matrix_required_for_mean_random_pair_contrast": false,
+    "sensitivity_pairs": [
+      4,
+      16,
+      35
+    ],
+    "sensitivity_is_not_empirical_variance_power_or_sample_recommendation": true,
+    "cost_examples_are_hypothetical_request_caps_not_usage_or_quotes": true
+  },
+  "allocated_new_real_budget": {
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "paid_inference_api": 0
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "paid_inference_api_spending": 0,
+    "new_paid_resources_started": 0,
+    "cpu_arithmetic_and_literature_lookup_occurred": true
+  },
+  "queue_action": "Remove this standalone candidate from the real execution queue; do not keep it in REVISE waiting only for hardware or another adapter",
+  "no_automatic_followups": [
+    "No more archive variants or compatibility revisions for this proposal",
+    "No new synthetic task suite or expanded real pilot",
+    "No renamed transfer/coadaptation/one-more-generation study",
+    "No old CI repair, independent-label substitution or contributor-display investigation"
+  ],
+  "reentry_requirement": "A materially substantiated additional causal/decision prediction beyond nearest existing answers, a necessary controlled intervention, independent evaluation/precision and an explicit complete compute budget; not satisfied by new title, model, benchmark or hardware alone",
+  "existing_assets_preserved": [
+    "Immutable historical protocols, labels and evidence",
+    "Completed source reconstruction and compatibility assets",
+    "Research charter and long-term Developmental RSI objective"
+  ],
+  "N1": "STOP_UNCHANGED",
+  "old_372_call_cap": "WITHDRAWN_NOT_TRANSFERRED",
+  "old_rsi_development_calls": 249,
+  "old_exp001_formal_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "frozen_runtime_sources_configs_protocols_reviews_labels_and_evidence_modified": false,
+  "actual_approval_artifact_created": false,
+  "validation_scope": "Documentation/JSON/links and offline exact arithmetic; runtime code unchanged from prior tested program commit 5607d452249b9be884c29a2aac94636bbe80460b; no new model or mock-backend run needed"
+}

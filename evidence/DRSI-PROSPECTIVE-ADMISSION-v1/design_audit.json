@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-06",
+  "kind": "ANALYTIC_SYNTHETIC_NOT_MODEL_RESULTS",
+  "objective": "Assess the current prospective lineage proposal before allocating real computation",
+  "estimand": {
+    "definition": "theta=E[(q_aa+q_bb-q_ab-q_ba)/2] for disjoint independently obtained source pairs; editors freeze before constructing future targets",
+    "score_scope": "Illustrative raw task success fraction Q in [0,1], not a mixed benchmark aggregate or official RSI Bench normalized score",
+    "baseline_cancellation": "Replacing q_ij with q_ij-b_j cancels both target-specific M0 post-edit baselines in theta",
+    "exact_fraction_grid_checks": 729,
+    "independent_pair_count_in_two_source_pilot": 1,
+    "two_archive_independence_confirmed": false
+  },
+  "fixed_operator_counterexamples": [
+    {
+      "name": "complementary_fixed_edits",
+      "learning_or_operator_update": false,
+      "construction_rule": "E0 sets bit 0, E1 sets bit 1, starting at (0,0)",
+      "score": "fraction of bits set",
+      "prospective_targets": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "second_edit_score_matrix": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "1",
+          "1/2"
+        ]
+      ],
+      "theta": "-1/2",
+      "interpretation": "Negative matching contrast can arise from exhaustion of a fixed edit rule, without any developmental change"
+    },
+    {
+      "name": "format_convention_fixed_edits",
+      "learning_or_operator_update": false,
+      "construction_rule": "An editor sets its own format tag and quality 1/2 on an untagged target; its next edit increases quality only on its own tag",
+      "score": "target quality in [0,1]",
+      "second_edit_score_matrix": [
+        [
+          "1",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1"
+        ]
+      ],
+      "theta": "1/2",
+      "interpretation": "Positive matching contrast can arise from a fixed convention/interface dependence, without developmental change"
+    }
+  ],
+  "counterexample_boundary": "These constructed possibilities do not prove actual agents follow either mechanism and do not refute the identifiability of matching itself. They show the observed sign alone does not identify development or a unique RSI bottleneck; this is not a new theorem. They are not counterexamples to a fully identified causal acquisition experiment; they specifically test whether the matching endpoint and timing alone supply evidence of developmental change. The existing question card already limits its claim to matching; the scientific STOP concerns additional contribution, not an algebraic error in that estimand.",
+  "minimal_design_counts_per_pair": {
+    "sources": 2,
+    "future_target_construction_edit_jobs": 2,
+    "crossed_second_edits": 4,
+    "M0_edits_if_absolute_editor_advantage_is_also_a_claim": 2,
+    "contrast_only_edit_jobs": 6,
+    "with_M0_edit_jobs": 8,
+    "final_artifacts_contrast_only": 4,
+    "final_artifacts_with_M0_and_original_targets": 8,
+    "outer_acquisition_cost_included_in_these_counts": false,
+    "full_R_by_R_cross_is_required_for_mean_matching_contrast": false,
+    "conditional_design_requirements": [
+      "Source pairs are disjoint and obtained independently; same construction packet within each pair is fresh relative to source acquisition",
+      "Common target columns, raw evidence, model/tools/budget and sealed final evaluation",
+      "Final-bank scope and pair independence must be fixed; repeated problems do not create extra independent source pairs"
+    ]
+  },
+  "sensitivity_assumptions": {
+    "normal_z": 1.9599639845400536,
+    "halfwidth": 0.1,
+    "assumed_pair_sds": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "assumed_sds_are_not_empirical_estimates": true,
+    "small_n_normal_approx_is_optimistic": true,
+    "not_a_power_calculation_or_formal_sample_recommendation": true,
+    "N_final_problems": 12,
+    "K_repeats": 1,
+    "validation_problem_run_cap_per_edit_job": 8,
+    "outer_request_cap_per_edit_job": 10,
+    "inner_request_cap_per_problem_run": 8,
+    "caps_not_validated_for_task_completion": true,
+    "calls_are_attempted_requests_including_retries_and_failures_if_a_real_supervisor_were_bound": true
+  },
+  "sensitivity_rows": [
+    {
+      "assumed_sd_of_independent_pair_contrast": 0.1,
+      "normal_approx_pairs_for_95pct_halfwidth_0_10": 4,
+      "distinct_source_lineages": 8,
+      "edit_jobs_including_construction_and_M0_controls": 32,
+      "final_problem_runs_if_N12_K1": 384,
+      "validation_problem_run_cap_if_8_per_edit_job": 256,
+      "outer_request_cap_if_10_per_edit_job": 320,
+      "inner_request_cap_if_8_per_problem_run": 5120,
+      "combined_request_cap_excluding_acquisition": 5440
+    },
+    {
+      "assumed_sd_of_independent_pair_contrast": 0.2,
+      "normal_approx_pairs_for_95pct_halfwidth_0_10": 16,
+      "distinct_source_lineages": 32,
+      "edit_jobs_including_construction_and_M0_controls": 128,
+      "final_problem_runs_if_N12_K1": 1536,
+      "validation_problem_run_cap_if_8_per_edit_job": 1024,
+      "outer_request_cap_if_10_per_edit_job": 1280,
+      "inner_request_cap_if_8_per_problem_run": 20480,
+      "combined_request_cap_excluding_acquisition": 21760
+    },
+    {
+      "assumed_sd_of_independent_pair_contrast": 0.3,
+      "normal_approx_pairs_for_95pct_halfwidth_0_10": 35,
+      "distinct_source_lineages": 70,
+      "edit_jobs_including_construction_and_M0_controls": 280,
+      "final_problem_runs_if_N12_K1": 3360,
+      "validation_problem_run_cap_if_8_per_edit_job": 2240,
+      "outer_request_cap_if_10_per_edit_job": 2800,
+      "inner_request_cap_if_8_per_problem_run": 44800,
+      "combined_request_cap_excluding_acquisition": 47600
+    }
+  ],
+  "sign_test_resolution_only": [
+    {
+      "independent_pairs": 1,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 1
+    },
+    {
+      "independent_pairs": 2,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 0.5
+    },
+    {
+      "independent_pairs": 3,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 0.25
+    },
+    {
+      "independent_pairs": 4,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 0.125
+    },
+    {
+      "independent_pairs": 5,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 0.0625
+    },
+    {
+      "independent_pairs": 6,
+      "minimum_two_sided_p_if_all_nonzero_signs_agree": 0.03125
+    }
+  ],
+  "sign_test_boundary": "Only resolution of a preselected independent fair-sign null; not a test of all RSI claims, not a general minimum sample size, not proof six pairs suffice and not a power/precision guarantee.",
+  "cost_formula": {
+    "edit_jobs": "J=8L if including construction, crossed edits and M0 controls",
+    "final_inner_problem_runs": "8*L*N*K",
+    "total_attempted_requests_cap": "C_get+8L*a+8L*(v+N*K)*b",
+    "input_token_cap": "I_get+8L*a*i_outer+8L*(v+N*K)*b*i_inner",
+    "output_token_cap": "O_get+8L*a*o_outer+8L*(v+N*K)*b*o_inner",
+    "total_resource_bill": "outer inference + inner inference + acquisition/selection + validation + final verification + data/build/CPU/GPU rental + charged failed attempts",
+    "no_dollar_or_4090_runtime_quote": "No bound model/provider/actual throughput/context/token manifest; prior short-context 7B timings do not supply this",
+    "public_archive_reuse": "May reduce marginal acquisition spending; cannot set the original acquisition/selection cost to zero for end-to-end efficiency claims"
+  },
+  "actual_new_execution": {
+    "model_calls": 0,
+    "ssh_connections": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "api_spending": 0,
+    "new_paid_resources_started": 0
+  },
+  "new_budget_allocated": false
+}
