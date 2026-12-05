@@ -30,7 +30,18 @@
     "archive_generation_source_files_executed": false,
     "official_baseline_executed_only_with_synthetic_local_provider": true,
     "full_suite_not_run_locally": true,
-    "linux_ci_for_this_commit": "PENDING"
+    "linux_ci_for_this_commit": {
+      "tested_program_commit": "d37653cdd42fa4eb06a92d79a7a48017768ff39a",
+      "run_url": "https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47538114877",
+      "engineering_tests_passed": 213,
+      "engineering_tests_skipped": 1,
+      "skip_reason": "Downloaded old project manifest absent in clean checkout",
+      "source_and_evidence_job": "PASS",
+      "overall_workflow": "FAILURE at unchanged EXP-001 exact frozen-baseline reproduction guard",
+      "reported_error": "Frozen baselines cannot be reproduced",
+      "failure_cause_further_diagnosed_this_stage": false,
+      "old_guard_or_scientific_results_modified": false
+    }
   },
   "concrete_value": [
     "Pinned two existing candidate editor source surfaces and helpers without new evolution/model calls",
