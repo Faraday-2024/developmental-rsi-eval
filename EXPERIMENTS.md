@@ -16,3 +16,13 @@
 Original 7B revision transcription error was rejected, corrected, and logged.
 Slow final 7B shards were resumed from hash-identical pinned ModelScope files.
 Real manifests were generated before any model output. No test-result-based sample selection.
+
+## Real GPU smoke update (2026-12-05)
+- GPU: RTX 4090 D 24GB; BF16/SDPA.
+- v3 status: Executed, interface smoke passed; not formal scientific validation.
+- Active v3 counts: 80 item-model pairs, 240 calls, all answer/probability parsing successful.
+- Including correlated debugging v1/v2: 160 item-model attempts, 480 calls; do not pool as independent observations.
+- All-version backend seconds: 473.37; formal generations: 0.
+- Test status: 60 passed. 7B task truncation count: 1, explicitly retained.
+- Actual report: reports/EXP-001.md; resource estimate: manifests/smoke_cost_estimate_v3.json.
+- Proposed formal run: configs/exp001-v3-formal3h.json, unchanged question IDs, 3-hour cap, approval pending.

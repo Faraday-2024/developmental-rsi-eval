@@ -1,7 +1,7 @@
 # Developmental RSI / EXP-001
 
 The evaluation implementation, downloaded assets and CPU checks are ready.
-Real GPU smoke and formal experiments have not run. This is fixed-model inference evaluation.
+Real GPU smoke has passed on both models; the formal experiment has not run. This is fixed-model inference evaluation.
 
 Project: /root/rivermind-data/developmental-rsi-eval
 
@@ -23,11 +23,11 @@ Inference uses only local snapshots with trust_remote_code=False and no external
 
 ## Frozen dataset plan
 
-The existing manifests/exp001-v1 contains 40 smoke / 200 development / 600 test questions.
+The existing manifests/exp001-v3 contains 40 smoke / 200 development / 600 test questions.
 To generate a first plan on a new installation (the command refuses to overwrite existing plans):
 
 ```bash
-python -m dev_eval.data --config configs/exp001.json --out manifests/exp001-v1
+python -m dev_eval.data --config configs/exp001-v3.json --out manifests/exp001-v3
 ```
 
 public_items.jsonl has no labels. Scorer-only reference labels are in private/gold.json.
@@ -38,15 +38,15 @@ Do not edit or resample the frozen plan after seeing test outputs.
 ```bash
 nvidia-smi
 python -c 'import torch; print(torch.__version__, torch.cuda.is_available())'
-python -m dev_eval.run --config configs/exp001.json --plan manifests/exp001-v1 --mode smoke --model Qwen/Qwen2.5-1.5B-Instruct --run-id smoke-1p5b-v1
-python -m dev_eval.report --run-dir results/EXP-001/smoke-1p5b-v1
+python -m dev_eval.run --config configs/exp001-v3.json --plan manifests/exp001-v3 --mode smoke --model Qwen/Qwen2.5-1.5B-Instruct --run-id smoke-1p5b-v3
+python -m dev_eval.report --run-dir results/EXP-001/smoke-1p5b-v3
 ```
 
 Then smoke 7B with a different run_id:
 
 ```bash
-python -m dev_eval.run --config configs/exp001.json --plan manifests/exp001-v1 --mode smoke --model Qwen/Qwen2.5-7B-Instruct --run-id smoke-7b-v1
-python -m dev_eval.report --run-dir results/EXP-001/smoke-7b-v1
+python -m dev_eval.run --config configs/exp001-v3.json --plan manifests/exp001-v3 --mode smoke --model Qwen/Qwen2.5-7B-Instruct --run-id smoke-7b-v3
+python -m dev_eval.report --run-dir results/EXP-001/smoke-7b-v3
 ```
 
 A single 4090 24GB is sufficient for the registered sequential BF16 setup, subject to real smoke.
@@ -55,18 +55,18 @@ in logs/smoke_preflight.log, not as a model experiment.
 
 ## Formal experiment
 
-Review docs/protocol_exp001.md after smoke, including measured runtime, probability-format coverage,
-memory and config hash. configs/approval.example.json is deliberately unapproved.
-Only the researcher should approve the concrete protocol/budget and save configs/approval.json.
+Review docs/protocol_exp001_v3.md after smoke, including measured runtime, probability-format coverage,
+memory and config hash. configs/approval-v3-formal3h.example.json is deliberately unapproved.
+Only the researcher should approve the concrete protocol/budget and save configs/approval-v3-formal3h.json.
 
 ```bash
-python -m dev_eval.run --config configs/exp001.json --plan manifests/exp001-v1 --mode full --approval-file configs/approval.json --run-id full-v1
-python -m dev_eval.report --run-dir results/EXP-001/full-v1
+python -m dev_eval.run --config configs/exp001-v3-formal3h.json --plan manifests/exp001-v3-formal3h --mode full --approval-file configs/approval-v3-formal3h.json --run-id full-v3
+python -m dev_eval.report --run-dir results/EXP-001/full-v3
 ```
 
 Full mode evaluates both models sequentially on 800 items each, at most 4800 generation calls.
 B0/B1 use only GSM development labels and remain frozen on ARC.
-Backend budget: 8 cumulative hours, 120 seconds per call, 300 seconds model startup.
+Backend budget: 3 cumulative hours, 120 seconds per call, 300 seconds model startup.
 Billing GPU hours are unavailable; the report distinguishes supervised backend time from billing.
 
 ## Resume and offline report
@@ -78,8 +78,8 @@ Keep infrastructure-failed runs; fix the cause and start a new run_id, never ove
 Changing code/config/manifest requires a new run; recorded hashes prevent accidental mixed resumes.
 
 ```bash
-python -m dev_eval.report --run-dir results/EXP-001/full-v1
-python -m dev_eval.report --run-dir results/EXP-001/full-v1 --no-plots
+python -m dev_eval.report --run-dir results/EXP-001/full-v3
+python -m dev_eval.report --run-dir results/EXP-001/full-v3 --no-plots
 ```
 
 Outputs: raw.jsonl, run.json, budget.json, baselines.json, summary.json/CSV, reliability PNGs,
@@ -98,3 +98,5 @@ Source brief: docs/engineering_brief.md. Current honest experiment status: repor
 CPU integration examples live only under results/TEST-DOUBLE and are visibly labelled.
 No training, VLM, simulator, self-modification, autonomous agents or remote deployment is implemented.
 Preserve the instance data volume when allocating the GPU.
+
+Real smoke: 80 v3 item-model pairs / 240 calls; parse coverage 100%; 60 tests passed. See reports/EXP-001.md and manifests/code_release_v3.json.

@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "reviewer": "",
+  "config_sha256": "f15bcb679e29c619ffa0b110cc47321998ae05874da7bd97479a75cc185bdd98",
+  "gpu_hour_limit": 8,
+  "note": "Researcher review required after measured v3 smoke; this is not approval."
+}

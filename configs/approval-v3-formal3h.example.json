@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "reviewer": "",
+  "config_sha256": "4edb06b4e902771da28bb82ea1712b68f3bae09a6b616d82f8a3027b610e78e9",
+  "gpu_hour_limit": 3,
+  "note": "Proposed after real 4090D smoke; researcher approval pending."
+}
