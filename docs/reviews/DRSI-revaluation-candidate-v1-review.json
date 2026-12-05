@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-REVALUATION-CANDIDATE-v1",
+  "reviewer_provenance": "Codex research-direction and causal-design self-review; not independent adjudication",
+  "screening_decision": "HOLD_ONE_CONDITIONAL_DECISION_QUESTION",
+  "screening_complete": true,
+  "scientific_novelty_cleared": false,
+  "real_admission": "REVISE",
+  "real_run_ready": false,
+  "scope": "Whether ordinary online memory-value updates and existing exploration/restart controls suffice after an endogenous change to an improver, or additional revaluation has a worthwhile fixed-total-budget benefit",
+  "not_restarted": [
+    "N1 acquired/inherited diagnosis study",
+    "Standalone prospective lineage-matching main study",
+    "Broad task-score versus higher-order selector study"
+  ],
+  "question_card": "docs/proposals/developmental_rsi_revaluation_candidate_2026-12-06.md",
+  "source_manifest": "docs/related_work/revaluation_candidate_sources_2026-12-06.json",
+  "binding_sha256_LF": {
+    "docs/proposals/developmental_rsi_revaluation_candidate_2026-12-06.md": "abbc62bca722f340ae38746b2ec4d1be16fe1c05cac0c4f2821e79946cb66a58",
+    "docs/related_work/revaluation_candidate_sources_2026-12-06.json": "0ee39c8592125fd5325bed6a94e8de35919eac31fd4261f83060192fda92b043"
+  },
+  "known_claims_rejected_as_standalone_contributions": [
+    "Memory delivery is not actual use or causal benefit",
+    "The most blameworthy module is necessarily the best feasible repair target",
+    "Memory value can change when the consumer or live reasoner changes",
+    "Nonstationary feedback needs exploration, forgetting or restarts",
+    "Version-stratified application of an existing causal estimator or a new four-cell table alone"
+  ],
+  "candidate_specific_hypotheses": [
+    {
+      "id": "H1",
+      "prediction": "Existing exploration and ordinary continual value updates already make extra revaluation uneconomic",
+      "decision": "Adopt existing method; do not build a new controller"
+    },
+    {
+      "id": "H2",
+      "prediction": "Unused old experience has genuinely become unnecessary for the updated improver",
+      "decision": "Retain low priority; do not optimize artifact-use rate"
+    },
+    {
+      "id": "H3",
+      "prediction": "A useful old experience remains underexposed after a genuine improver update, and a bounded extra audit recovers net value beyond strong cost-matched controls",
+      "decision": "Only then investigate conditions and a prospective revaluation policy; no sustained-RSI claim"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RV1",
+      "severity": "critical_for_real_admission",
+      "finding": "Many Steps into One explicitly covers utility changes caused by live-reasoner changes, including unchanged gold/memory answers; the broad drift premise is not new",
+      "disposition": "Do not launch that broad premise; extra decision value of revaluation remains unconfirmed"
+    },
+    {
+      "id": "RV2",
+      "severity": "critical_for_real_admission",
+      "finding": "A before/after memory-effect interaction does not establish causal feedback lockout or a cost-effective remedy",
+      "disposition": "Require an actual access/selection-policy comparison and independent prospective scoring if the candidate survives admission"
+    },
+    {
+      "id": "RV3",
+      "severity": "critical_for_real_admission",
+      "finding": "No eligible complete old/new improver state, fixed memory pool and historical value logs are bound",
+      "disposition": "No new executor, archive expansion, training, model download or real run; bounded static asset/design GO/STOP review only"
+    },
+    {
+      "id": "RV4",
+      "severity": "critical_for_real_admission",
+      "finding": "Task/model/runtime, useful effect/precision and complete acquisition-plus-policy-plus-evaluation cost are unspecified",
+      "disposition": "New real allocation remains zero; symbolic counting is not a formal sample plan or a 4090 quote"
+    },
+    {
+      "id": "RV5",
+      "severity": "control_integrity",
+      "finding": "Inspected MemRL component already defaults to epsilon 0.1 and Live-Evo updates retrieved-experience weights from contrastive feedback",
+      "disposition": "Preserve exploration and ordinary updates; optional pre-exploration Q filtering is not asserted active in default/paper runs"
+    },
+    {
+      "id": "RV6",
+      "severity": "scope_limit",
+      "finding": "A task-answering memory result would not identify improvement-process development",
+      "disposition": "The consumer and endpoint must be an improver modifying common programs; unverified stronger status must be called an updated state, not an improved generation"
+    }
+  ],
+  "methodology_checks": {
+    "same_tasks_memory_and_interface_required": true,
+    "full_fresh_state_and_context_per_cell_required": true,
+    "independent_acquisition_and_measurement_material_required": true,
+    "random_exposure_with_recorded_propensity_required": true,
+    "conditional_on_use_or_failure_analysis_rejected": true,
+    "interaction_not_equated_with_sign_reversal": true,
+    "shared_control_covariance_retained": true,
+    "no_replication_count_inflation": true,
+    "ordinary_nonstationary_bandit_theory_reused_not_reinvented": true,
+    "old_scores_not_permanently_frozen_for_a_weak_baseline": true,
+    "valid_negative_and_uncertain_outcomes_allowed": true
+  },
+  "resource_accounting": {
+    "effect_check_edit_jobs": "2*L*J*r*(M+1)",
+    "request_cap_expression": "C_get + edit_jobs*(a+(v+P)*b) + C_policy + C_final",
+    "status": "Symbolic conditional graph accounting; full budget, tokenizer, throughput, inference prices and source variance unbound",
+    "standalone_real_budget_allocated": 0,
+    "paid_or_model_execution_authorized_by_this_review": false
+  },
+  "allowed_next_scope": "One bounded primary-source/static-asset and concrete decision-value admission review. If no valid assets or additional useful decision are established, close the candidate; do not proceed by renaming, adding a benchmark or building a simulator.",
+  "validation_scope": "JSON, links, evidence hashes, static source hashes and documentation-only diff checks; no new mock/model tests or repeated full CI",
+  "prior_evidence": {
+    "historical_RSI_model_calls": 249,
+    "historical_EXP001_model_calls": 4800,
+    "independent_EXP001_scoring_confirmation": "PENDING",
+    "old_results_labels_runtime_and_approvals": "UNCHANGED"
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "training_steps": 0,
+    "gpu_execution_hours": 0,
+    "paid_inference_api_spending": 0,
+    "new_paid_resources": 0,
+    "upstream_source_execution": false,
+    "new_benchmark_or_model_downloads": false,
+    "primary_web_reading_and_static_source_inspection": true
+  }
+}

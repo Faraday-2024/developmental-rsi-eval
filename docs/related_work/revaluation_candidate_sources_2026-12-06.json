@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "scope": "Bounded research-direction screen after the three prior STOP decisions; targeted primary passages and one static implementation inspection, not a systematic review, reproduction or real experiment",
+  "selected_queries": [
+    "\"recursive self-improvement\" \"mechanism\" \"bottleneck\" verification feedback",
+    "\"developmental\" \"recursive self-improvement\" mechanism",
+    "\"self-improving\" agents \"plasticity\"",
+    "\"recursive self-improvement\" \"evolvability\"",
+    "\"self-improving agents\" \"artifact\" \"intervention\"",
+    "\"agent plasticity\" \"causal\"",
+    "\"agents\" \"bottleneck\" \"causal\" self-improvement artifact",
+    "\"self-improving\" \"causal\" \"intervention\" memory",
+    "\"Causal Memory Policy\" agent",
+    "\"Diagnosis Is Not Prescription\" linguistic contract code",
+    "\"Linguistic Contract\" \"co-adaptation\" intervention repair",
+    "\"agent\" \"memory utility\" \"policy\" \"drift\"",
+    "\"self-evolving\" \"memory\" \"stale\" policy",
+    "\"memory\" \"utility\" \"changing\" \"agent\" self-improvement",
+    "\"memory utility\" \"policy updates\"",
+    "\"memory\" \"stale\" \"policy\" \"self-improvement\"",
+    "\"memory\" \"revaluation\" \"agent\"",
+    "\"memory utility\" \"non-stationary\"",
+    "\"MemRSI\" github code models",
+    "\"MemRSI\" checkpoints release",
+    "\"Live-Evo\" \"Online Evolution\" arxiv",
+    "\"SEARL\" \"Joint Optimization\" policy memory",
+    "\"Stochastic Multi-Armed-Bandit Problem with Non-stationary Rewards\" Besbes Gur Zeevi",
+    "\"self-improving agents\" \"off-policy\" evaluation",
+    "\"LLM agents\" \"evaluation reuse\" policy"
+  ],
+  "primary_sources": [
+    {
+      "id": "AP",
+      "title": "Agent Plasticity: Measuring Self-Improvement Through Experience",
+      "url": "https://arxiv.org/html/2610.08902v1",
+      "author_project": "https://harmandotpy.github.io/agent-plasticity/",
+      "latest_version_checked": "v1; original abstract-page history checked",
+      "read_scope": "Targeted artifact/reuse passages in Section 2, Section 3.5, discussion and Appendix G; author project description. No game replay or checkpoint downloaded",
+      "supports": "Persistent adaptation/acquisition efficiency and observational failure categories already studied",
+      "limit": "Use is not causal effectiveness; the paper explicitly leaves artifact quality versus application open, which alone is not novelty clearance"
+    },
+    {
+      "id": "MEMUSE",
+      "title": "Delivered, Not Used: Evaluating Agent Memory at Its Point of Use",
+      "url": "https://arxiv.org/html/2611.01718v1",
+      "read_scope": "Section 2 observational-versus-interventional comparison and Section 3 delivery/use definitions, not a complete experimental or implementation audit",
+      "supports": "Delivery, actual use and consequences are already separated in evaluation",
+      "limit": "Recorded attribution does not fill missing counterfactual utility under an updated improver"
+    },
+    {
+      "id": "DNP",
+      "title": "Diagnosis Is Not Prescription: Linguistic Co-Adaptation Explains Patching Hazards in LLM Pipelines",
+      "url": "https://arxiv.org/html/2605.21958v1",
+      "read_scope": "Sections 3, 4.3-4.4 and 6 targeted mechanism, correction-injection and limitations passages",
+      "supports": "Causal blame need not locate the best target for a particular feasible correction policy",
+      "limit": "Fixed first-action pipeline and a specific correction-injection treatment; linguistic-contract explanation remains exploratory, not a universal causal law"
+    },
+    {
+      "id": "ORACLE",
+      "title": "Causal Decomposition of LLM Agent Failure via Oracle-State Intervention",
+      "url": "https://aclanthology.org/2026.realm-1.6.pdf",
+      "read_scope": "PDF introduction and beginning of Section 3; recovery versus prevention definitions, not full replication",
+      "supports": "Oracle rescue and preventive maintenance address different estimands",
+      "limit": "Official metadata abstract and PDF report different numerical summaries; no numerical effect from either is reused for our design or precision"
+    },
+    {
+      "id": "MEMRL",
+      "title": "MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory",
+      "url": "https://arxiv.org/html/2601.03192v2",
+      "latest_version_checked": "v2, 2026-02-12, verified from current arXiv abstract page; supersedes v1 checked earlier this turn",
+      "read_scope": "Section 4.4, Appendix A.1 stationarity/frozen-inference conditions, Appendix C.1 cross-model memory transfer; static source excerpts below",
+      "supports": "Value-aware memory, epsilon exploration and cross-model transfer already exist; exceeding proof assumptions does not prove algorithm failure",
+      "limit": "A changing consumer is not itself a new concept; actual per-entry causal utility and fixed-budget decision loss after endogenous improver updates remain to be established for this candidate"
+    },
+    {
+      "id": "CMP",
+      "title": "Causal Memory Policy: Making Memory Utility Identifiable by Intervening on Retrieval",
+      "url": "https://arxiv.org/html/2610.02070v3",
+      "read_scope": "Section 2 SCM/conditioning and introduction's identification and unseen-query limits; v1 initially inspected then current v3 used",
+      "supports": "Known-propensity retrieval exposure and limits of transferring per-query utility are prior work",
+      "limit": "Version-stratified application would reuse a known estimator; no new theorem is claimed"
+    },
+    {
+      "id": "LIVE",
+      "title": "Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback",
+      "url": "https://arxiv.org/html/2602.02369v2",
+      "latest_version_checked": "v2, 2026-12-02, verified from current arXiv history; v1 superseded",
+      "read_scope": "Section 3.1 scoring, Section 3.3 contrastive run, Section 3.4 update, Section 4.4 and Appendix A.1 weight update",
+      "supports": "Contrastive memory-on/off evaluation and continuous experience-weight updating already implemented as a method",
+      "limit": "Must preserve normal updates when comparing; not asserted to estimate an individual memory's causal effect when it shares a guideline with other memories"
+    },
+    {
+      "id": "MEMRSI",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "url": "https://arxiv.org/pdf/2611.36706v1",
+      "latest_version_checked": "v1, 2026-11-26; original abstract-page history checked",
+      "read_scope": "Targeted Section 3.3 proposal/adaptation/selection, Section 4.4 controlled continuation passages and Section 5 limitations; HTML failed and primary PDF was read",
+      "supports": "Policy/harness co-evolution and adaptation to changing learning needs are existing direct work",
+      "limit": "The inspected study evolves memory-writing managers with a fixed answer-reader protocol, not a verified dataset of the candidate's full improver/experience/old-score tuples; no trained models or logs acquired"
+    },
+    {
+      "id": "SEARL",
+      "title": "SEARL: Joint Optimization of Policy and Tool Graph Memory for Self-Evolving Agents",
+      "url": "https://arxiv.org/html/2604.07791v3",
+      "read_scope": "Primary abstract and Sections 4.3-4.6 training/evaluation excerpts; official GitHub README surfaced in search, not a source audit or full method reproduction",
+      "supports": "Joint policy/tool-memory learning is already studied",
+      "limit": "No precision, hardware estimate or claim of a new joint-learning mechanism is derived from this source"
+    },
+    {
+      "id": "CONTRACTION",
+      "title": "Many Steps into One: Reasoning Contraction and the Limits of Safe Memory Reuse for LLM Agents",
+      "url": "https://arxiv.org/html/2610.17544v2",
+      "latest_version_checked": "v2, 2026-10-19; original abstract-page history checked; v1 superseded",
+      "read_scope": "Sections 1 and 5 certificate/paired utility passages, Appendix D.5.1 notice/null-change discussion",
+      "supports": "A change in live reasoning can change memory utility even without changes to gold or memory answers; validation evidence needs restart conditions covering this",
+      "limit": "This rules out claiming ordinary consumer-dependent utility or resetting evidence as new. No reported effect counts, novel theorem or general empirical claim is imported"
+    },
+    {
+      "id": "NSB",
+      "title": "Stochastic Multi-Armed-Bandit Problem with Non-stationary Rewards",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2014/hash/91ba7292e5388b90b58d0b839a7f19ec-Abstract.html",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2014/file/91ba7292e5388b90b58d0b839a7f19ec-Paper.pdf",
+      "read_scope": "Official abstract and targeted Sections 2/4 passages returned by search, including restarting exploration; no full proof audit",
+      "supports": "Changing rewards and restart/exploration tradeoffs are established prior work",
+      "limit": "Its minimax assumptions and bounds are not claimed to hold for an unimplemented self-modifying LLM system"
+    }
+  ],
+  "static_implementation": {
+    "repository": "https://github.com/MemTensor/MemRL",
+    "pin": "c1b322ca43de36ddf64c6712f89d0095bfc35ce0",
+    "identified_by": "Official arXiv v2 code link; public GitHub commit and tree metadata",
+    "files": [
+      {
+        "path": "memrl/service/value_driven.py",
+        "sha256": "994a27154e78bdfdad07018b795c22c68e26ad30a41c67da7276c75cd85f563b",
+        "read_scope": "RLConfig lines 27-44; ValueAwareSelector.select lines 90-152; QValueUpdater.update lines 181-220"
+      },
+      {
+        "path": "memrl/service/updater.py",
+        "sha256": "cc372bfc00ca2bf614e6328d8234037286cbb48f10aeb9846883290cc088d5db",
+        "read_scope": "AST function inventory, base prepare/execute/update flow and partial subclass excerpts; not all function bodies fully audited"
+      },
+      {
+        "path": "memrl/service/retrievers.py",
+        "sha256": "a9a4494a08e9dec4fea71650807e854d90f2957937ba1443dfb303f2447e686b",
+        "read_scope": "AST function inventory and random/query/keyword-vector retrieval excerpts, especially lines 188-219 and 298-337"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "edb8d2d30665cbc9cf313a6194d6ff6e36fab43a47324ab59fbb3416df77ef55",
+        "read_scope": "MIT notice and obligations read; source kept outside git"
+      }
+    ],
+    "body_bytes_downloaded": 41642,
+    "conclusions": [
+      "Component RLConfig epsilon defaults to 0.1; this is not asserted to be a complete paper-run configuration",
+      "Optional q_min_threshold filtering occurs before epsilon sampling; no evidence here establishes that a deployed/default paper run enables it",
+      "Q/EMA updates change metadata while keeping the retrieval key in the inspected method; implementation has not been imported or executed",
+      "Do not remove exploration or freeze ordinary updates to construct a weak control"
+    ],
+    "upstream_code_executed": false,
+    "source_copied_into_project_runtime": false,
+    "full_reproduction": false
+  },
+  "asset_limits": [
+    {
+      "source": "https://github.com/ag2ai/Live-Evo",
+      "access": "Official paper link could not be opened in web tool; public GitHub API returned HTTP 404",
+      "inference": "No claim that code does not exist; no direct source audit or execution"
+    },
+    {
+      "source": "MemRSI primary paper/abstract",
+      "access": "No complete round-by-round program/checkpoint/experience/old-score release located in inspected primary pages",
+      "inference": "Not proof of nonavailability; no clone, model or dataset download"
+    },
+    {
+      "source": "Existing HyperAgents assets",
+      "access": "Previously reconstructed limited surfaces only; no new archive requests",
+      "inference": "Not automatically eligible full old/new improver states or independent sources for this new question"
+    }
+  ],
+  "discovery_not_decision_evidence": [
+    "Third-party surveys, paper notes, mirrored PDFs, social summaries and unverified code links",
+    "Understanding LoRA as Knowledge Memory (2603.01097v1), an irrelevant search-followup page, excluded",
+    "OTROPE (2609.36264), PFN-OPE (2610.10848), GrowthHacker (2511.00802): primary abstract-level discovery only; no claim that evaluation reuse is novel or cleared",
+    "Prior inaccessible Improvement by Inheritance OpenReview lead remains excluded; no repeated challenge/API requests"
+  ],
+  "disposition": {
+    "generic_artifact_use_diagnosis": "DO_NOT_LAUNCH",
+    "generic_diagnosis_to_patch": "DO_NOT_LAUNCH",
+    "ordinary_policy_dependent_memory_utility_or_version_resets": "DO_NOT_LAUNCH",
+    "extra_revaluation_cost_after_self_updates": "HOLD_FOR_SPECIFIC_ADMISSION; novelty and useful decision value unconfirmed",
+    "exact_duplicate_proven": false,
+    "full_literature_novelty_clearance": false
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "training_steps": 0,
+    "gpu_execution_hours": 0,
+    "paid_inference_api_spending": 0,
+    "new_real_allocation": 0,
+    "paper_web_access_and_static_source_inspection_performed": true,
+    "benchmark_task_or_model_downloads": false,
+    "upstream_program_execution": false
+  }
+}
