@@ -24,10 +24,11 @@
   "raw_ledger_sha256": "f1671bd0bc4968e5f53fd79d6471a0091efe4cb58ab7a81420396934708f2611",
   "raw_ledger_local_path": "results/TEST_DOUBLE/lineage-v1-cpu-20261205-release/ledger.json",
   "public_file_sha256": {
-    "cpu_binding.json": "737068f030ccada57d93c591bb246fb44a9b99ae391c457faf76cf50e64eca61",
-    "sealed_cells.json": "b719420eee9564d6acb5e53e0971794c1eb32955f29b84d2a47495aad765c976",
-    "cpu_trace.json": "25b24509bc80718e541e3545c1f90afac0e30e15cf24c6a2914aede20e6c31fd"
+    "cpu_binding.json": "51689db68349745678f41f4cf0eeabbdccd6325662a5a8b1e28844508df26417",
+    "sealed_cells.json": "7350d3828ab3d51f333cbf86d7e5f0b83438ba61c55b0eb9fdaefde55b12a41b",
+    "cpu_trace.json": "3bd22b3609d4ea30bac22a4d82a74e7b14d056dc31c27bdfe8c8558f375d627c"
   },
   "conclusion": "Synthetic CPU implementation/accounting only; no model or scientific RSI result",
-  "explicit_origin_metadata_in_prompts": false
+  "explicit_origin_metadata_in_prompts": false,
+  "public_file_hash_contract": "Exact bytes of committed LF-encoded public JSON artifacts; raw local ledger remains separately hashed"
 }
