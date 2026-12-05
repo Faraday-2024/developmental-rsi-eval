@@ -7,7 +7,8 @@ from dev_eval.prompts import task,prediction
 from dev_eval.stats import metrics,paired_bootstrap,fit_baselines,baseline_predict
 from dev_eval.data import convert,sample_pools,load_plan
 from dev_eval.store import Store,Budget,BudgetExceeded
-from dev_eval.run import approved,preflight
+from dev_eval.run import preflight
+from dev_eval.governance import check_approval
 
 def item(key="q",ds="gsm8k",role="test",question="Simple question"):
     choices=[] if ds=="gsm8k" else ["one","two"]
@@ -104,13 +105,10 @@ def test_tail_without_newline(tmp_path):
 def test_live_lock_recovery_rejected(tmp_path):
     atomic_json(tmp_path/"active.lock",{"pid":os.getpid()})
     with pytest.raises(RuntimeError):Store(tmp_path,{},True)
-def test_review(tmp_path):
-    p=tmp_path/"approval.json";c={"budget":{"full_seconds":3600}}
-    atomic_json(p,dict(approved=False))
-    with pytest.raises(ValueError):approved(c,p)
-    atomic_json(p,dict(approved=True,reviewer="TEST_DOUBLE",config_sha256=digest(c),gpu_hour_limit=1))
-    approved(c,p)
-    with pytest.raises(ValueError):approved(dict(budget=dict(full_seconds=7200)),p)
+def test_legacy_config_only_approval_rejected(tmp_path):
+    p=tmp_path/"approval.json"
+    atomic_json(p,dict(approved=True,reviewer="fixture",config_sha256="legacy",gpu_hour_limit=3))
+    with pytest.raises(ValueError):check_approval({},p,"review","run")
 def test_no_gpu(monkeypatch):
     import torch
     monkeypatch.setattr(torch.cuda,"is_available",lambda:False)

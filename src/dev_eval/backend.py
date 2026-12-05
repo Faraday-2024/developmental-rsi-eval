@@ -1,4 +1,5 @@
-import multiprocessing as mp, time
+import multiprocessing as mp, time, os
+from .supervision import arm_parent_death
 from .common import digest
 from .prompts import SYSTEM_TASK,SYSTEM_PROBABILITY
 
@@ -8,7 +9,8 @@ DECODING = {"do_sample":False,"num_beams":1,"repetition_penalty":1.0,
 class InferenceError(RuntimeError):
     pass
 
-def _worker(connection, model_path, settings):
+def _worker(connection, model_path, settings, parent_pid):
+    arm_parent_death(parent_pid)
     try:
         import torch, transformers
         from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -75,7 +77,7 @@ class WorkerClient:
     def __init__(self, model_path, settings):
         context = mp.get_context("spawn")
         self.connection, child = context.Pipe()
-        self.process = context.Process(target=_worker,args=(child,model_path,settings),daemon=True)
+        self.process = context.Process(target=_worker,args=(child,model_path,settings,os.getpid()),daemon=True)
         self.child = child
     def _receive(self, timeout):
         if not self.connection.poll(timeout):

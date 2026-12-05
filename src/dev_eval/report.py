@@ -2,7 +2,7 @@ import argparse, csv, json
 from collections import Counter, defaultdict
 from pathlib import Path
 from .common import atomic_json, canonical, read_json, read_jsonl
-from .stats import metrics, paired_bootstrap, fit_baselines, baseline_predict
+from .stats import metrics, paired_bootstrap, fit_baselines, baseline_predict, apply_probability_calibrator
 
 def summarize(run_dir, plots=True):
     path=Path(run_dir)
@@ -21,14 +21,25 @@ def summarize(run_dir, plots=True):
     items=meta["planned_items"]
     models=identity["models"]
     fits={}
-    for model in models:
-        model_id=model["id"]
-        dev=[x for x in items if x["role"]=="dev" and x["dataset"]=="gsm8k"]
-        data=[lookup.get((model_id,x["key"],"B2")) for x in dev]
-        if len(dev)==config["samples"]["gsm_dev"] and all(r and r["correctness"] is not None and r["status"]!="infra_error" for r in data):
-            fits[model_id]=fit_baselines(dev,[r["correctness"] for r in data])
-    if (path/"baselines.json").exists() and read_json(path/"baselines.json") != fits:
-        raise ValueError("Recorded baselines cannot be reproduced from the raw development labels")
+    if config.get("protocol_revision")=="EXP-001-v4":
+        if (path/"baselines_frozen.json").exists():
+            from .baselines import verify
+            fits=verify(path,identity,[m["id"] for m in models])
+            for model in models:
+                dev=sorted([x for x in items if x["role"]=="dev" and x["dataset"]=="gsm8k"],key=lambda x:x["key"])
+                data=[lookup[(model["id"],x["key"],"B2")] for x in dev]
+                rebuilt=fit_baselines(dev,[r["correctness"] for r in data],[r["probability_parsed"] for r in data])
+                if rebuilt!=fits[model["id"]]:raise ValueError("Frozen baselines cannot be reproduced")
+    else:
+        fits={}
+        for model in models:
+            model_id=model["id"]
+            dev=[x for x in items if x["role"]=="dev" and x["dataset"]=="gsm8k"]
+            data=[lookup.get((model_id,x["key"],"B2")) for x in dev]
+            if len(dev)==config["samples"]["gsm_dev"] and all(r and r["correctness"] is not None and r["status"]!="infra_error" for r in data):
+                fits[model_id]=fit_baselines(dev,[r["correctness"] for r in data])
+        if (path/"baselines.json").exists() and read_json(path/"baselines.json") != fits:
+            raise ValueError("Recorded baselines cannot be reproduced from the raw development labels")
     budget=read_json(path/"budget.json") if (path/"budget.json").exists() else {}
     result={"origin":identity["origin"],"run_id":path.name,"status":meta["status"],
         "mode":identity["mode"],"config_sha256":identity["config_sha256"],"code_sha256":identity["code_sha256"],
@@ -57,6 +68,8 @@ def summarize(run_dir, plots=True):
                     row=lookup.get((model_id,item["key"],method))
                     pred[method]=row.get("probability_parsed") if row and row["status"]!="infra_error" else None
                 pred.update(baseline_predict(fits[model_id],item) if model_id in fits else {"B0":None,"B1":None})
+                if "B2_cal" in config["methods"]:
+                    pred["B2_cal"]=apply_probability_calibrator(fits[model_id]["B2_cal"],pred["B2"]) if model_id in fits else None
                 values[item["key"]]=(answer["correctness"],pred)
                 all_values[(model_id,item["key"])]=(answer["correctness"],pred)
             group={"model_id":model_id,"dataset":dataset,"role":role,"planned_n":len(planned),
@@ -76,7 +89,7 @@ def summarize(run_dir, plots=True):
                     filled=[(y,pred[method] if pred[method] is not None else fits[model_id]["B0"]) for y,pred in values.values()]
                     out["B0_fill_sensitivity"]=metrics([y for y,p in filled],[p for y,p in filled])
                 group["methods"][method]=out
-            for method,base in [("M1","B0"),("M2","B2")]:
+            for method,base in (config["statistics"].get("primary_comparisons",[["M1","B0"],["M2","B2"]])+([["M2","B2_cal"],["M2","B2"]] if config.get("protocol_revision")=="EXP-001-v4" else [])):
                 deltas={}
                 filled_deltas={}
                 for key,(y,pred) in values.items():
@@ -96,8 +109,16 @@ def summarize(run_dir, plots=True):
                 group["comparisons"][method+"-"+base]=comparison
             result["groups"].append(group)
     for (dataset,role,method,base),clusters in sorted(pooled.items()):
-        result["pooled_primary_comparisons"].append({"dataset":dataset,"role":role,
-            "comparison":method+"-"+base,**paired_bootstrap(clusters,seed,reps)})
+        entry={"dataset":dataset,"role":role,"comparison":method+"-"+base,**paired_bootstrap(clusters,seed,reps)}
+        if config.get("protocol_revision")=="EXP-001-v4":
+            primary=dataset=="gsm8k" and role=="test" and [method,base] in config["statistics"]["primary_comparisons"]
+            entry["primary"]=primary
+            if primary:
+                family=paired_bootstrap(clusters,seed,reps,alpha=config["statistics"]["primary_fwer"]/2)
+                entry["familywise_interval"]={"confidence_level":.975,"interval":family["interval"],"method":"Bonferroni two primary endpoints"}
+        result["pooled_primary_comparisons"].append(entry)
+    result["confirmatory_comparisons"]=[x for x in result["pooled_primary_comparisons"] if x.get("primary")]
+    result["exploratory_comparisons"]=[x for x in result["pooled_primary_comparisons"] if not x.get("primary")]
     if len(models)==2:
         first,second=[m["id"] for m in models]
         for dataset in sorted({x["dataset"] for x in items if x["role"]=="test"}):
@@ -133,11 +154,15 @@ def summarize(run_dir, plots=True):
             "latency_ms":sum(r["latency_ms"] or 0 for r in selected)}
     result["cost"]={"methods":costs,"supervised_backend_seconds":budget.get("spent_seconds"),
         "supervised_backend_gpu_hours":budget["spent_seconds"]/3600 if "spent_seconds" in budget and identity["origin"]=="REAL_MODEL" else None,
+        "study_wall_seconds":meta.get("study_wall_spent_seconds"),"wall_execution_cap_seconds":meta.get("wall_execution_cap_seconds"),
         "gpu_billing_hours":None,"peak_vram_bytes":max([r.get("peak_vram_bytes") or 0 for r in rows],default=0) or None,
         "engine_sessions":meta.get("engine_sessions",[]),"accounting":meta.get("accounting","TEST_DOUBLE")}
     failure_cases=[{k:r.get(k) for k in ["model_id","dataset","key","method","status","error_type","answer_raw","probability_raw"]}
         for r in rows if r.get("error_type") or (r["method"]=="B2" and r.get("correctness")==0)]
     (path/"failure_cases.jsonl").write_text("".join(canonical(x)+"\n" for x in failure_cases[:50]))
+    if config.get("protocol_revision")=="EXP-001-v4":
+        from .label_audit import export_label_audit
+        result["label_audit"]=export_label_audit(path,items,models,lookup,config["seed"])
     atomic_json(path/"summary.json",result)
     with (path/"summary.csv").open("w",newline="") as f:
         fields=["model_id","dataset","role","method","n","coverage","planned_coverage","accuracy","brier","auroc","ece"]
@@ -186,7 +211,7 @@ def write_report(path,result):
         "Custom fixed-correctness adapter. Self-Modeling Eval is read-only reference; E1-E10 and trained P(IK) were not reproduced.",
         "## 3. Data, models, budget, protocol and deviations",
         "Frozen config/code hashes: "+result["config_sha256"]+" / "+result["code_sha256"]+".",
-        "B0 and length-only B1 use GSM development labels only; their ARC predictions remain frozen. No probability calibration is fitted.",
+        "B0 and length-only B1 use GSM development labels only; their ARC predictions remain frozen. Any B2 calibrator is fitted only on GSM development data and frozen before test generation. Raw B2 remains separate.",
         "## 4. Accuracy, Brier, AUROC, ECE, coverage, intervals and cost",
         "Full tables: summary.csv / summary.json. Reliability bins (including empty bins), paired-bootstrap intervals, and cost are in summary.json.",
         "| Model | Dataset | Role | Method | N | Coverage | Accuracy | Brier | AUROC | ECE |",
@@ -205,7 +230,7 @@ def write_report(path,result):
         "Paired discordant-item diagnostics: "+canonical(result["cross_model"]),
         "Failure examples are the first 50 failures in recorded order (failure_cases.jsonl). Public contamination and weak difficulty control limit interpretation.",
         "## 6. Hypotheses",
-        "No automatic significance or RSI claim is made. Review the registered primary intervals, completeness, and sensitivity results before supporting or rejecting RQ1/RQ2.",
+        "No automatic significance or RSI claim is made. Review the registered primary intervals, completeness, and sensitivity results before interpreting RQ1/RQ2; non-significance does not exclude small benefits.",
         "RQ3 remains exploratory with a weak difficulty proxy and two related models. RQ4 compares frozen GSM mappings on ARC; it does not demonstrate unseen knowledge or privileged introspection.",
         "## 7. Reproduction and blockers",
         "python -m dev_eval.report --run-dir "+str(path.resolve()),

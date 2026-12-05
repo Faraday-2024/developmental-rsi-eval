@@ -2,7 +2,7 @@ import argparse, random
 from pathlib import Path
 import pyarrow.parquet as pq
 from .common import atomic_json, canonical, digest, read_json, read_jsonl
-from .scoring import numeric_answer
+from .scoring import reference_numeric_answer
 
 def convert(dataset, revision, split, rows):
     public, gold = [], {}
@@ -11,7 +11,7 @@ def convert(dataset, revision, split, rows):
         key = f"{dataset}:{split}:{item_id}"
         if dataset == "gsm8k":
             choices = []
-            answer = numeric_answer(row["answer"])
+            answer = reference_numeric_answer(row["answer"])
             if answer is None:
                 raise ValueError("Invalid GSM reference answer")
         else:

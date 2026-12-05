@@ -34,7 +34,7 @@ class Double:
 @pytest.fixture
 def setup_run():
     Double.calls=[];Double.interrupt=False;Double.invalid=False;Double.fail=False;Double.missing_logprobs=False
-    config=json.load(open("configs/exp001-v3.json"))
+    config=json.load(open("configs/exp001-v4.json"))
     config["experiment_id"]="TEST-DOUBLE"
     config["samples"]=dict(gsm_dev=2,smoke_per_dataset=1,test_per_dataset=2)
     config["statistics"]["bootstrap_repetitions"]=100
@@ -52,6 +52,7 @@ def setup_run():
 
 def perform(path,setup):
     config,models,items,gold,assets,identity=setup
+    identity=dict(identity,config_sha256=digest(config))
     with Store(path,identity) as store:
         store.update(planned_items=items)
         execute(config,items,gold,assets,models,"full",store,Budget(path/"budget.json",100),Double)
@@ -73,6 +74,7 @@ def test_end_to_end_resume_report(tmp_path,setup_run):
     assert "| ECE |\n|---" in (tmp_path/"report.md").read_text()
     assert len(list((tmp_path/"figures").glob("*.png")))==4
 def test_missing_probabilities(tmp_path,setup_run):
+    setup_run[0]["quality"]["min_dev_probability_coverage"]=0
     Double.invalid=True;perform(tmp_path,setup_run)
     for group in summarize(tmp_path,False)["groups"]:
         m=group["methods"]["M1"]

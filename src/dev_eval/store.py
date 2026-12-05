@@ -7,6 +7,7 @@ class Store:
         self.path = Path(path)
         self.path.mkdir(parents=True, exist_ok=True)
         self.lock = self.path/"active.lock"
+        self.owned = False
         if recover_lock and self.lock.exists():
             pid = read_json(self.lock)["pid"]
             try:
@@ -16,6 +17,7 @@ class Store:
             else:
                 raise RuntimeError("Lock owner still alive")
         fd = os.open(self.lock, os.O_CREAT|os.O_EXCL|os.O_WRONLY, 0o600)
+        self.owned = True
         with os.fdopen(fd,"w") as f:
             f.write(json.dumps({"pid":os.getpid()}))
         try:
@@ -74,8 +76,10 @@ class Store:
         self.meta.update(values)
         atomic_json(self.meta_path,self.meta)
     def close(self):
-        if self.lock.exists():
-            self.lock.unlink()
+        if self.owned:
+            if self.lock.exists():
+                self.lock.unlink()
+            self.owned = False
     def __enter__(self):
         return self
     def __exit__(self,*args):
@@ -87,7 +91,8 @@ class BudgetExceeded(RuntimeError):
 class Budget:
     """Charge a timeout reservation before calls; refund unused time on normal unwind.
     A hard crash keeps the reservation charged. Resume never resets spent time."""
-    def __init__(self, path, limit):
+    def __init__(self, path, limit, deadline=None):
+        self.deadline = deadline
         self.path = Path(path)
         self.state = read_json(path) if self.path.exists() else {"limit_seconds":limit,"spent_seconds":0.}
         if self.state["limit_seconds"] != limit:
@@ -96,6 +101,8 @@ class Budget:
     def invoke(self, operation, timeout):
         old = self.state["spent_seconds"]
         available = self.state["limit_seconds"]-old
+        if self.deadline is not None:
+            available = min(available, self.deadline-time.monotonic())
         if available <= 0:
             raise BudgetExceeded("Cumulative backend budget exhausted")
         reserved = min(timeout,available)
