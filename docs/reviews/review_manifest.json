@@ -1,0 +1,19 @@
+{
+  "review_id": "EXP-001-v3-preflight-review",
+  "status": "REVISE",
+  "formal_execution_allowed": false,
+  "review_type": "Codex self-review with CPU-only reproduction",
+  "reviewed_git_commit": "2e0224c94f69c10d04355040406cd52d6853c9b9",
+  "reviewed_code_sha256": "aa54e7fb92c1e4d032b28a914b6533b875c8f649532ca8541dbc833fd06cd7c0",
+  "reviewed_config_sha256": "4edb06b4e902771da28bb82ea1712b68f3bae09a6b616d82f8a3027b610e78e9",
+  "reviewed_public_sha256": "2fcd341bfbf0f277ab1b11071ac824bf6841bd0ec700552ee259d54aab00f2ac",
+  "critical_findings": [
+    "R1-scoring",
+    "R2-phase-order",
+    "R3-wall-budget",
+    "R4-review-approval-binding"
+  ],
+  "new_real_model_calls": 0,
+  "production_code_modified": false,
+  "review_report_sha256": "015d3f6ff2a943a0361c7efe0d92559b53c5f902dad4c40aa4de5424706ed3e8"
+}

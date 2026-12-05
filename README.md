@@ -1,3 +1,8 @@
+# FORMAL EXECUTION ON HOLD: v3 preflight review requires fixes
+
+Read docs/reviews/EXP-001-v3-preflight-review.md and docs/experiment_review_policy.md.
+The prior smoke-ready status is superseded for formal execution; research approval has not been granted.
+
 # Developmental RSI / EXP-001
 
 The evaluation implementation, downloaded assets and CPU checks are ready.

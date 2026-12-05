@@ -26,3 +26,8 @@ Real manifests were generated before any model output. No test-result-based samp
 - Test status: 60 passed. 7B task truncation count: 1, explicitly retained.
 - Actual report: reports/EXP-001.md; resource estimate: manifests/smoke_cost_estimate_v3.json.
 - Proposed formal run: configs/exp001-v3-formal3h.json, unchanged question IDs, 3-hour cap, approval pending.
+
+## Pre-experiment self-review (2026-12-05)
+Status: REVISE / formal HOLD. Four critical issues reproduced on CPU; no new real model calls.
+See docs/reviews/EXP-001-v3-preflight-review.md. Production code remains unchanged pending remediation.
+Future experiments require review, fixes, PASS report, then researcher approval.
