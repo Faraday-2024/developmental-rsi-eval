@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "reviewer": "",
+  "config_sha256": "4d0a5be96def31d324856b7995c0e08da816a772f0460f41eff5ae40c1a99319",
+  "gpu_hour_limit": 8,
+  "note": "Researcher review required after measured real smoke; this is not an approval."
+}

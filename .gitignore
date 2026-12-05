@@ -1,0 +1,11 @@
+.venv/
+cache/
+references/
+logs/
+results/
+manifests/
+**/__pycache__/
+.pytest_cache/
+*.egg-info/
+configs/approval.json
+releases/
