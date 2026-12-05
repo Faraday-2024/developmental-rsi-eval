@@ -1,18 +1,16 @@
 # Developmental RSI：认知发展与自我评价
 
-当前范围审查：[Developmental RSI 目标对齐与收束决定](docs/reviews/developmental_rsi_scope_review_2026-12-05.md)。生成—选择是后续子方向，不代表整个项目。近期工程修补已收束，新增模型调用停止；RSI开发分支累计仍249次。新增CPU反事实审计发现，提取函数产物会显著改变一个候选的案例分数，不能仅凭原严格接口分数归因生成能力；旧标签与选择记录保持不变。
+本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
-最新真实执行：[RSI 开发整改报告](reports/RSI-DEVELOPMENT-v2.md)。新增101次调用、199.28秒；修正异常分类，产生不同改进器和有分差的目标候选。当前池没有超过原目标的候选，所有选择器合理保留KEEP；不能据相同选择认定选择能力失败。Linux全套178 passed / 1 skipped。正式机制研究仍REVISE，未作RSI科学结论。
+本轮两项审查已完成：
+- [相关工作综合评估](docs/related_work/developmental_rsi_synthesis_2026-12-05.md)：整合55项来源，复核15项关键原始来源；不是系统综述或55项复现。
+- [实验逐步审查](docs/reviews/developmental_rsi_experiment_audit_2026-12-05.md)：逐项说明目的、主目标推进、混淆、必要控制、删去步骤的后果及停止规则。
 
-上一轮：[RSI 生成—选择可行性报告](reports/RSI-MECH-FEAS-v1.md)。原样返回的改进器使四组干预退化。四轮累计249次调用、466.35秒，均在原共享预算内；原始证据保留。
+当前决定：停止扩展通用纠错/接口修补和旧七项能力清单；生成—选择交叉作为子方向的诊断工具。诊断策略的获得/继承能否提高后续改进能力，是待排重候选（HOLD），尚未确认新颖性或批准正式执行。本轮新增模型调用0。
 
-历史EXP-001研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
-后续方向：[贡献筛选与旧计划淘汰决定](docs/related_work/research_direction_screening_2026-12-05.md)。旧七项不再按清单排期；先承接已有成果、核实尚未解决的问题，再提出最小判别实验。
-当前主线：[RSI 层面的已有结论与改进器生成—选择机制实验](docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md)。承接局部元改进的正面证据及近期编辑优势研究，优先定位收益发生或流失的环节；开发诊断已运行，正式方案仍REVISE。
-最新进展：[CPU 自审与敏感性报告](reports/EXP001-CPU-AUDIT-v1.md)。567 条规则辅助自审已完成，独立确认仍待后续；零新增模型调用。
-EXP-001 固定 Qwen2.5 1.5B/7B 权重，在 GSM8K 和 ARC-Challenge 上评估答前/答后概率。
+历史证据继续保留：[EXP-001](reports/EXP-001.md)、[CPU评分自审](reports/EXP001-CPU-AUDIT-v1.md)、[RSI接口可行性](reports/RSI-MECH-FEAS-v1.md)、[开发整改](reports/RSI-DEVELOPMENT-v2.md)、[范围与产物审计](docs/reviews/developmental_rsi_scope_review_2026-12-05.md)。RSI开发分支累计249次调用；工程版本不是演化世代，旧标签不回写。以下为原EXP-001的运行及复现说明。
 
-**状态：v4 正式运行完成，4800 次调用、94.67 分钟；工程核验通过，评分有效性待整改。**
+**历史EXP-001状态：v4 正式运行完成，4800 次调用、94.67 分钟；工程核验通过，评分有效性待整改。**
 已有真实正式执行记录，未训练模型；答案提取存在漏检，科学结论暂缓确认。
 查看[正式报告](reports/EXP-001.md)、[执行后复审](docs/reviews/EXP-001-v4-postrun-review.md)与[封存结果](evidence/EXP-001/full-v4/)。
 无依赖核验：`python scripts/verify_formal_result.py`；CPU 精确复现：`python scripts/verify_formal_result.py --reproduce`。

@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Synthesis of existing targeted reviews with key primary-source checks, not a systematic review",
+  "systematic_review": false,
+  "source_count": 55,
+  "new_model_calls": 0,
+  "new_ssh_connections": 0,
+  "upstream_reproductions_claimed": 0,
+  "repository_audit": "docs/related_work/repository_audit_2026-12-05.json",
+  "notes": [
+    "Source counts include tools, an author project, a survey and peripheral VLM references; not 55 independent experimental confirmations",
+    "Historical read scope is preserved; abstract-only sources do not support detailed causal or implementation claims",
+    "No absence-of-prior-work or confirmed-novelty claim"
+  ],
+  "sources": [
+    {
+      "id": "P01",
+      "title": "Language Models (Mostly) Know What They Know",
+      "primary_url": "https://arxiv.org/abs/2207.05221",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P02",
+      "title": "Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback",
+      "primary_url": "https://aclanthology.org/2023.emnlp-main.330/",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P03",
+      "title": "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs",
+      "primary_url": "https://arxiv.org/abs/2306.13063",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P04",
+      "title": "Evaluating and Improving LLM Self-Modeling",
+      "primary_url": "https://aclanthology.org/2026.emnlp-main.522/",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；官方仓库 README/版本，原准备阶段另读过配置与依赖",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P05",
+      "title": "ProcessBench: Identifying Process Errors in Mathematical Reasoning",
+      "primary_url": "https://aclanthology.org/2025.acl-long.50/",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；论文 PDF 搜索摘录与作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P06",
+      "title": "CriticBench: Benchmarking LLMs for Critique-Correct Reasoning",
+      "primary_url": "https://aclanthology.org/2024.findings-acl.91/",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；论文 PDF 代码链接与作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P07",
+      "title": "CriticEval: Evaluating Large Language Model as Critic",
+      "primary_url": "https://arxiv.org/abs/2402.13764",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；会议 PDF 代码链接与官方仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P08",
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "primary_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html",
+      "historical_read_scope": "会议原始摘要；未核实官方代码入口",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P09",
+      "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+      "primary_url": "https://arxiv.org/abs/2302.09664",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；旧作者仓库 README/版本（README 声明弃用）",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P10",
+      "title": "Detecting hallucinations in large language models using semantic entropy",
+      "primary_url": "https://www.nature.com/articles/s41586-024-07421-0",
+      "historical_read_scope": "出版方搜索条目的摘要/代码声明及作者仓库 README/版本；出版方 HTML/PDF 直开失败，未全文复核",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P11",
+      "title": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+      "primary_url": "https://arxiv.org/abs/2506.09038",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；官方仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P12",
+      "title": "Selective Question Answering under Domain Shift",
+      "primary_url": "https://aclanthology.org/2020.acl-main.503/",
+      "historical_read_scope": "原始会议摘要；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P13",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "primary_url": "https://arxiv.org/abs/2303.17651",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P14",
+      "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+      "primary_url": "https://arxiv.org/abs/2305.11738",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；官方 CRITIC 子目录 README/父仓库版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P15",
+      "title": "Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts",
+      "primary_url": "https://arxiv.org/abs/2305.13300",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者代码/ConflictQA README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P16",
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "primary_url": "https://arxiv.org/abs/2310.13548",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；未核实官方代码入口",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P17",
+      "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+      "primary_url": "https://arxiv.org/abs/2406.01297",
+      "historical_read_scope": "原始综述摘要/研究问题分类；不以综述替代具体实验论文",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "secondary_classification",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P18",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "primary_url": "https://arxiv.org/abs/2303.11366",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P19",
+      "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+      "primary_url": "https://aclanthology.org/2024.acl-long.747/",
+      "historical_read_scope": "原始论文摘要；LoCoMo 官方 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P20",
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "primary_url": "https://arxiv.org/abs/2410.10813",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；官方 README/版本及 cleaned 数据更新说明",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P21",
+      "title": "LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues",
+      "primary_url": "https://arxiv.org/abs/2605.12493",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者项目页和官方仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P22",
+      "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection",
+      "primary_url": "https://arxiv.org/abs/2410.13787",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P23",
+      "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+      "primary_url": "https://arxiv.org/abs/2409.12917",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；本次未核实官方训练实现，第三方 SCoRe 复现不算官方资产",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P24",
+      "title": "Causal Evidence that Language Models use Confidence to Drive Behavior",
+      "primary_url": "https://arxiv.org/abs/2603.22161v3",
+      "historical_read_scope": "arXiv HTML 摘要与模型、阶段、activation steering、代码可用性等相关方法段；出版方论文记录/摘要搜索结果；OSF 内容未成功打开",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P25",
+      "title": "GSM-Symbolic: Understanding the Limitations of Mathematical Reasoning in Large Language Models",
+      "primary_url": "https://arxiv.org/abs/2410.05229",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；Apple 官方仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P26",
+      "title": "Math-Verify",
+      "primary_url": "https://github.com/huggingface/Math-Verify",
+      "historical_read_scope": "官方 README/版本；未安装、未检验其评分准确性",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "tool",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P27",
+      "title": "CLEVRER: CoLlision Events for Video REpresentation and Reasoning",
+      "primary_url": "https://arxiv.org/abs/1910.01442",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；作者仓库 README/版本",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "peripheral_future_domain",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P28",
+      "title": "PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding",
+      "primary_url": "https://arxiv.org/abs/2501.16411",
+      "historical_read_scope": "原始摘要/论文元数据；未逐页复核全文；官方项目页与机构仓库 README/版本（数据链接需进一步核对）",
+      "provenance": [
+        "docs/related_work/sources_2026-12-05.json"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "peripheral_future_domain",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P29",
+      "title": "LLMs cannot find reasoning errors, but can correct them given the error location",
+      "primary_url": "https://aclanthology.org/2024.findings-acl.826/",
+      "historical_read_scope": "related methods, controls and data appendix; primary page rechecked",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P30",
+      "title": "Confidence v.s. Critique",
+      "primary_url": "https://aclanthology.org/2025.acl-long.203/",
+      "historical_read_scope": "ability definitions, limitations and related appendix in earlier review",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P31",
+      "title": "How LLMs Detect and Correct Their Own Errors: The Role of Internal Confidence Signals",
+      "primary_url": "https://arxiv.org/abs/2604.22271v2",
+      "historical_read_scope": "related methods in earlier review; v2 primary abstract rechecked",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P32",
+      "title": "Memory Management",
+      "primary_url": "https://aclanthology.org/2026.acl-long.27.pdf",
+      "historical_read_scope": "sections 2, 4-5 and limitations in earlier review; short name retained",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P33",
+      "title": "When Should LLM Agents Forget?",
+      "primary_url": "https://aclanthology.org/2026.realm-1.16.pdf",
+      "historical_read_scope": "scope, conclusion and limitations in earlier review",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P34",
+      "title": "MemRL",
+      "primary_url": "https://arxiv.org/abs/2601.03192",
+      "historical_read_scope": "methods, section 5 and appendices A/G.4 in earlier review",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P35",
+      "title": "TrustMem",
+      "primary_url": "https://aclanthology.org/2026.findings-emnlp.2419.pdf",
+      "historical_read_scope": "section 3 and limitations in earlier review",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P36",
+      "title": "Dependency-guided memory rollback repair",
+      "primary_url": "https://arxiv.org/abs/2608.10502",
+      "historical_read_scope": "primary abstract only in earlier review; descriptive short name",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P37",
+      "title": "Introspection after fine-tuning alignment changes",
+      "primary_url": "https://arxiv.org/abs/2608.04347v2",
+      "historical_read_scope": "primary abstract only in earlier review; descriptive short name",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P38",
+      "title": "MemCon",
+      "primary_url": "https://arxiv.org/abs/2607.13591",
+      "historical_read_scope": "primary abstract only in earlier review",
+      "provenance": [
+        "docs/related_work/research_direction_screening_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P39",
+      "title": "Strategic Verification for Long-Running LLM Agents (BAVAR)",
+      "primary_url": "https://www.mdpi.com/2673-6470/6/4/95",
+      "historical_read_scope": "sections 8-10 and limitations in earlier review; official page rechecked",
+      "provenance": [
+        "docs/proposals/next_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P40",
+      "title": "Causal Memory Policy: Making Memory Utility Identifiable by Intervening on Retrieval",
+      "primary_url": "https://arxiv.org/abs/2610.02070v3",
+      "historical_read_scope": "abstract and formulation; latest v3 abstract rechecked",
+      "provenance": [
+        "docs/proposals/next_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P41",
+      "title": "Sample, Mix, or Verify? Allocating Test-Time Compute under Imperfect Verifiers (SPLIT)",
+      "primary_url": "https://arxiv.org/abs/2610.23255",
+      "historical_read_scope": "primary abstract; rechecked for evidence and compute scope",
+      "provenance": [
+        "docs/proposals/next_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P42",
+      "title": "RLVR noisy-reward correction",
+      "primary_url": "https://arxiv.org/html/2510.00915v5",
+      "historical_read_scope": "primary abstract/method entry in earlier review; descriptive short name",
+      "provenance": [
+        "docs/proposals/next_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P43",
+      "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "primary_url": "https://arxiv.org/abs/2505.22954v3",
+      "historical_read_scope": "related methods/baselines earlier; v3 abstract/version rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P44",
+      "title": "Self-Adapting Language Models (SEAL)",
+      "primary_url": "https://arxiv.org/abs/2506.10943v2",
+      "historical_read_scope": "primary abstract, training carrier and v2 version rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P45",
+      "title": "Hyperagents",
+      "primary_url": "https://arxiv.org/abs/2603.19461v2",
+      "historical_read_scope": "related methods/sections 5,7 earlier; v2 abstract/version rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P46",
+      "title": "Recursive self-improvement of AI research agents (AIDE2)",
+      "primary_url": "https://arxiv.org/abs/2609.26457",
+      "historical_read_scope": "related method section earlier; primary abstract rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P47",
+      "title": "Waiting for Godel: Do Self-Improving Agents Improve at Improving?",
+      "primary_url": "https://arxiv.org/abs/2612.06167v1",
+      "historical_read_scope": "sections 3-4,6 and appendix controls; abstract and log-visibility controls rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P48",
+      "title": "MASS author project",
+      "primary_url": "https://pub.sakana.ai/mass/",
+      "historical_read_scope": "author method/project overview in earlier review; not full reproduction",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "author_project",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P49",
+      "title": "The RSI Tax: When Recursive Self-Improvement Is Not Worth the Cost",
+      "primary_url": "https://arxiv.org/abs/2611.13524",
+      "historical_read_scope": "cost decomposition and limitations earlier; abstract rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P50",
+      "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+      "primary_url": "https://arxiv.org/abs/2611.18856v2",
+      "historical_read_scope": "methods, paired continuation, appendix C.3/D.2/E.4.1 and v2 abstract rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P51",
+      "title": "Huxley-Godel Machine",
+      "primary_url": "https://arxiv.org/abs/2510.21614v3",
+      "historical_read_scope": "primary abstract/formulation and latest v3 rechecked; no code reproduction",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P52",
+      "title": "Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run",
+      "primary_url": "https://arxiv.org/abs/2610.29121",
+      "historical_read_scope": "related methods/limitations earlier; primary abstract rechecked",
+      "provenance": [
+        "docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": true
+    },
+    {
+      "id": "P53",
+      "title": "MetaShare: Failure-Aware Collective Self-Improvement for Open-Ended Agents",
+      "primary_url": "https://arxiv.org/abs/2610.21887v2",
+      "historical_read_scope": "v2 sections 3.2-3.4/B.2 and version history in earlier review",
+      "provenance": [
+        "docs/related_work/rsi_development_v2_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P54",
+      "title": "Teaching Large Language Models to Self-Debug",
+      "primary_url": "https://arxiv.org/abs/2304.05128v2",
+      "historical_read_scope": "sections 3/4.3 and related examples in earlier review",
+      "provenance": [
+        "docs/reviews/developmental_rsi_scope_review_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "research_evidence",
+      "rechecked_this_synthesis": false
+    },
+    {
+      "id": "P55",
+      "title": "EvalPlus official framework and artifact extraction",
+      "primary_url": "https://github.com/evalplus/evalplus",
+      "historical_read_scope": "README, execution docs and sanitize implementation; official code read, not run",
+      "provenance": [
+        "docs/reviews/developmental_rsi_scope_review_2026-12-05.md"
+      ],
+      "upstream_method_reproduced": false,
+      "role": "tool",
+      "rechecked_this_synthesis": false
+    }
+  ]
+}
