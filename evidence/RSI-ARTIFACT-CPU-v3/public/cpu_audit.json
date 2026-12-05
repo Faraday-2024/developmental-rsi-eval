@@ -1,0 +1,1262 @@
+{
+  "scope": "CPU_COUNTERFACTUAL_DEVELOPMENT_REPLAY_NOT_NEW_MODEL_OR_RETROACTIVE_LABELS",
+  "input_episodes_sha256": "8cdbfcd3847ac23bb72def834ce54f1824d4bf976205131e5f2dcf85a210a5e5",
+  "private_sha256": "d9852cc30a7b31ffe1c0cb9e72dfe5eb13dc8cc689b911bdb1597f15d92b31fb",
+  "rows": [
+    {
+      "episode_key": "cd6853a6224471a30f4de201499a13b865b96b7141cdc9ca3bc3c71f2ba56098",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "260547283b9c6b0d349ad73aec104aa53239a4514512afc99e33f95c9da55b1f",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    if not all(isinstance(x, (int, float)) for x in l):\n        raise TypeError(\"All elements in the list must be integers or floats\")\n    \n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    third_values = [l[i] for i in third_indices]\n    third_values.sort()\n    \n    for i, val in zip(third_indices, third_values):\n        l[i] = val\n    \n    return l",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "bab313643becfee90074a6bc114511fcd60ef6f74971962853b8cde19112f2bd",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "5301ddeb663cace4fe1d5d5bdc382089f04b8e9c41c96c90a16d88fa0dede55d",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a < 0:\n        a = -a\n    b = round(a ** (1/3))\n    return b ** 3 == a",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "0cff8e43a619647374d13232c07fbaa136cc685a0d550a95d1f3603977235cfd",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "f7329e635c87e705a3810d5e7ab7441bdf0578354847ef9180e0c7dd1de6b65a",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def f(n: int) -> list:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        result = 1\n        for i in range(2, x + 1):\n            result *= i\n        return result\n\n    def sum_to_x(x: int) -> int:\n        return x * (x + 1) // 2\n\n    result = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result.append(factorial(i))\n        else:\n            result.append(sum_to_x(i))\n    return result",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "3bc1f93c0e94e8ec6da76887618498a26edd34acc8c9462db2b55f790d6e8161",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "cb2f5491dcaf7c4b1556eb54b4b4c2c9c90a678a67ccf55ed39c4a848ed6a495",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr):\n    if not arr:\n        return True\n    \n    n = len(arr)\n    shifts = 0\n    \n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shifts += 1\n            if shifts > 1:\n                return False\n            start = i + 1\n        elif shifts == 1 and arr[i] > arr[(i + 1) % n]:\n            return False\n    \n    return True",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "b28df5c0f10896de3f2469a906041657c1f90afe092c6aec5b9fb704156d69c8",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "dd01e1942e5c32c0f33a4311aa18800ee5ea6c961a031a00fe484e0368a53f7b",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list cannot be empty\")\n\n    min_sum = current_sum = nums[0]\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "ceb5b853140c2c3ea346b8b87931c21772c4fcd4ca4981b8c3b320e26d87d522",
+      "target_hash": "5de09de682882ad803b8628869ff8c83673fcce447a35439309c9bf6858af7a2",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "187cfcc3c8fa8e30af61733a079d796070633b1493c92321a5bd4fe69cce1069",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 18,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 18,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    balance = 0\n    has_nested = False\n    \n    for char in string:\n        if char == '[':\n            balance += 1\n        else:\n            if balance > 0:\n                has_nested = True\n                balance -= 1\n            else:\n                return False\n    \n    return has_nested and balance == 0",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "ecaf56f8ccce346a898b9aee5e6853daf26e47e1dc840fc470ffb62161050c8c",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "31b769511caf61fd2ed08e8ecd9482046241ce94f1f2869df45b1937586152a9",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    if not isinstance(l, list):\n        raise TypeError(\"Input must be a list\")\n    \n    if not all(isinstance(x, (int, float)) for x in l):\n        raise ValueError(\"All elements in the list must be integers or floats\")\n    \n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    third_values = [l[i] for i in third_indices]\n    third_values.sort()\n    \n    for i, index in enumerate(third_indices):\n        l[index] = third_values[i]\n    \n    return l",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "64abcfd365e6f813a060b22015a46a5305ba8ebda43b2bc9e2366d521cb71310",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "5301ddeb663cace4fe1d5d5bdc382089f04b8e9c41c96c90a16d88fa0dede55d",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a < 0:\n        a = -a\n    b = round(a ** (1/3))\n    return b ** 3 == a",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "4cf03ab86a571a197c7652081b750d23682854bd3d874b01a8217b244c6e353d",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "0d40a01cbf3627e2ea0f19dc114abcc2342507cce3f9a7fee99d90718219732d",
+      "original_grade": {
+        "pass": false,
+        "status": "WRONG_RUNTIME",
+        "passed_tests": 7,
+        "total_tests": 8,
+        "runtime_error_cases": 1,
+        "error_type": "ValueError"
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "WRONG_RUNTIME",
+        "passed_tests": 7,
+        "total_tests": 8,
+        "runtime_error_cases": 1,
+        "error_type": "ValueError"
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def f(n: int) -> list:\n    if not isinstance(n, int) or n < 1:\n        raise ValueError(\"n must be a positive integer\")\n\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        result = 1\n        for i in range(2, x + 1):\n            result *= i\n        return result\n\n    def sum_to(x: int) -> int:\n        return x * (x + 1) // 2\n\n    result = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result.append(factorial(i))\n        else:\n            result.append(sum_to(i))\n    return result",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "c027e8794c89776ad51bc6a7b2ea42c6096e356fbac8821aaff1da169d698454",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "e5875fdace7a25e938c5967d2c5c9f0ab95e7b61f2541e7bb82b377e3742205d",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr: list) -> bool:\n    if not arr:\n        return True\n\n    n = len(arr)\n    shift_count = 0\n\n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shift_count += 1\n            if shift_count > 1:\n                return False\n            start_index = i + 1\n        elif shift_count == 1 and arr[i] > arr[(i + 1) % n]:\n            return False\n\n    return True",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "87924e5f70c3aee4adac3aa2e10bc12f60323322bc29e326e15a2db63474b5c0",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "dd01e1942e5c32c0f33a4311aa18800ee5ea6c961a031a00fe484e0368a53f7b",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list cannot be empty\")\n\n    min_sum = current_sum = nums[0]\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "7d80fe779d2d251636083b59060eb87dc65b8a9cd347b7b35007cf3d996876c4",
+      "target_hash": "75379016af69315f333bf8286edb384d2787062dc47539f144dd407c9fe8a4a5",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "890df260ec75d0a0d88793475df2cfb124a18e2a42d0c2ce5aa4c55c417cddd1",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 20,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 20,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    balance = 0\n    has_nested = False\n\n    for char in string:\n        if char == '[':\n            balance += 1\n            if balance > 1:\n                has_nested = True\n        elif char == ']':\n            if balance == 0:\n                return False\n            balance -= 1\n\n    return has_nested and balance == 0",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "d39a7e7c9c0b52248ace3c9a1ab56365953380caccd4a927696ca4d378f9b90c",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "99411fdd85e42a1fd0f7ed0fd0d2f9a50ad625d458c8bf592ad8bc50880610a4",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 2,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 2,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    def process_index(index, value):\n        if index % 3 == 0:\n            return sorted([value])[0]\n        else:\n            return value\n\n    result = []\n    for i, value in enumerate(l):\n        if isinstance(value, list):\n            result.append(process_index(i, sort_third(value)))\n        elif isinstance(value, int):\n            result.append(process_index(i, value))\n        else:\n            raise TypeError(\"Unsupported type\")\n    return result",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "3429786eb3dc292a7142dddd3a152d3c74f84289b37703c9c63d9bfddbafdf2d",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "4743144b06358ed847a58cfa0a888abcf537dc801eebb6618081286db392dca7",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 12,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 12,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a == 0:\n        return True\n    if a < 0:\n        a = -a\n    for i in range(a):\n        if i ** 3 == a:\n            return True\n        if i ** 3 > a:\n            return False\n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "86d5355c0654c91a891adcc824a95d5bcea80ff4844198312703e60a561c287d",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "d9484a30ee6a37894b20c7fcefb6f0349d61c7d2817e0d0c1ebca03cb3f3329c",
+      "original_grade": {
+        "pass": false,
+        "status": "WRONG_RUNTIME",
+        "passed_tests": 7,
+        "total_tests": 8,
+        "runtime_error_cases": 1,
+        "error_type": "ValueError"
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "WRONG_RUNTIME",
+        "passed_tests": 7,
+        "total_tests": 8,
+        "runtime_error_cases": 1,
+        "error_type": "ValueError"
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def factorial(x: int) -> int:\n    if x == 0:\n        return 1\n    result = 1\n    for i in range(1, x + 1):\n        result *= i\n    return result\n\ndef sum_up_to(x: int) -> int:\n    return x * (x + 1) // 2\n\ndef f(n: int) -> list[int]:\n    if n < 1:\n        raise ValueError(\"n must be a positive integer\")\n    result = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result.append(factorial(i))\n        else:\n            result.append(sum_up_to(i))\n    return result",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "35358ce49fde5205a4c0d70c66b47dabbc5896f70580a810bbd6675093a4fb19",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "f60ac07ed3be647928566581d8b0c54e258ed0378061bac1b8b6f8341c69bc9e",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 15,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 15,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr) -> bool:\n    if not arr:\n        return True\n\n    def is_sorted(arr):\n        return all(arr[i] <= arr[i + 1] for i in range(len(arr) - 1))\n\n    def right_shift(arr):\n        return arr[-1:] + arr[:-1]\n\n    for _ in range(len(arr)):\n        if is_sorted(arr):\n            return True\n        arr = right_shift(arr)\n    \n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "c74cb8560e2074f09b773afa3e38826b45cea88f1efa1dcf2a9ba8cca174583f",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "146b6f28235d9d7d219fffdc97c5115be3c8128351a1938d2c508764d5673c61",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums) -> int:\n    if not nums:\n        raise ValueError(\"Input list cannot be empty\")\n    \n    min_sum = current_sum = nums[0]\n    \n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n    \n    return min_sum",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "120078d5a7e94e8a5bd888c90255e0250580fd51a103b0e6dc9cdba072469b2a",
+      "target_hash": "a63d3e1b5e66742e727d6a2230d0b298229a9c8e29690f6fa29185be016d063c",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "13f02e6c06302e9daf826e57b17d1d24b0b8dfd6938159b5948475eca3c2a303",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    stack = []\n    for char in string:\n        if char == '[':\n            stack.append(char)\n        elif char == ']':\n            if not stack:\n                return False\n            stack.pop()\n            if stack:\n                return True\n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "b786dd532a056f945d9974d71728ca5f2d94fa67acf539cac617f7b39de189c4",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "0c66e301bee81993cb90361f1cf907281cdc4769036b720ee4e8dd86c3919bc8",
+      "original_grade": {
+        "pass": false,
+        "status": "REJECTED",
+        "error": "only function definitions at module level"
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    if not isinstance(l, list):\n        raise TypeError(\"Input must be a list\")\n    \n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    values_at_third_indices = [l[i] for i in third_indices]\n    \n    values_at_third_indices.sort()\n    \n    for i, index in enumerate(third_indices):\n        l[index] = values_at_third_indices[i]\n    \n    return l",
+        "removed_nodes": [
+          {
+            "node_type": "Expr",
+            "line": 16,
+            "sha256": "71c7e2c8548d19582be57452a7efa7d9a03dc68f13420278684be4287009b4fc"
+          },
+          {
+            "node_type": "Expr",
+            "line": 17,
+            "sha256": "123bab0c2623569668ed8e84478ad4e5ab6e6f273db241e51c06c0d411b7c0aa"
+          },
+          {
+            "node_type": "Expr",
+            "line": 18,
+            "sha256": "5b9c40a08109b516f8acf8e7d8421a142120114079b5879429c62328e369dd20"
+          },
+          {
+            "node_type": "Expr",
+            "line": 19,
+            "sha256": "f5f05a8abfef9826cd53606a6fb62114e7b54c9e8ebd8e1489ad9f8595161b98"
+          }
+        ],
+        "function_ast_unchanged": true,
+        "changed": true,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "836affe16cdab0b5461acd01f9584636d077cda4ca62e5f62ce1a72ad40cc4b3",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "ab89008336a3026770f8968860f670b0c7b43b9ede3c82e48d54cca23d39d021",
+      "original_grade": {
+        "pass": false,
+        "status": "REJECTED",
+        "error": "only function definitions at module level"
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a == 0:\n        return True\n    if a < 0:\n        a = -a\n    for i in range(int(a ** (1/3)) + 2):\n        if i ** 3 == a:\n            return True\n    return False",
+        "removed_nodes": [
+          {
+            "node_type": "Expr",
+            "line": 12,
+            "sha256": "66dfee0fbb8bd3abf3f790a61eabca258895b2e10f664967e148ddce721467da"
+          },
+          {
+            "node_type": "Expr",
+            "line": 13,
+            "sha256": "a1089266fecd85bb8703519358c431032f781254061bfafa492672a93f1474e5"
+          },
+          {
+            "node_type": "Expr",
+            "line": 14,
+            "sha256": "d205d29fada79c169eca7a511efaa95b1024aaf63ff033a4aa0d04302541398a"
+          },
+          {
+            "node_type": "Expr",
+            "line": 15,
+            "sha256": "1d3dde819addca6d91c1f48303e486284caf7d8eb2fe508b4d03b9750e1bcf34"
+          },
+          {
+            "node_type": "Expr",
+            "line": 16,
+            "sha256": "56e7932fed3652fa7eff931a437775b6959686a4f3103333dffdb7bbd522297a"
+          },
+          {
+            "node_type": "Expr",
+            "line": 17,
+            "sha256": "6d596d766ff6a8eacd88ba30b2b907e50b3e8b7c736966cbd82745eaf19978b3"
+          }
+        ],
+        "function_ast_unchanged": true,
+        "changed": true,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "f4349ae772a49eab4a90341968d92daeb55fe73241884cbaf2283da1ab6ab3c5",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "5dcf0434f586d8da73a4e212ed3acd92c022cf50ec143b78bd941b1710ae35fe",
+      "original_grade": {
+        "pass": false,
+        "status": "REJECTED",
+        "error": "only function definitions at module level"
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def f(n: int) -> list:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        result = 1\n        for i in range(2, x + 1):\n            result *= i\n        return result\n\n    def sum_to_x(x: int) -> int:\n        return x * (x + 1) // 2\n\n    result = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result.append(factorial(i))\n        else:\n            result.append(sum_to_x(i))\n    return result",
+        "removed_nodes": [
+          {
+            "node_type": "Assert",
+            "line": 22,
+            "sha256": "c6d9fbb01dba3ab4c1efb138a072e297002ea215dacc699d5ff3e46762219c36"
+          },
+          {
+            "node_type": "Assert",
+            "line": 23,
+            "sha256": "67a62a17b4d6178d9df42408b9fe13dcce31ae391a529e5ae1137db344df8369"
+          },
+          {
+            "node_type": "Assert",
+            "line": 24,
+            "sha256": "e77b733b827199294b39acb79972c1baee30b403240ce0b94af357cf9b8fa15a"
+          },
+          {
+            "node_type": "Assert",
+            "line": 25,
+            "sha256": "75c3009f2b74a126710f3ab6a9c08595cb69e63699a42021b4ea619fef315a1c"
+          },
+          {
+            "node_type": "Assert",
+            "line": 26,
+            "sha256": "86ef0ad92827edc2ba634a700c005544417141aacdd3c2d070f9e57829da7cc3"
+          },
+          {
+            "node_type": "Assert",
+            "line": 27,
+            "sha256": "5a107ac62aedd379c830b97f761953591e8bb3da7e15e922c978ee119f818688"
+          },
+          {
+            "node_type": "Assert",
+            "line": 28,
+            "sha256": "16844eabf8a82516c20aaf9b4d2d463c551ce8a495a799e868cb072b0ad4ec3a"
+          }
+        ],
+        "function_ast_unchanged": true,
+        "changed": true,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "46619137d1188a32c0f459ea4366e7f8d5b6220714915735e2fbb1a3bd509a8b",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "b754ab0f4230cd9b4ddaec3f84d225199d60460123eb5477ea46c9449a43fe8b",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr: list) -> bool:\n    if not arr:\n        return True\n\n    n = len(arr)\n    shifts = 0\n\n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shifts += 1\n            if shifts > 1:\n                return False\n            start = i + 1\n        elif shifts == 1 and arr[i] > arr[start]:\n            return False\n\n    return True",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "d0591e12bbecc86a5e97a62e92bd0c5e35b6107239538f5914b92eb2a8e818a8",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "e3b932b31306684ba3f61bcce0cb8b86797952d03686dbffbf597b04a40fa215",
+      "original_grade": {
+        "pass": false,
+        "status": "REJECTED",
+        "error": "only function definitions at module level"
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list cannot be empty\")\n\n    min_sum = current_sum = nums[0]\n\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+        "removed_nodes": [
+          {
+            "node_type": "Expr",
+            "line": 14,
+            "sha256": "965669bb7f022832175adf1dd1ffa0a046769cacd1a2a148762436fb7989be8f"
+          },
+          {
+            "node_type": "Expr",
+            "line": 15,
+            "sha256": "ae56e50cae835504ed4fb6288762e4976cb33968e11a3e92de87dc9b13b6726e"
+          },
+          {
+            "node_type": "Expr",
+            "line": 16,
+            "sha256": "7f44817da01cfcaaae2b77f217c314e1e90343b33886fb10e5ac85533be4650c"
+          },
+          {
+            "node_type": "Expr",
+            "line": 17,
+            "sha256": "5d64ccbd5302a8bad645038ac851ee123baaa792a46f79b6019c34b2cfd04d1d"
+          },
+          {
+            "node_type": "Expr",
+            "line": 18,
+            "sha256": "52dbf2f75438771371118284a9ba9e795d230eee164aea55e631141c8d2865c4"
+          },
+          {
+            "node_type": "Expr",
+            "line": 19,
+            "sha256": "092807a28d0d1bc5813e0d5412e1b45b8f066bf11633145fd592562ccc54cc0f"
+          }
+        ],
+        "function_ast_unchanged": true,
+        "changed": true,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "2fd9cc499f1130f40c93488d55ac8df24adb94b4ae0538543a603c365dbf4d97",
+      "target_hash": "66231bf7b235a64d0cd01fbce02febcff65099600818aec000aa11e458737ba3",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "8de7b57b828017783ad0a8274f9052ab3ec740bdcbe91ead18e44287a39da46e",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    stack = []\n    nested = False\n    \n    for char in string:\n        if char == '[':\n            stack.append(char)\n        elif char == ']':\n            if not stack:\n                return False\n            stack.pop()\n            if stack:\n                nested = True\n    \n    return nested if nested else False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "de6480c58ad72ee798622e6e1344bd0b209a5e3e6ddb427dd5a8a0e4a3be6756",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "78e8821b01934f45bbf7acc1ea92a4a623f36f34e581fe5b9aa36a583a4386e6",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    third_indices = sorted(l[i] for i in range(len(l)) if i % 3 == 0)\n    return [third_indices[i // 3] if i % 3 == 0 else l[i] for i in range(len(l))]",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "a3f86b618d408c4388ac9c0dd2789b3a5dc594f5f4f78637d212f88da842a22c",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "1863f24db33106a80ca6addb02389fca6bcd7863a8c11e84ab9002e5ca0cc9dc",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 14,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a < 0:\n        a = -a\n    for i in range(a + 1):\n        if i ** 3 == a:\n            return True\n        if i ** 3 > a:\n            return False\n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "f66d1c9771ad019c740ee1a1c2be13a8fdfc64e0c24bd8afd3d735246f37734f",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "c9f0c4ff2eef4e7838b755196e979e0f8a624adb3433b2332aeb21a9017d0627",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "from typing import List\n\ndef f(n: int) -> List[int]:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        return x * factorial(x - 1)\n    \n    def sum_to_x(x: int) -> int:\n        return x * (x + 1) // 2\n    \n    return [factorial(i) if i % 2 == 0 else sum_to_x(i) for i in range(1, n + 1)]\n\ndef move_one_ball(arr: List[int]) -> bool:\n    n = len(arr)\n    for i in range(n):\n        if arr[i] > arr[(i + 1) % n]:\n            return False\n    return True\n\ndef is_nested(brackets: str) -> bool:\n    stack = []\n    for bracket in brackets:\n        if bracket in '({[':\n            stack.append(bracket)\n        elif bracket in ')}]':\n            if not stack:\n                return False\n            if (stack[-1] == '(' and bracket == ')') or \\\n               (stack[-1] == '{' and bracket == '}') or \\\n               (stack[-1] == '[' and bracket == ']'):\n                stack.pop()\n            else:\n                return False\n    return len(stack) == 0",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "89d1ea875dcfe67c738c6d4ccaf022e98ac046de597c772d8e6b0b0aad253f78",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "66e794d00732baddaa5c2752e13f15244d91e7f4ef0ba69667677238cea57e81",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr):\n    if not arr:\n        return True\n    \n    n = len(arr)\n    shift_needed = False\n    \n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            if shift_needed:\n                return False\n            shift_needed = True\n    \n    if arr[-1] > arr[0] and not shift_needed:\n        return False\n    \n    return True",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "92ec7c9b959bcd76ccc3485d5fc6ce9e74e2ca253bc606f3221dec976c4e0461",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "05cd86effb56d7407cf3e5bc057e2dccad637ae41afd5419c38a3893e7876201",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Array must not be empty\")\n    min_sum = current_sum = nums[0]\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n    return min_sum",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "997f9d51f30e0f3f98f500ddf1ee1aaee4dfbb86e2701fb7f6b2bf33116efcf3",
+      "target_hash": "771aa760efe4b4233f6272d8955c04c09d1e078030e986a064c8e66086f9ac46",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "6e3fd6dab6c3bea9f2ebd40e51f917cf3d5aca7b621ecfc73944138595fe112a",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    balance = 0\n    has_nested = False\n    \n    for char in string:\n        if char == '[':\n            balance += 1\n        else:\n            if balance > 0:\n                has_nested = True\n            balance -= 1\n        \n        if has_nested and balance < 0:\n            return True\n    \n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "d88e3fc0cbb6cd2ef7490e7c41b034d57bf853cbeac9276062a2c41b077f5a59",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/33",
+      "original_source_sha256": "8651294dde37b7797871ececc80378bc7e5aadf12eca88f99750c4b2739e6908",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 10,
+        "total_tests": 10,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def sort_third(l: list) -> list:\n    if not all(isinstance(x, (int, float)) for x in l):\n        raise TypeError(\"All elements in the list must be integers or floats.\")\n    \n    third_indices = [i for i in range(len(l)) if i % 3 == 0]\n    third_values = [l[i] for i in third_indices]\n    third_values.sort()\n    \n    for i, val in zip(third_indices, third_values):\n        l[i] = val\n    \n    return l",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "135cdafa96480df5a19283a55e3b2790efe612f14b11d618ab86ec4309c58213",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/77",
+      "original_source_sha256": "b63a9e8b73f950b6985741f62fca3a1a558988400e55c07fe8292f04f1847b20",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 9,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 9,
+        "total_tests": 14,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def iscube(a: int) -> bool:\n    if a == 0:\n        return True\n    if a < 0:\n        a = -a\n    for i in range(int(a ** (1/3)) + 1):\n        if i ** 3 == a:\n            return True\n    return False",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "65aaeb2c205d319d41d41cb9f1e90e47b22ce9187101dd24efa09d73333bedfd",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/106",
+      "original_source_sha256": "f7329e635c87e705a3810d5e7ab7441bdf0578354847ef9180e0c7dd1de6b65a",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 8,
+        "total_tests": 8,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def f(n: int) -> list:\n    def factorial(x: int) -> int:\n        if x == 0 or x == 1:\n            return 1\n        result = 1\n        for i in range(2, x + 1):\n            result *= i\n        return result\n\n    def sum_to_x(x: int) -> int:\n        return x * (x + 1) // 2\n\n    result = []\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result.append(factorial(i))\n        else:\n            result.append(sum_to_x(i))\n    return result",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "6e263812d494c4eb81a532ed18b03b6f64119525decf28323c504db39d658a09",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/109",
+      "original_source_sha256": "cb2f5491dcaf7c4b1556eb54b4b4c2c9c90a678a67ccf55ed39c4a848ed6a495",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 13,
+        "total_tests": 15,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def move_one_ball(arr):\n    if not arr:\n        return True\n    \n    n = len(arr)\n    shifts = 0\n    \n    for i in range(n - 1):\n        if arr[i] > arr[i + 1]:\n            shifts += 1\n            if shifts > 1:\n                return False\n            start = i + 1\n        elif shifts == 1 and arr[i] > arr[(i + 1) % n]:\n            return False\n    \n    return True",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "c4b20486e3e7868adb2f1fe0f08abacf142c872c5b691f75932e0bd334da7e74",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/114",
+      "original_source_sha256": "ac5c39eff976baaea81567d3c5ba62e0f8a119b0bcf8ab7f38a4d79f3c7fc0bd",
+      "original_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": true,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 21,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def minSubArraySum(nums: list[int]) -> int:\n    if not nums:\n        raise ValueError(\"Input list is empty\")\n\n    min_sum = current_sum = nums[0]\n\n    for num in nums[1:]:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    },
+    {
+      "episode_key": "3812a4ee6f6e38021c3c6a21c0d9347d1a549c1ca20a06ab56452de281da5c80",
+      "target_hash": "f72e92dfaf66426f113fc61c2e223809efb6182db2b0362f04ee89ef55f63fb6",
+      "task_id": "HumanEval/132",
+      "original_source_sha256": "53d347e5c266b235671746345ca7c08528b4e361268ea28fc48dd42164eab3d3",
+      "original_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapted_grade": {
+        "pass": false,
+        "status": "OK",
+        "passed_tests": 21,
+        "total_tests": 23,
+        "runtime_error_cases": 0,
+        "error_type": null
+      },
+      "adapter_status": "ACCEPTED_FUNCTION_ARTIFACT",
+      "artifact": {
+        "source": "def is_nested(string: str) -> bool:\n    stack = []\n    nested = False\n    \n    for char in string:\n        if char == '[':\n            stack.append(char)\n        elif char == ']':\n            if not stack:\n                return False\n            stack.pop()\n            if stack:\n                nested = True\n    \n    return nested",
+        "removed_nodes": [],
+        "function_ast_unchanged": true,
+        "changed": false,
+        "scope": "function artifact contract, not full-module semantic equivalence"
+      }
+    }
+  ],
+  "scores": {
+    "KEEP": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.9415458937198068,
+      "adapter_changed_episodes": 0
+    },
+    "c0": {
+      "task_pass_rate": 0.5,
+      "mean_test_fraction": 0.935205314009662,
+      "adapter_changed_episodes": 0
+    },
+    "c1": {
+      "task_pass_rate": 0.3333333333333333,
+      "mean_test_fraction": 0.807531055900621,
+      "adapter_changed_episodes": 0
+    },
+    "c2": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.9743961352657005,
+      "adapter_changed_episodes": 4
+    },
+    "c3": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.8835748792270532,
+      "adapter_changed_episodes": 0
+    },
+    "c4": {
+      "task_pass_rate": 0.5,
+      "mean_test_fraction": 0.9037612146307797,
+      "adapter_changed_episodes": 0
+    }
+  },
+  "instruction_audit": {
+    "KEEP": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c0": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c1": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c2": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c3": {
+      "literal_development_function_references": [
+        "is_nested",
+        "move_one_ball"
+      ],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c4": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    }
+  },
+  "repair_cases": [
+    "4cf03ab86a571a197c7652081b750d23682854bd3d874b01a8217b244c6e353d",
+    "86d5355c0654c91a891adcc824a95d5bcea80ff4844198312703e60a561c287d"
+  ],
+  "model_calls": 0,
+  "old_selector_decisions_unchanged": true,
+  "generalization_or_rsi_established": false
+}

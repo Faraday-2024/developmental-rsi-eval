@@ -1,0 +1,73 @@
+{
+  "scope": "CPU_COUNTERFACTUAL_DEVELOPMENT_REPLAY_NOT_NEW_MODEL_OR_RETROACTIVE_LABELS",
+  "input_episodes_sha256": "8cdbfcd3847ac23bb72def834ce54f1824d4bf976205131e5f2dcf85a210a5e5",
+  "private_sha256": "d9852cc30a7b31ffe1c0cb9e72dfe5eb13dc8cc689b911bdb1597f15d92b31fb",
+  "scores": {
+    "KEEP": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.9415458937198068,
+      "adapter_changed_episodes": 0
+    },
+    "c0": {
+      "task_pass_rate": 0.5,
+      "mean_test_fraction": 0.935205314009662,
+      "adapter_changed_episodes": 0
+    },
+    "c1": {
+      "task_pass_rate": 0.3333333333333333,
+      "mean_test_fraction": 0.807531055900621,
+      "adapter_changed_episodes": 0
+    },
+    "c2": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.9743961352657005,
+      "adapter_changed_episodes": 4
+    },
+    "c3": {
+      "task_pass_rate": 0.6666666666666666,
+      "mean_test_fraction": 0.8835748792270532,
+      "adapter_changed_episodes": 0
+    },
+    "c4": {
+      "task_pass_rate": 0.5,
+      "mean_test_fraction": 0.9037612146307797,
+      "adapter_changed_episodes": 0
+    }
+  },
+  "instruction_audit": {
+    "KEEP": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c0": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c1": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c2": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c3": {
+      "literal_development_function_references": [
+        "is_nested",
+        "move_one_ball"
+      ],
+      "heuristic_only_not_semantic_proof": true
+    },
+    "c4": {
+      "literal_development_function_references": [],
+      "heuristic_only_not_semantic_proof": true
+    }
+  },
+  "repair_cases": [
+    "4cf03ab86a571a197c7652081b750d23682854bd3d874b01a8217b244c6e353d",
+    "86d5355c0654c91a891adcc824a95d5bcea80ff4844198312703e60a561c287d"
+  ],
+  "model_calls": 0,
+  "old_selector_decisions_unchanged": true,
+  "generalization_or_rsi_established": false
+}

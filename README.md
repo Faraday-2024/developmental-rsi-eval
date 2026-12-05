@@ -1,4 +1,6 @@
-# Developmental RSI：固定模型的自我评价评测
+# Developmental RSI：认知发展与自我评价
+
+当前范围审查：[Developmental RSI 目标对齐与收束决定](docs/reviews/developmental_rsi_scope_review_2026-12-05.md)。生成—选择是后续子方向，不代表整个项目。近期工程修补已收束，新增模型调用停止；RSI开发分支累计仍249次。新增CPU反事实审计发现，提取函数产物会显著改变一个候选的案例分数，不能仅凭原严格接口分数归因生成能力；旧标签与选择记录保持不变。
 
 最新真实执行：[RSI 开发整改报告](reports/RSI-DEVELOPMENT-v2.md)。新增101次调用、199.28秒；修正异常分类，产生不同改进器和有分差的目标候选。当前池没有超过原目标的候选，所有选择器合理保留KEEP；不能据相同选择认定选择能力失败。Linux全套178 passed / 1 skipped。正式机制研究仍REVISE，未作RSI科学结论。
 

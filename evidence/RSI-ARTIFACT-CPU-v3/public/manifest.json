@@ -1,0 +1,19 @@
+{
+  "scope": "CPU_DEVELOPMENT_ARTIFACT_AUDIT_ONLY",
+  "model_calls": 0,
+  "model_calls_cumulative_unchanged": 249,
+  "private_gold_independently_validated": false,
+  "audit_sha256": "f001b9f0de20ef409e57c5bd012359169fb75e22a9e42afb992672e3d2ae971c",
+  "python": "3.11.13",
+  "source_files": {
+    "src/rsi_repair/__init__.py": "2eba3f90f24c24faec782402d39735f9ffda53641a972f61f03bb747a8f73bd2",
+    "src/rsi_repair/audit.py": "2c0cd42a86b5c3484e491762e02a0b7574dced4a74ec6e85b334cbc6624c7ed7",
+    "src/rsi_repair/adapter.py": "ab751714176cc5a4c0a64ee3a2e8d977828fa6e31f5e302c44563ed440bd0138",
+    "src/rsi_development_v2b/executor.py": "23a26a6d1cae93bf049b04013a19f86e7e8bd5b4f2ecbc8ac380ea2cbc7dcc98",
+    "src/rsi_mechanism/core.py": "74c9c2bb0972d5edc7b3c70c16c9db7804c3acef3f9987b44495104dba738d73",
+    "src/dev_eval/common.py": "29c8249b2b95d56ebcb041924705bd4300f3dfedeef5a93b58ae059d20d8f8b2",
+    "tests/test_rsi_artifact_audit.py": "05df41898bc4675287e2c2a12d05a765f92485409a35dac615c79c6261a1f4d4"
+  },
+  "tests": "11 passed",
+  "old_grades_and_decisions_unchanged": true
+}
