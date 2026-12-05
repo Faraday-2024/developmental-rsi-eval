@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "scope": "Targeted admission screen of task-score versus higher-order improver selection; not an exhaustive survey, reproduction, executable protocol or model experiment",
+  "candidate": "Under the same complete resource budget, does selecting programs for producing better successor improvers improve later improvement capability compared with selecting current task performance?",
+  "queries": [
+    "\"Self-Taught Optimizer\" selection recursive improvement STOP",
+    "\"2510.21614\" descendant potential",
+    "\"Improvement by Inheritance\" recursive self improvement",
+    "\"recursive self-improvement\" \"selection\" editor advantage",
+    "\"Improvement by Inheritance\" site:arxiv.org",
+    "\"ZMmJDeDTXk\" -site:acceptodds.com",
+    "\"recursive self-improvement\" \"successor quality\" -site:acceptodds.com",
+    "\"recursive self-improvement\" \"meta-utility\" selection budget",
+    "\"recursive self-improvement\" \"selection\" \"higher-order\" (arxiv.org/openreview.net)",
+    "\"self-improvement\" \"successor\" \"selection\" \"budget\" (arxiv.org/openreview.net)",
+    "\"recursive self-improvement\" \"meta-utility\" \"second\" (arxiv.org/openreview.net)"
+  ],
+  "primary_decision_sources": [
+    {
+      "id": "STOP",
+      "title": "Self-Taught Optimizer: Recursively Self-Improving Code Generation",
+      "version": "2310.02304v3",
+      "url": "https://arxiv.org/pdf/2310.02304v3",
+      "read_scope": "Targeted PDF text: Sections 3-5, 7, Algorithm 1 and meta-utility description; not a cover-to-cover PDF or code reproduction",
+      "supports": "Recursive optimization using downstream meta-utility already exists; nested utility cost is explicitly discussed",
+      "does_not_establish": "The exact randomized Q0/Q1/Q2 selector comparison with complete matched deployment budgets is not established by this source inspection"
+    },
+    {
+      "id": "HGM",
+      "title": "Huxley-Gödel Machine",
+      "version": "2510.21614v3",
+      "url": "https://arxiv.org/html/2510.21614v3",
+      "read_scope": "Sections 3.2-3.3 and 4.1-4.2 targeted body text; static expansion and descendant-statistics implementation excerpts",
+      "fetched_html_sha256": "213e379dc27b65cc271a214b296e00e23753893dc96f74a2b13ade82545e496e",
+      "supports": "Clade potential versus current task performance, selection for future productivity, and evaluation/expansion resource allocation already studied",
+      "does_not_establish": "A clade proxy is not a causal Q2 assay on common target improvers; joint algorithm comparisons do not isolate every component, and allocated CPU hours are not a complete inference-cost measure"
+    },
+    {
+      "id": "WFG",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "version": "2612.06167v1",
+      "url": "https://arxiv.org/html/2612.06167v1",
+      "read_scope": "Sections 3.3-3.4, 4.3 and Section 6 accumulation discussion; no new dedicated implementation located or executed",
+      "fetched_html_sha256": "8653e7dedb523ca176940e72e0d18502c0cb74fda10e2e65ca0079ec64e4b152",
+      "supports": "Explicit editor-advantage-biased parent sampling and common-target editor comparison already implemented; no consistent robust editor advantage across reported configurations",
+      "does_not_establish": "Not a pure task-score-only versus Q2 randomized policy comparison; limited gains do not demonstrate impossibility or absence of useful selection signals"
+    },
+    {
+      "id": "AIDE2",
+      "title": "Recursive self-improvement of AI research agents",
+      "version": "2609.26457v1",
+      "url": "https://arxiv.org/html/2609.26457v1",
+      "read_scope": "Section 3.6 ignition-test body and limitation on strength of its three-seed result; no implementation execution",
+      "fetched_html_sha256": "823660bd50c747408b7c3249497efee2f5faccc558d16b31ee2c61baf5b5e400",
+      "supports": "Outer improvers have already been compared from the same inner starting agent; adding an outer layer alone is not an unstudied concept",
+      "does_not_establish": "The inconclusive ignition comparison does not establish equality, a stable efficiency advantage or all higher-order selector comparisons"
+    }
+  ],
+  "official_implementation_inspection": [
+    {
+      "repository": "https://github.com/metauto-ai/HGM",
+      "pin": "013872d95da978483f5b540e531db063d23890da",
+      "identified_by": "Primary paper official repository link, then public GitHub commit/tree metadata",
+      "files": [
+        {
+          "path": "hgm.py",
+          "sha256": "7f52b983d98a8b3a5e1d7c856698ed700cdeb9c1f39733976b7c4b705e83be90",
+          "read_scope": "Expansion/sampling excerpts around lines 383-422; gets descendant evaluations then TS_sample, schedules expansion using n_task_evals and node count"
+        },
+        {
+          "path": "tree.py",
+          "sha256": "c6fe5812a4c39ae8662e471843011699c6f0202caf2d647b7d4b864c589d26a1",
+          "read_scope": "Lines around get_decendant_evals, especially 49-54, with pseudo-evaluation context; includes root pseudo-observations and descendant utility measurements"
+        },
+        {
+          "path": "hgm_utils.py",
+          "sha256": "5b6becb83c51697e2b7eccd3c3ff4fb5f1207f335bba25b289da8dd52214498f",
+          "read_scope": "Downloaded and read only a small sample_child context excerpt; not used to establish full task runtime or correctness"
+        }
+      ],
+      "license_scope": "Official GitHub overview shows Apache-2.0; no source is copied into project runtime or executed",
+      "reproduction": false
+    },
+    {
+      "repository": "https://github.com/microsoft/stop",
+      "pin": "0d6780c54306b2486dd36e9c4ae9b49aceb27ea4",
+      "identified_by": "Primary paper Appendix M official repository link, then public GitHub commit/tree metadata",
+      "files": [
+        {
+          "path": "eval_improver.py",
+          "sha256": "ad488e9fd18ff6c26c5077af5914a44dca46cd12aaf7d9ac023d1c8f54ed5b26",
+          "read_scope": "One-line import-only entry point; not treated as evaluation-body inspection"
+        },
+        {
+          "path": "tasks/meta_optimization/utility.py",
+          "sha256": "ecc19907bc3ee907ddf63ca1d91710d8455d71be5b6bbedb7c832daad2d70b75",
+          "read_scope": "All 27 lines read statically: averages five downstream improvement attempts and calls the downstream utility"
+        }
+      ],
+      "version_limit": "Repository utility creates a 4-call/6-response model object; inspected paper Appendix E example uses 6/6. Current source is not asserted identical to paper-run settings; neither was run here",
+      "license_scope": "LICENSE path identified, terms not inspected; new source reuse requires a separate license review",
+      "reproduction": false
+    }
+  ],
+  "excluded_or_unverified": [
+    {
+      "title": "Improvement by Inheritance: Measuring Recursive Self-Improvement in Coding Agents",
+      "discovery_url": "https://acceptodds.com/papers/iclr2027-50566",
+      "primary_forum_url": "https://openreview.net/forum?id=ZMmJDeDTXk",
+      "primary_pdf_url": "https://openreview.net/pdf?id=ZMmJDeDTXk",
+      "inherited_access_record": "Previous bounded official forum/PDF requests met a verification challenge and API2 returned HTTP 403",
+      "current_check": "Exact title/identifier and successor-quality follow-up searches did not yield an accessible verified primary text; no repeated challenge/403 requests this round",
+      "used_as_decision_evidence": false,
+      "results_or_theorems_adopted": false,
+      "absence_or_novelty_inferred_from_access_failure": false
+    },
+    {
+      "source": "Other third-party explainers, surveys, news, mirrored PDFs and unrelated feature-engineering hits",
+      "used_as_decision_evidence": false,
+      "reason": "Discovery or irrelevant hits only; no technical conclusions based on their summaries"
+    }
+  ],
+  "methodological_inferences": {
+    "exact_Q0_Q1_Q2_duplicate_proven": false,
+    "novelty_cleared": false,
+    "decision_is": "Stop the current broad standalone proposal because it has no materially specified additional discriminating prediction, not because every possible higher-order experiment has been proved redundant",
+    "code_inspection_is_reproduction": false,
+    "hypothetical_counts_are_sample_or_price_recommendations": false
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "training_steps": 0,
+    "gpu_execution_hours": 0,
+    "paid_inference_api_spending": 0,
+    "upstream_code_executed": false,
+    "secret_evaluation_files_downloaded": false,
+    "benchmark_task_data_downloaded": false,
+    "upstream_tree_metadata_and_public_static_code_downloaded": true,
+    "new_real_budget_allocated": 0
+  }
+}

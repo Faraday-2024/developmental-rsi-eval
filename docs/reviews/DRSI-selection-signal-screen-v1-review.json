@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-SELECTION-SIGNAL-SCREEN-v1",
+  "reviewer_provenance": "Codex research-design self-review, not independent adjudication",
+  "decision": "STOP_CURRENT_STANDALONE_SELECTION_SIGNAL_PROPOSAL",
+  "decision_complete": true,
+  "research_objective_preserved": "Developmental RSI: experience-induced changes in improvement mechanisms, their retention/transfer and conditions for further accumulation",
+  "question_card": "docs/proposals/developmental_rsi_selection_signal_screen_2026-12-06.md",
+  "source_manifest": "docs/related_work/selection_signal_sources_2026-12-06.json",
+  "binding_sha256_LF": {
+    "docs/proposals/developmental_rsi_selection_signal_screen_2026-12-06.md": "c7d2ded9fa71fa29b7b3b54e4841a87161bf3c01b14a8fe2c81d96e5de0a7b68",
+    "docs/related_work/selection_signal_sources_2026-12-06.json": "4b1a5130631a916e8633a54d594a8634348fe2a8ea04903325a802e6becbfcc1"
+  },
+  "findings": [
+    {
+      "id": "SS1",
+      "severity": "critical_for_admission",
+      "finding": "The generic motivation that prior work selects only current task performance is contradicted by STOP meta-utility, HGM descendant-potential selection and WFG editor-advantage-biased search",
+      "disposition": "Reject that motivation; stop the currently broad standalone proposal"
+    },
+    {
+      "id": "SS2",
+      "severity": "critical_for_admission",
+      "finding": "A higher recursive order changes the estimand but the current proposal has no materially specified additional causal or decision prediction and necessary mechanism intervention",
+      "disposition": "No implementation or real run; exact Q0/Q1/Q2 duplication is not asserted"
+    },
+    {
+      "id": "SS3",
+      "severity": "critical_for_admission",
+      "finding": "Independent source acquisition, minimum useful effect, precision, concrete task/model/runtime and total signal-plus-continuation cost are not bound",
+      "disposition": "Real allocation remains zero; illustrative graph arithmetic is explicitly incomplete and not a power plan"
+    },
+    {
+      "id": "SS4",
+      "severity": "scope_limit",
+      "finding": "A close inheritance-paper discovery lead remains primary-unverified after bounded follow-up search",
+      "disposition": "Exclude third-party results/theorems from the decision; do not infer absence or novelty from access failure"
+    }
+  ],
+  "review_checks": {
+    "primary_sources_rechecked": 4,
+    "static_official_repositories_inspected": 2,
+    "Q0_Q1_Q2_distinguished": true,
+    "common_target_improvers_and_task_agents_required": true,
+    "fixed_pool_selection_effect_separated_from_total_budget_policy_effect": true,
+    "KEEP_treated_as_legitimate": true,
+    "independent_source_unit_not_confused_with_task_or_replay_count": true,
+    "meaningful_negative_uncertain_and_implementation_failure_decisions_separated": true,
+    "no_gain_guarantee_or_significance_requirement": true,
+    "inference_is_not_an_experimental_result": true,
+    "exact_duplicate_protocol_proven": false,
+    "novelty_cleared": false,
+    "model_or_hardware_price_quote_issued": false,
+    "no_new_theorem_claimed": true
+  },
+  "hypothetical_Q2_accounting": {
+    "status": "Analytic illustration only; not a sample recommendation, completion guarantee, observed usage or resource allocation",
+    "parameters": {
+      "candidate_editors": 4,
+      "common_target_improvers": 2,
+      "branch_repetitions": 2,
+      "common_task_agent_targets": 3,
+      "final_tasks_per_product": 12,
+      "outer_request_cap_per_edit_job": 10,
+      "validation_task_runs_per_edit_job": 8,
+      "inner_request_cap_per_task_run": 8
+    },
+    "counted": {
+      "improver_edit_jobs": 16,
+      "task_agent_edit_jobs": 48,
+      "total_edit_jobs": 64,
+      "final_task_runs": 576,
+      "validation_task_runs": 512,
+      "request_cap": 9344
+    },
+    "excludes": [
+      "Candidate acquisition and selection history",
+      "Q0/Q1 and strong-reference signal costs",
+      "Original/no-edit evaluation",
+      "Budget-matched continuation",
+      "Final external evaluation",
+      "Environment construction and priced hardware time"
+    ],
+    "formula": "N*r*J*((1+K)*a+((1+K)*v+K*P)*b)",
+    "checked_with": "One standard-library Python arithmetic recomputation; no new executable test harness or model backend"
+  },
+  "reentry_requirements": [
+    "A materially substantiated additional causal or practical decision prediction relative to verified closest prior work",
+    "A necessary intervention that distinguishes this prediction from existing explanations",
+    "Independent evaluation and justified effect/precision targets",
+    "Concrete code/data/model/runtime and enforced complete budget followed by researcher approval"
+  ],
+  "current_disposition": {
+    "real_protocol_created": false,
+    "execution_adapter_added": false,
+    "real_run_ready": false,
+    "researcher_approval_artifact_created": false,
+    "new_real_budget_allocated": 0,
+    "old_372_cap_reallocated": false,
+    "N1_STOP_preserved": true,
+    "lineage_STOP_preserved": true,
+    "historical_RSI_model_calls": 249,
+    "historical_EXP001_model_calls": 4800,
+    "independent_EXP001_confirmation": "PENDING"
+  },
+  "actual_new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "paid_inference_api_spending": 0,
+    "new_paid_resources": 0,
+    "upstream_programs_executed": false
+  },
+  "validation_scope": "Documentation/link/hash/JSON/arithmetic checks only; no repeated model run, full unit suite or CI for this documentation-only change"
+}

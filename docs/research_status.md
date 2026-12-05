@@ -1,5 +1,7 @@
 # Developmental RSI 研究状态
 
+2026-12-06选择信号候选筛选完成，**STOP当前独立立项**。已核对STOP、HGM、Waiting for Gödel和AIDE²的具体元效用、后代潜力、编辑优势选择及共同起点外层比较；官方源码仅静态阅读。简单改变选择目标或提高一层递归测量尚不足以形成新增预测，但也未证明所有精确二阶选择对照均已完成。[问题卡及成本边界](proposals/developmental_rsi_selection_signal_screen_2026-12-06.md)、[原始来源记录](related_work/selection_signal_sources_2026-12-06.json)、[自审](reviews/DRSI-selection-signal-screen-v1-review.json)已保存。本轮不写执行器、不占GPU、不连接SSH，新增实验推理及真实预算均为0；旧实验与此前STOP决定继续保留。缺少有价值的新增机制假设是当前研究准入问题，不以修接口或拿到卡解决。
+
 2026-12-06最终科学准入：**STOP当前独立前瞻谱系匹配主实验**。已逐项核对近邻、用固定规则反例说明主终点的解释边界、推导最小配对设计和完整请求/token成本，并区分假设精度与实测数据。[决定及理由](reviews/DRSI-prospective-admission-v1.md)、[机器可读复审](reviews/DRSI-prospective-admission-v1-review.json)和[离线核算](../evidence/DRSI-PROSPECTIVE-ADMISSION-v1/design_audit.json)已保存。不宣称其参数不可测、完全重复或RSI一般失败；当前投资价值不足，因此不保持为等卡/等接口的REVISE排期。新真实预算/调用/SSH/训练/GPU为0。已有资产与总目标保留，不自动改名续做。以下段落记载各阶段当时的判断。
 
 2026-12-06更新：[一次共同反馈/派发上限修订](protocol_rsi_reuse_compat_v1.md)已完成，6组最终TEST_DOUBLE投影场景和16项新单测通过；没有改动归档策略或历史结果。它排除了当前接口下的反馈目录误读和格式重试漏计风险，不能证明真实改进能力。当前与历史共同视图已补齐，初始有信息缺口的临时报告单独排除保留。阶段关闭，后续兼容修订和平台扩张不继续分配；下一项必须是具体主比较的科学GO/STOP与总成本决定。真实实验仍REVISE；本轮新增模型、SSH、GPU、训练和API支出均为0。以下保留前一阶段记录。
