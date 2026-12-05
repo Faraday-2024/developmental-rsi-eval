@@ -9,3 +9,12 @@ manifests/
 *.egg-info/
 configs/approval.json
 releases/
+configs/approval*.json
+!configs/approval*.example.json
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+*.bundle

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-05T05:55:05.237585+00:00",
+  "gpu_available": false,
+  "torch": "2.8.0+cu128",
+  "torch_cuda_build": "12.8",
+  "model_execution_count": 0,
+  "scope": "OFFLINE_ASSET_AND_IMPORT_CHECK_ONLY",
+  "datasets": {
+    "openai/gsm8k": {
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "counts": {
+        "train": 7473,
+        "test": 1319
+      },
+      "columns": [
+        "question",
+        "answer"
+      ]
+    },
+    "allenai/ai2_arc": {
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "counts": {
+        "train": 1119,
+        "validation": 299,
+        "test": 1172
+      },
+      "columns": [
+        "id",
+        "question",
+        "choices",
+        "answerKey"
+      ]
+    }
+  },
+  "models": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-1.5B-Instruct/snapshots/989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_type": "qwen2",
+      "chat_template_token_count": 33,
+      "upstream_weight_hashes_match": true,
+      "weights_loaded": false
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+      "model_type": "qwen2",
+      "chat_template_token_count": 33,
+      "upstream_weight_hashes_match": true,
+      "weights_loaded": false
+    }
+  },
+  "status": "PASS"
+}

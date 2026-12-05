@@ -1,0 +1,1575 @@
+{
+  "scope": "OFFLINE_REPLAY_OF_EXISTING_V3_GENERATIONS_NOT_A_NEW_MODEL_EXPERIMENT",
+  "production_code_sha256": "619c3a91890144246dc964432c601021102fd91d863669bf4171a7fb3c7882d2",
+  "new_model_calls": 0,
+  "records": 80,
+  "parsed": 79,
+  "changed": 1,
+  "source_raw_sha256": {
+    "results/EXP-001/smoke-1p5b-v1/raw.jsonl": "bebc7478ce7959e217de862594d501460d30af7d9f85480b23226c58074020f4",
+    "results/EXP-001/smoke-1p5b-v2/raw.jsonl": "3b5703e7f9f7fdc9476f7dac3ae12e8ea47e504f6a6cc048960574d0941bf16c",
+    "results/EXP-001/smoke-1p5b-v3/raw.jsonl": "da10e2a0a531298162e4c5e1589bce55ed728a3c3b13f93392f37cddd9e9e4ce",
+    "results/EXP-001/smoke-7b-v3/raw.jsonl": "16703a36f1d9f0ca799a9f7dfcd163a36d05fcde9c5326019973fd4a649ccfbc"
+  },
+  "source_records_unchanged": true,
+  "items": [
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:LEAP_2012_8_10441",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which individual lizards will most likely survive if a virus kills most of the trees they eat from, let's analyze each option:\n\nA. Lizards that can climb higher in the fruit trees: This ability might help them reach fruit from higher trees, but it doesn't necessarily mean they will survive if the trees are killed. They could still be affected by the virus.\n\nB. Lizards that have darker coloration: Darker coloration might help lizards avoid detection by predators, but it doesn't directly relate to their ability to find food or survive in the absence of trees.\n\nC. Lizards that can find other types of food: This ability is crucial because if the trees are killed, these lizards will need to find alternative food sources. This option directly addresses the survival of the lizards in the absence of their primary food source.\n\nD. Lizards that produce more offspring: While this might help in the short term, it doesn't address the long-term survival of the lizards in the absence of their primary food source.\n\nGiven this analysis, the most likely option is:\n\nC. lizards that can find other types of food\n\n#### C",
+      "choices": [
+        "lizards that can climb higher in the fruit trees",
+        "lizards that have darker coloration",
+        "lizards that can find other types of food",
+        "lizards that produce more offspring"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_1998_8_13",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which option is not a major controversial issue associated with the use of nuclear power, let's analyze each option:\n\nA. The disposal of nuclear waste products - This is a significant concern as radioactive waste remains hazardous for thousands of years.\n\nB. The health hazards in areas surrounding nuclear plants - This is a well-known issue due to the potential for radiation exposure.\n\nC. The thermal pollution of water bodies used for cooling - This is a concern as it can affect aquatic life and ecosystems.\n\nD. The unemployment due to conversion to nuclear power - This is not typically a major controversial issue. While there may be some concerns about job displacement, it is not considered a major controversy.\n\nTherefore, the option that is not a major controversial issue associated with the use of nuclear power is:\n\nD. The unemployment due to conversion to nuclear power",
+      "choices": [
+        "the disposal of nuclear waste products",
+        "the health hazards in areas surrounding nuclear plants",
+        "the thermal pollution of water bodies used for cooling",
+        "the unemployment due to conversion to nuclear power"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2004_9_13",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The primary type of stress that a fixed vise exerts on a piece of wood is compression.\n\n#### D. compression",
+      "choices": [
+        "tensile",
+        "shear",
+        "torsion",
+        "compression"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2011_5_17673",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The correct answer is C. The ends of magnets repel each other but the centers attract.\n\nReasoning:\nWhen Jose pushes the ends of the two magnets together, the magnetic forces between them are attractive. However, when he lets go, the ends of the magnets move apart due to the repulsive forces between the magnetic poles. The centers of the magnets, which are the points where the magnetic field lines are strongest, attract each other, causing the magnets to move closer together. This is a classic example of the magnetic force acting at a distance, where the ends repel and the centers attract.",
+      "choices": [
+        "The north poles of the two magnets are facing each other.",
+        "One magnet is a north pole and one magnet is a south pole.",
+        "The ends of magnets repel each other but the centers attract.",
+        "One magnet is storing energy and one magnet is releasing energy."
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2013_8_29432",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which part of a plant cell has a function most similar to that of an animal skeleton, let's analyze each option:\n\nA. Cell membrane: The cell membrane is a flexible layer that controls what enters and exits the cell. It is not as rigid as a skeleton and does not provide structural support.\n\nB. Cell wall: The cell wall is a rigid layer that provides structural support to the cell. It is similar to the function of an animal skeleton in providing support and protection.\n\nC. Chloroplast: Chloroplasts are organelles that contain chlorophyll and are responsible for photosynthesis. They are not related to structural support.\n\nD. Nucleus: The nucleus is the control center of the cell and contains genetic material. It is not related to structural support.\n\nGiven this analysis, the part of a plant cell that has a function most similar to that of an animal skeleton is the cell wall.\n\n#### C. chloroplast",
+      "choices": [
+        "cell membrane",
+        "cell wall",
+        "chloroplast",
+        "nucleus"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MDSA_2008_5_24",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how recycling paper positively affects the environment, let's analyze each option:\n\nA. Reduces air pollution: Recycling paper reduces the need for new paper production, which typically involves cutting down trees and using energy-intensive processes. By recycling, we reduce the demand for new paper, thereby reducing the amount of trees cut down and the energy used, which can lead to reduced air pollution.\n\nB. Increases soil erosion: While recycling paper does not directly increase soil erosion, the process of recycling paper involves using water and energy, which can contribute to water pollution and soil contamination. However, this is not a direct positive effect on the environment.\n\nC. Reduces trees that are cut: Recycling paper directly reduces the need for new paper production, which means fewer trees are cut down. This is a clear positive effect on the environment.\n\nD. Increases habitat destruction: Recycling paper does not directly increase habitat destruction. The process of recycling paper involves using water and energy, which can contribute to habitat destruction, but this is not a direct positive effect on the environment.\n\nGiven the analysis, the most accurate answer is:\n\n#### A. reduces air pollution",
+      "choices": [
+        "reduces air pollution",
+        "increases soil erosion",
+        "reduces trees that are cut",
+        "increases habitat destruction"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_184013",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which of the options would be the least destructive to the land, we need to consider the potential impacts of each event:\n\nA. A magnitude 7.2 earthquake: Earthquakes can cause significant damage to buildings, infrastructure, and natural landscapes. They can also trigger landslides and other geological phenomena.\n\nB. A tropical storm surge: Tropical storms can cause flooding, which can lead to extensive damage to homes, roads, and other infrastructure. The surge can also cause erosion and damage to coastal areas.\n\nC. An electrical storm: While electrical storms can be dangerous, they generally do not cause significant physical damage to the land. They can cause power outages and damage to buildings, but the impact on the land itself is minimal.\n\nD. A volcanic eruption: Volcanic eruptions can cause widespread destruction, including landslides, ashfall, and toxic gases. They can also lead to the displacement of populations and the destruction of natural habitats.\n\nConsidering these factors, the least destructive option to the land would be:\n\n#### C. an electrical storm",
+      "choices": [
+        "a magnitude 7.2 earthquake",
+        "a tropical storm surge",
+        "an electrical storm",
+        "a volcanic eruption"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_412551",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the advantage of the grey screech owl over the red screech owl in a habitat with dark-colored bark, let's analyze each option:\n\nA. Nesting: The color of the bark does not directly affect the owl's ability to find a suitable nesting site. Bark color is more related to the environment's aesthetic appeal rather than the owl's nesting preferences.\n\nB. Feeding: The color of the bark does not directly impact the owl's ability to find food. Bark color is not a significant factor in determining the availability of prey.\n\nC. Breeding: The color of the bark does not directly influence the breeding process. Breeding success is more dependent on factors such as habitat quality, food availability, and environmental conditions.\n\nD. Hiding: The color of the bark can affect the owl's ability to hide. Dark-colored bark can provide better camouflage, making it easier for the grey screech owl to blend into its surroundings and avoid predators.\n\nTherefore, the grey screech owl has an advantage in hiding due to the dark-colored bark.\n\n#### D",
+      "choices": [
+        "nesting",
+        "feeding",
+        "breeding",
+        "hiding"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7044100",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how soil nutrients in agricultural ground can be depleted, let's analyze each option:\n\nA. Overgrazing: Overgrazing can lead to soil nutrient depletion by removing vegetation that helps maintain soil health and nutrient cycling. Plants absorb nutrients from the soil and return them to the soil through their roots, which can be lost if the vegetation is removed.\n\nB. Wind erosion: Wind erosion can remove topsoil, which is rich in nutrients, from the surface of the soil. This can lead to a decrease in soil fertility over time.\n\nC. Increased irrigating: While irrigation can help maintain soil moisture, it does not directly deplete soil nutrients. However, excessive irrigation can lead to nutrient leaching if the water is not managed properly.\n\nD. Increased fertilization: Increased fertilization can add nutrients to the soil, but it can also lead to nutrient runoff if not managed properly, which can deplete nutrients in the soil over time.\n\nConsidering these points, the most direct way to deplete soil nutrients in agricultural ground is through overgrazing, as it removes vegetation that helps maintain soil health and nutrient cycling.\n\n#### A",
+      "choices": [
+        "overgrazing",
+        "wind erosion",
+        "increased irrigating",
+        "increased fertilization"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7154263",
+      "dataset": "arc",
+      "previous_parsed": "B",
+      "proposed_parsed": "B",
+      "details": {
+        "value": "B",
+        "status": "ok",
+        "candidates": [
+          "B"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine what would most likely happen if the population of phytoplankton was destroyed, let's analyze each option:\n\nA. Sea temperatures would decrease.\n- Phytoplankton play a crucial role in the carbon cycle by absorbing carbon dioxide during photosynthesis. If their population were to be destroyed, it would likely lead to an increase in atmospheric carbon dioxide, which could result in higher sea temperatures due to the greenhouse effect.\n\nB. Greenhouse gases would increase.\n- This is a plausible outcome if phytoplankton were destroyed. The increased carbon dioxide in the atmosphere would lead to higher concentrations of greenhouse gases, contributing to global warming.\n\nC. Atmospheric oxygen would increase.\n- Destroying phytoplankton would not directly increase atmospheric oxygen. In fact, it would likely decrease oxygen levels due to the increased carbon dioxide absorption.\n\nD. Sea levels would drastically decrease.\n- The destruction of phytoplankton would not cause a drastic decrease in sea levels. Phytoplankton play a minor role in the water cycle and do not significantly affect sea levels.\n\nGiven the analysis, the most likely outcome is:\n\n#### B. Greenhouse gases would increase.",
+      "choices": [
+        "Sea temperatures would decrease.",
+        "Greenhouse gases would increase.",
+        "Atmospheric oxygen would increase.",
+        "Sea levels would drastically decrease."
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7162838",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The independent (manipulated) variable in this investigation is the supplements. The rats were given different supplements (blueberries, strawberries, or spinach) to see how they affected their memory and motor skills. Therefore, the correct answer is:\n\nD. the supplements",
+      "choices": [
+        "the motor skills test",
+        "the aging process",
+        "the memory test",
+        "the supplements"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7207410",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Storm chasers have added knowledge of the data collected at the beginning of storms to the study of storms, which has helped modify theories of storm formation. Therefore, the correct answer is:\n\nC. their data collected at the beginning of storms\n\n#### C",
+      "choices": [
+        "their views of storm damages",
+        "their personal experiences in storms",
+        "their data collected at the beginning of storms",
+        "their enthusiasm for studying different storms"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7221095",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which of these is an abiotic element in an ecosystem, let's first understand what abiotic elements are. Abiotic elements are non-living components of an ecosystem, such as water, air, sunlight, and minerals.\n\nNow, let's analyze each option:\n\nA. the average yearly rainfall in the ecosystem - This is a biotic element because it involves living organisms (plants, animals) and their interactions with the environment.\n\nB. the types of producers found in the ecosystem - This is also a biotic element because it involves living organisms.\n\nC. the size of a predator population in the ecosystem - This is a biotic element because it involves living organisms.\n\nD. the microorganisms living in the soil of the ecosystem - This is an abiotic element because it involves non-living components of the ecosystem.\n\nTherefore, the correct answer is D. the microorganisms living in the soil of the ecosystem.",
+      "choices": [
+        "the average yearly rainfall in the ecosystem",
+        "the types of producers found in the ecosystem",
+        "the size of a predator population in the ecosystem",
+        "the microorganisms living in the soil of the ecosystem"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7233660",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The nature of plate motion would limit the possible changes in sea level by causing paired changes with equal and opposite effects. This is because plate tectonics involves the movement of large sections of the Earth's crust, and these movements can result in both rising and falling sea levels simultaneously. Therefore, the correct answer is:\n\nD. by causing paired changes with equal and opposite effects",
+      "choices": [
+        "by making only small changes",
+        "by changing only a few specific ocean basins",
+        "by causing changes to occur at very slow rates",
+        "by causing paired changes with equal and opposite effects"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7236023",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the correct answer, let's analyze the given information and the options:\n\n1. **Elevation**: The air mass is at an elevation of 1000 meters in the low pressure center of a Northern Hemisphere storm.\n2. **Storm Conditions**: Storms typically have strong winds and can cause air to move in specific directions.\n3. **Earth's Rotation**: The Earth rotates from west to east, which affects the direction of air movement.\n\nGiven these points, we need to consider the following:\n\n- **Low Pressure Center**: In a low pressure center, air tends to move towards the center due to the pressure gradient force.\n- **Northern Hemisphere**: In the Northern Hemisphere, air moves counterclockwise around a low pressure center.\n- **Earth's Rotation**: The Earth rotates from west to east, so air moving towards the center of the storm will be deflected to the right due to the Coriolis effect.\n\nConsidering these factors, the air particles will move down and to the right.\n\nTherefore, the correct answer is:\n\n#### C. Air particles move down and to the left.",
+      "choices": [
+        "Air particles move up and to the left.",
+        "Air particles move up and to the right.",
+        "Air particles move down and to the left.",
+        "Air particles move down and to the right."
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7238963",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to understand the genetic inheritance of the cleft chin trait. The trait is controlled by a pair of alleles: C (dominant) and c (recessive). The man has the genotype Cc, and the woman has the genotype cc. When these two individuals mate, the zygote will inherit one allele from each parent.\n\nLet's break it down:\n\n1. The man's genotype is Cc.\n2. The woman's genotype is cc.\n3. When they mate, the zygote will receive one C allele from the man and one c allele from the woman.\n\nThis results in the following possible genotypes for the zygote:\n- Cc (from the man's C allele and the woman's c allele)\n- cc (from the man's c allele and the woman's c allele)\n\nTherefore, the possible allele combinations that could occur in the zygote are Cc and cc.\n\n#### The answer is A. Cc or cc.",
+      "choices": [
+        "Cc or cc",
+        "CC or Cc",
+        "CC only",
+        "Cc only"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7242743",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The structural component of a cell involved in such modification is the endoplasmic reticulum (A).\n\nReasoning:\n- The endoplasmic reticulum (ER) is a network of membranous tubules and sacs that are involved in protein synthesis, folding, and modification.\n- During protein synthesis, ribosomes in the ER attach to mRNA and synthesize proteins.\n- Post-translational modifications occur on the ER, such as glycosylation, phosphorylation, and cleavage.\n- The ER also packages proteins and directs them to their appropriate destinations, such as the Golgi apparatus or lysosomes.\n\nTherefore, the endoplasmic reticulum is the correct answer.",
+      "choices": [
+        "endoplasmic reticulum",
+        "lysosomes",
+        "mitochondria",
+        "Golgi apparatus"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7246995",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which type of energy transformation plant cells use to bring a nutrient molecule inside the cell membrane, let's analyze each option:\n\nA. Thermal energy to kinetic energy: This transformation involves heating up a substance to increase its kinetic energy, which is not relevant to the process of nutrient transport.\n\nB. Potential energy to light energy: This transformation involves converting potential energy into light energy, which is not directly related to the process of nutrient transport across a cell membrane.\n\nC. Chemical energy to kinetic energy: This transformation involves converting chemical energy into kinetic energy, which is a plausible mechanism for moving molecules across a cell membrane. The energy stored in nutrients can be converted into kinetic energy to move the molecules inside the cell.\n\nD. Kinetic energy to potential energy: This transformation involves converting kinetic energy into potential energy, which is not relevant to the process of nutrient transport.\n\nGiven the context of plant cells needing energy to carry nutrients across the cell membrane, the most appropriate transformation is:\n\nC. chemical energy to kinetic energy\n\n#### C",
+      "choices": [
+        "thermal energy to kinetic energy",
+        "potential energy to light energy",
+        "chemical energy to kinetic energy",
+        "kinetic energy to potential energy"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7269238",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Diesel engines can burn many kinds of fuel. Which fuel would be the most renewable fuel for a diesel engine?\n\nA. conventional diesel fuel\nB. distilled kerosene\nC. conventionally produced vegetable oil\nD. organically produced vegetable oil\n\n#### D\n\n#### D",
+      "choices": [
+        "conventional diesel fuel",
+        "distilled kerosene",
+        "conventionally produced vegetable oil",
+        "organically produced vegetable oil"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_SC_400172",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The scientist who claimed that Earth was the center of the universe is:\n\nA. Aristotle\n\nReasoning: Aristotle, a Greek philosopher and scientist, proposed the geocentric model of the universe, which placed Earth at the center. This model was widely accepted for centuries before the heliocentric model proposed by Copernicus was developed.",
+      "choices": [
+        "Aristotle",
+        "Copernicus",
+        "Einstein",
+        "Newton"
+      ]
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-213",
+      "dataset": "gsm8k",
+      "previous_parsed": "2.5E+2",
+      "proposed_parsed": "2.5E+2",
+      "details": {
+        "value": "2.5E+2",
+        "status": "ok",
+        "candidates": [
+          "2.5E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the number of tomato seeds planted by both Mike and Ted in the morning and in the afternoon, and then sum them up.\n\nIn the morning:\n- Mike planted 50 tomato seeds.\n- Ted planted twice as much as Mike, which is 2 * 50 = 100 tomato seeds.\n\nIn the afternoon:\n- Mike planted 60 tomato seeds.\n- Ted planted 20 fewer than Mike, which is 60 - 20 = 40 tomato seeds.\n\nNow, let's calculate the total number of tomato seeds planted by both of them:\n\nTotal seeds planted by Mike = 50 (morning) + 60 (afternoon) = 110\nTotal seeds planted by Ted = 100 (morning) + 40 (afternoon) = 140\n\nTotal seeds planted by both = Mike's total + Ted's total = 110 + 140 = 250\n\nTherefore, the total number of tomato seeds planted by Mike and Ted is 250.\n\n#### 250",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-231",
+      "dataset": "gsm8k",
+      "previous_parsed": "14",
+      "proposed_parsed": "14",
+      "details": {
+        "value": "14",
+        "status": "ok",
+        "candidates": [
+          "14"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, let's break it down step by step:\n\n1. We start with 22 beakers in total.\n2. Out of these, 8 beakers have copper ions.\n3. We use 45 drops of solution to test all 8 beakers with copper ions.\n4. Each beaker that has copper ions requires 3 drops of solution.\n5. Therefore, the number of beakers with copper ions is 8.\n\nNow, let's calculate the number of beakers without copper ions:\n\n- Total beakers = 22\n- Beakers with copper ions = 8\n- Beakers without copper ions = Total beakers - Beakers with copper ions\n- Beakers without copper ions = 22 - 8 = 14\n\nSo, 14 beakers without copper ions were tested.\n\n#### 14",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2564",
+      "dataset": "gsm8k",
+      "previous_parsed": "4.7E+4",
+      "proposed_parsed": "4.7E+4",
+      "details": {
+        "value": "4.7E+4",
+        "status": "ok",
+        "candidates": [
+          "4.7E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to break it down into smaller steps:\n\n1. Calculate the cost of fixing the racecar after the discount.\n2. Calculate the prize money John keeps after winning the race.\n3. Subtract the cost of fixing the racecar from the prize money to find out how much money John made.\n\nStep 1: Cost of fixing the racecar after the discount\nOriginal cost: $20,000\nDiscount: 20%\nDiscount amount: $20,000 * 20% = $4,000\nCost after discount: $20,000 - $4,000 = $16,000\n\nStep 2: Prize money John keeps after winning the race\nPrize money: $70,000\nPercentage kept: 90%\nAmount kept: $70,000 * 90% = $63,000\n\nStep 3: Calculate the money John made\nMoney made: Amount kept - Cost after discount\nMoney made: $63,000 - $16,000 = $47,000\n\n#### 47000",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2591",
+      "dataset": "gsm8k",
+      "previous_parsed": "48",
+      "proposed_parsed": "48",
+      "details": {
+        "value": "48",
+        "status": "ok",
+        "candidates": [
+          "48"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total number of papayas consumed by Jake, his brother, and his father in one week and then multiply that by 4 to account for 4 weeks.\n\nJake eats 3 papayas per week.\nHis brother eats 5 papayas per week.\nHis father eats 4 papayas per week.\n\nTotal papayas consumed in one week = Jake's consumption + Brother's consumption + Father's consumption\nTotal papayas consumed in one week = 3 + 5 + 4 = 12 papayas\n\nNow, to find out how many papayas Jake needs to buy for 4 weeks, we multiply the weekly consumption by 4:\n\nTotal papayas needed for 4 weeks = 12 papayas/week * 4 weeks = 48 papayas\n\nTherefore, Jake needs to buy 48 papayas from the farmer's market.\n\n#### 48",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2720",
+      "dataset": "gsm8k",
+      "previous_parsed": "12",
+      "proposed_parsed": "12",
+      "details": {
+        "value": "12",
+        "status": "ok",
+        "candidates": [
+          "12"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To find out how many more boxes of biscuits Kaylee needs to sell, we first need to calculate the total number of boxes she has already sold.\n\nShe sold:\n- 12 boxes of lemon biscuits to her aunt\n- 5 boxes of chocolate biscuits to her mother\n- 4 boxes of oatmeal biscuits to a neighbor\n\nTotal boxes sold = 12 + 5 + 4 = 21 boxes\n\nKaylee needs to sell 33 boxes in total. So, the number of boxes she still needs to sell is:\n\n33 (total boxes needed) - 21 (boxes already sold) = 12 boxes\n\nTherefore, Kaylee needs to sell 12 more boxes of biscuits.\n\n#### 12",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-3921",
+      "dataset": "gsm8k",
+      "previous_parsed": "3.87",
+      "proposed_parsed": "3.87",
+      "details": {
+        "value": "3.87",
+        "status": "ok",
+        "candidates": [
+          "3.87"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To find the average number of branches per foot, we need to calculate the total number of branches and the total height of all the trees, then divide the total number of branches by the total height.\n\nTotal number of branches = 200 + 180 + 180 + 153 = 713\nTotal height = 50 + 40 + 60 + 34 = 184\n\nAverage branches per foot = Total number of branches / Total height\nAverage branches per foot = 713 / 184 ≈ 3.87\n\n#### 3.87",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4004",
+      "dataset": "gsm8k",
+      "previous_parsed": "15",
+      "proposed_parsed": "15",
+      "details": {
+        "value": "15",
+        "status": "ok",
+        "candidates": [
+          "15"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how many necklaces John can make, we first need to calculate the total length of wire he has. \n\nJohn buys 3 spools of wire, each 20 feet long. So, the total length of wire is:\n\\[ 3 \\text{ spools} \\times 20 \\text{ feet/spool} = 60 \\text{ feet} \\]\n\nNext, we need to find out how many necklaces he can make with 60 feet of wire, given that it takes 4 feet to make one necklace.\n\n\\[ \\frac{60 \\text{ feet}}{4 \\text{ feet/necklace}} = 15 \\text{ necklaces} \\]\n\nTherefore, John can make 15 necklaces.\n\n#### 15",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4109",
+      "dataset": "gsm8k",
+      "previous_parsed": "5E+2",
+      "proposed_parsed": "5E+2",
+      "details": {
+        "value": "5E+2",
+        "status": "ok",
+        "candidates": [
+          "5E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total distance Kristine traveled.\n\n1. Kristine drove a train for 300 km.\n2. She drove a bus for half the distance of the train, which is 300 km / 2 = 150 km.\n3. After arriving in the city, she took a cab and drove three times fewer kilometers than she rode the bus. Three times fewer means one-third of the bus distance, which is 150 km / 3 = 50 km.\n\nNow, let's add up all the distances:\n\n300 km (train) + 150 km (bus) + 50 km (cab) = 500 km\n\nKristine traveled a total of 500 kilometers to reach her destination.",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4256",
+      "dataset": "gsm8k",
+      "previous_parsed": "7.2E+2",
+      "proposed_parsed": "7.2E+2",
+      "details": {
+        "value": "7.2E+2",
+        "status": "ok",
+        "candidates": [
+          "7.2E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To calculate how much Tim makes in a week, we need to follow these steps:\n\n1. Calculate the daily earnings: Tim does 100 tasks a day, and each task pays $1.2. So, his daily earnings are 100 * $1.2 = $120.\n2. Calculate the weekly earnings: Since he works 6 days a week, his weekly earnings are $120 * 6 = $720.\n\nTherefore, Tim makes $720 a week.\n\n#### 720",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4785",
+      "dataset": "gsm8k",
+      "previous_parsed": "24",
+      "proposed_parsed": "24",
+      "details": {
+        "value": "24",
+        "status": "ok",
+        "candidates": [
+          "24"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Lou runs 3 miles on a track that is 1/4 mile long. So he runs 3 / (1/4) = 3 * 4 = 12 laps.\nRosie runs at twice the speed of Lou, so she runs 2 * 12 = 24 laps.\n\n#### 24",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4800",
+      "dataset": "gsm8k",
+      "previous_parsed": "3.6E+4",
+      "proposed_parsed": "3.6E+4",
+      "details": {
+        "value": "3.6E+4",
+        "status": "ok",
+        "candidates": [
+          "3.6E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to follow these steps:\n\n1. Determine how many phones Aliyah has.\n2. Calculate the total number of phones they have together.\n3. Calculate the total amount of money they have by multiplying the total number of phones by the price per phone.\n\nStep 1: Aliyah has 10 more phones than Vivienne.\nVivienne has 40 phones, so Aliyah has 40 + 10 = 50 phones.\n\nStep 2: Calculate the total number of phones they have together.\nVivienne has 40 phones and Aliyah has 50 phones, so together they have 40 + 50 = 90 phones.\n\nStep 3: Calculate the total amount of money they have.\nEach phone is sold for $400, so the total amount of money they have is 90 * $400 = $36,000.\n\nTherefore, the total amount of money they have together is $36,000.\n\n#### 36000",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4875",
+      "dataset": "gsm8k",
+      "previous_parsed": "6",
+      "proposed_parsed": "6",
+      "details": {
+        "value": "6",
+        "status": "ok",
+        "candidates": [
+          "6"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how many times Tony will fill his 84-ounce water bottle each week, we first need to calculate the total amount of water he drinks in a week.\n\n1. Calculate the total amount of water Tony drinks in a week:\n   - He drinks 72 ounces of water per day.\n   - There are 7 days in a week.\n   - Total weekly water consumption = 72 ounces/day * 7 days/week = 504 ounces/week.\n\n2. Determine how many times he will fill his 84-ounce water bottle in a week:\n   - Total weekly water consumption = 504 ounces.\n   - Size of the water bottle = 84 ounces.\n   - Number of times he will fill the bottle = Total weekly water consumption / Size of the water bottle = 504 ounces / 84 ounces = 6 times.\n\nTherefore, Tony will fill his 84-ounce water bottle 6 times each week.\n\n#### 6",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5348",
+      "dataset": "gsm8k",
+      "previous_parsed": "1.44E+4",
+      "proposed_parsed": "1.44E+4",
+      "details": {
+        "value": "1.44E+4",
+        "status": "ok",
+        "candidates": [
+          "1.44E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To find the area of Blossom's room in square inches, we first need to convert the length from feet to inches. Since there are 12 inches in a foot, we multiply the length in feet by 12:\n\n10 feet * 12 inches/foot = 120 inches\n\nNow that we have the length in inches, we can calculate the area by multiplying the length by the width. Since the room is square, the length and width are the same:\n\nArea = length * width\nArea = 120 inches * 120 inches\nArea = 14,400 square inches\n\nTherefore, the area of Blossom's room is 14,400 square inches.\n\n#### 14,400",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5527",
+      "dataset": "gsm8k",
+      "previous_parsed": "12",
+      "proposed_parsed": "12",
+      "details": {
+        "value": "12",
+        "status": "ok",
+        "candidates": [
+          "12"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, let's break it down step by step:\n\n1. Walter fell past David after falling 4 meters.\n2. He fell an additional three times that depth before hitting the ground, which means he fell 4 * 3 = 12 meters in total.\n3. Walter fell from the eighth platform, so the total height of the scaffolding is 8 * 4 = 32 meters (since he fell 4 meters past David).\n4. The total height of the scaffolding is 32 meters, and Walter fell 12 meters, so David must have been on the 12th platform (since he fell past Walter, who was on the 8th platform).\n\nTherefore, David was on the 12th platform.\n\n#### 12",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5654",
+      "dataset": "gsm8k",
+      "previous_parsed": "135",
+      "proposed_parsed": "135",
+      "details": {
+        "value": "135",
+        "status": "ok",
+        "candidates": [
+          "135"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total practice time for the week.\n\n1. **School Week Practice:**\n   - Daniel practices 15 minutes each day during the school week.\n   - There are 5 school days in a week.\n   - Total practice time during the school week = 15 minutes/day * 5 days = 75 minutes.\n\n2. **Weekend Practice:**\n   - On the weekend, Daniel practices twice as long each day as he does during the school week.\n   - Therefore, he practices 15 minutes * 2 = 30 minutes each day on the weekend.\n   - There are 2 days in the weekend.\n   - Total practice time during the weekend = 30 minutes/day * 2 days = 60 minutes.\n\n3. **Total Practice Time for the Week:**\n   - Total practice time = School Week Practice + Weekend Practice\n   - Total practice time = 75 minutes + 60 minutes = 135 minutes.\n\n#### Numerical Answer:\n135",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5669",
+      "dataset": "gsm8k",
+      "previous_parsed": "6E+2",
+      "proposed_parsed": "6E+2",
+      "details": {
+        "value": "6E+2",
+        "status": "ok",
+        "candidates": [
+          "6E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To calculate the profit, we need to subtract the total expenses from the total revenue.\n\nTotal revenue = $2500\nTotal expenses = Cost of the cow + Cost of food + Cost of vaccination and deworming\nTotal expenses = $600 + ($20/day * 40 days) + $500\nTotal expenses = $600 + $800 + $500\nTotal expenses = $1900\n\nProfit = Total revenue - Total expenses\nProfit = $2500 - $1900\nProfit = $600\n\n#### 600",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-6274",
+      "dataset": "gsm8k",
+      "previous_parsed": "9574",
+      "proposed_parsed": "9574",
+      "details": {
+        "value": "9574",
+        "status": "ok",
+        "candidates": [
+          "9574"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total area of the yard, subtract the area of the sidewalk, and then subtract the area of the flower beds. Finally, we'll subtract the area of the sidewalk and flower beds from the total area of the yard.\n\n1. Calculate the total area of the yard:\n   - Width: 200 feet\n   - Length: 50 feet\n   - Total area = Width * Length = 200 * 50 = 10,000 square feet\n\n2. Calculate the area of the sidewalk:\n   - Width: 3 feet\n   - Length: 50 feet\n   - Area of the sidewalk = Width * Length = 3 * 50 = 150 square feet\n\n3. Calculate the area of the flower beds:\n   - Two flower beds: 4 feet deep by 25 feet long\n   - One flower bed: 10 feet by 12 feet\n   - One flower bed: 7 feet by 8 feet\n   - Total area of the flower beds = (2 * 4 * 25) + (10 * 12) + (7 * 8) = 200 + 120 + 56 = 376 square feet\n\n4. Subtract the area of the sidewalk and flower beds from the total area of the yard:\n   - Total area of the yard: 10,000 square feet\n   - Area of the sidewalk: 150 square feet\n   - Area of the flower beds: 376 square feet\n   - Area to be sodded = Total area of the yard - Area of the sidewalk - Area of the flower beds = 10,000 - 150 - 376 = 9,574 square feet\n\nTherefore, Jill will need 9,574 square feet of sod to cover her yard, minus the sidewalk and flower beds.\n\n#### 9,574",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-668",
+      "dataset": "gsm8k",
+      "previous_parsed": "4E+1",
+      "proposed_parsed": "4E+1",
+      "details": {
+        "value": "4E+1",
+        "status": "ok",
+        "candidates": [
+          "4E+1"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how many building blocks can fit into the box, we need to calculate the volume of both the box and the building block, and then divide the volume of the box by the volume of the building block.\n\nFirst, let's calculate the volume of the box:\nVolume of the box = height × width × length\nVolume of the box = 8 inches × 10 inches × 12 inches\nVolume of the box = 960 cubic inches\n\nNext, let's calculate the volume of the building block:\nVolume of the building block = height × width × length\nVolume of the building block = 3 inches × 2 inches × 4 inches\nVolume of the building block = 24 cubic inches\n\nNow, we divide the volume of the box by the volume of the building block to find out how many building blocks can fit into the box:\nNumber of building blocks = Volume of the box ÷ Volume of the building block\nNumber of building blocks = 960 cubic inches ÷ 24 cubic inches\nNumber of building blocks = 40\n\nTherefore, 40 building blocks can fit into the box.\n\n#### 40",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-7026",
+      "dataset": "gsm8k",
+      "previous_parsed": "36",
+      "proposed_parsed": "36",
+      "details": {
+        "value": "36",
+        "status": "ok",
+        "candidates": [
+          "36"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To calculate Alton's total profit every week, we need to follow these steps:\n\n1. Calculate Alton's weekly earnings from his business.\n2. Subtract the weekly rent from his weekly earnings to find the profit.\n\nStep 1: Calculate weekly earnings from the business.\nAlton earns $8 per day. There are 7 days in a week.\nWeekly earnings = $8/day * 7 days/week = $56/week\n\nStep 2: Subtract the weekly rent from the weekly earnings.\nWeekly rent = $20/week\nProfit = Weekly earnings - Weekly rent = $56/week - $20/week = $36/week\n\nTherefore, Alton's total profit every week is $36.\n\n#### 36",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-909",
+      "dataset": "gsm8k",
+      "previous_parsed": "304",
+      "proposed_parsed": "304",
+      "details": {
+        "value": "304",
+        "status": "ok",
+        "candidates": [
+          "304"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Let's denote the number of dogs as D. According to the problem, there are twice as many frogs as dogs, so we can write:\n\nF = 2D\n\nWe are given that there are 160 frogs, so:\n\n160 = 2D\n\nNow, let's solve for D:\n\nD = 160 / 2\nD = 80\n\nSo, there are 80 dogs in the compound.\n\nNext, we know that the number of cats is 20% less than the number of dogs. Let's denote the number of cats as C. We can write:\n\nC = D - 0.2D\nC = 0.8D\n\nNow, let's substitute the value of D:\n\nC = 0.8 * 80\nC = 64\n\nSo, there are 64 cats in the compound.\n\nFinally, we can calculate the total number of animals in the compound by adding the number of dogs, cats, and frogs:\n\nTotal = D + C + F\nTotal = 80 + 64 + 160\nTotal = 304\n\nTherefore, the total number of animals present in the compound is 304.",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:LEAP_2012_8_10441",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "If a virus kills most of the fruit trees that the lizards rely on, the lizards that will most likely survive are those that can find other types of food. This is because the availability of their primary food source will be significantly reduced, and lizards that can adapt to eating different foods will have a better chance of survival.\n\n#### C",
+      "choices": [
+        "lizards that can climb higher in the fruit trees",
+        "lizards that have darker coloration",
+        "lizards that can find other types of food",
+        "lizards that produce more offspring"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_1998_8_13",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which option is not a major controversial issue associated with the use of nuclear power, let's analyze each choice:\n\nA. The disposal of nuclear waste products - This is a significant issue due to the long-term radioactive nature of the waste, which requires secure storage to prevent environmental contamination.\n\nB. The health hazards in areas surrounding nuclear plants - This is a major concern, as there are risks associated with radiation exposure and potential accidents that could lead to health issues.\n\nC. The thermal pollution of water bodies used for cooling - This is a recognized issue, as the heat released from nuclear plants can affect local ecosystems and aquatic life.\n\nD. The unemployment due to conversion to nuclear power - This is not a primary controversy associated with nuclear power. While the transition to nuclear energy might affect jobs in certain sectors, it does not directly relate to the core issues of nuclear power such as waste management, health risks, and environmental impacts.\n\n#### D",
+      "choices": [
+        "the disposal of nuclear waste products",
+        "the health hazards in areas surrounding nuclear plants",
+        "the thermal pollution of water bodies used for cooling",
+        "the unemployment due to conversion to nuclear power"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2004_9_13",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the primary type of stress a fixed vise exerts on a piece of wood, let's analyze the nature of the vise's action:\n\n1. **Tensile Stress**: This type of stress pulls on the material, trying to elongate it. A vise does not primarily pull the wood apart; it clamps it down.\n\n2. **Shear Stress**: This type of stress acts parallel to the surface of the material, trying to cause one part to slide over another. When a vise is used, it applies force perpendicular to the surface of the wood, trying to hold it in place rather than causing it to slide.\n\n3. **Torsion Stress**: This type of stress twists the material around its axis. A vise does not twist the wood; it clamps it down.\n\n4. **Compression Stress**: This type of stress pushes on the material, trying to reduce its volume. When a vise is used, it applies force perpendicular to the surface of the wood, trying to compress it and hold it firmly in place.\n\nGiven these explanations, the primary type of stress a fixed vise exerts on a piece of wood is compression.\n\n#### D",
+      "choices": [
+        "tensile",
+        "shear",
+        "torsion",
+        "compression"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2011_5_17673",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "When Jose pushes the ends of the two bar magnets together and they move quickly apart, it indicates that the magnets are repelling each other. This repulsion happens because like poles of the magnets (both north or both south) repel each other. \n\nLet's analyze the options:\nA. The north poles of the two magnets are facing each other. This is a possible scenario for repulsion, but it doesn't cover the case where both south poles are facing each other.\nB. One magnet is a north pole and one magnet is a south pole. This would result in attraction, not repulsion.\nC. The ends of magnets repel each other but the centers attract. This is a general statement about magnetic fields but does not directly explain the immediate repulsion observed.\nD. One magnet is storing energy and one magnet is releasing energy. This is not a relevant explanation for the repulsion observed.\n\nGiven the immediate repulsion observed, the best explanation is that the north poles of the two magnets are facing each other, or both south poles are facing each other, leading to repulsion.\n\n#### A",
+      "choices": [
+        "The north poles of the two magnets are facing each other.",
+        "One magnet is a north pole and one magnet is a south pole.",
+        "The ends of magnets repel each other but the centers attract.",
+        "One magnet is storing energy and one magnet is releasing energy."
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2013_8_29432",
+      "dataset": "arc",
+      "previous_parsed": "B",
+      "proposed_parsed": "B",
+      "details": {
+        "value": "B",
+        "status": "ok",
+        "candidates": [
+          "B"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which part of a plant cell has a function most similar to the function of an animal skeleton, we need to consider the primary roles of each option:\n\nA. **Cell membrane**: This is a flexible barrier that controls what enters and exits the cell. It does not provide structural support like a skeleton.\n\nB. **Cell wall**: This is a rigid layer outside the cell membrane that provides structural support and protection. It is analogous to the function of an animal skeleton, which provides support and protection to the body.\n\nC. **Chloroplast**: This organelle is involved in photosynthesis, converting light energy into chemical energy. It does not provide structural support.\n\nD. **Nucleus**: This is the control center of the cell, containing genetic material. It does not provide structural support.\n\nGiven this analysis, the cell wall (B) is the part of the plant cell that most closely resembles the function of an animal skeleton, as it provides structural support and protection.\n\n#### B",
+      "choices": [
+        "cell membrane",
+        "cell wall",
+        "chloroplast",
+        "nucleus"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MDSA_2008_5_24",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Recycling paper has several positive environmental impacts. One of the most significant is that it reduces the need to cut down trees. Trees are essential for absorbing carbon dioxide and producing oxygen, which helps mitigate climate change. By recycling paper, fewer trees need to be harvested, preserving forests and their ecological benefits.\n\nLet's examine the options:\nA. Reduces air pollution - While recycling can reduce air pollution by decreasing the need for paper production, this is not the most direct effect of recycling paper.\nB. Increases soil erosion - Recycling paper does not increase soil erosion; in fact, it can help prevent it by reducing the need for deforestation.\nC. Reduces trees that are cut - This is a direct and significant benefit of recycling paper. By reusing paper, fewer trees need to be cut down, preserving forests and their ecological functions.\nD. Increases habitat destruction - Recycling paper does not contribute to habitat destruction; it actually helps preserve natural habitats by reducing the need for deforestation.\n\nGiven the options, the most accurate answer is C. Reduces trees that are cut.\n\n#### C",
+      "choices": [
+        "reduces air pollution",
+        "increases soil erosion",
+        "reduces trees that are cut",
+        "increases habitat destruction"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_184013",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which of the given events would be the least destructive to the land, let's analyze each option:\n\nA. A magnitude 7.2 earthquake: Earthquakes can cause significant damage to the land, including ground shaking, landslides, and fault ruptures. The intensity of the damage depends on the location and geological conditions, but it can be substantial.\n\nB. A tropical storm surge: Storm surges can cause severe flooding and erosion, leading to significant destruction of coastal and low-lying areas. The damage can be extensive, especially in densely populated regions.\n\nC. An electrical storm: While electrical storms can cause power outages, lightning strikes, and other disruptions, they generally do not cause physical destruction to the land itself. The impact is primarily on infrastructure and people, not the land.\n\nD. A volcanic eruption: Volcanic eruptions can be highly destructive, causing lava flows, ash falls, and pyroclastic flows that can devastate large areas of land. The long-term effects can include the formation of new land but also significant destruction.\n\nComparing these, an electrical storm (C) would be the least destructive to the land, as it primarily affects infrastructure and people rather than causing physical damage to the land itself.\n\n#### C",
+      "choices": [
+        "a magnitude 7.2 earthquake",
+        "a tropical storm surge",
+        "an electrical storm",
+        "a volcanic eruption"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_412551",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "In a habitat with dark-colored trees, the grey screech owl would have an advantage in hiding from predators and prey. The grey feathers would blend more effectively with the dark bark, providing better camouflage compared to the red feathers, which would stand out more.\n\n#### D",
+      "choices": [
+        "nesting",
+        "feeding",
+        "breeding",
+        "hiding"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7044100",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Soil nutrients can be depleted in agricultural ground through various means, and we need to analyze each option to determine which one directly depletes soil nutrients:\n\nA. Overgrazing: While overgrazing can lead to soil erosion and degradation, it does not directly deplete soil nutrients. Grazing animals consume plant material, but the primary nutrient loss is from the removal of vegetation rather than the depletion of soil nutrients.\n\nB. Wind erosion: Wind erosion can remove topsoil, which contains a significant amount of organic matter and nutrients. However, this process does not directly deplete the nutrients; it merely redistributes them, potentially leading to nutrient loss if the soil is not replenished.\n\nC. Increased irrigating: Excessive irrigation can lead to nutrient leaching, where water carries soluble nutrients (like nitrogen and phosphorus) below the root zone, making them unavailable to plants. This can deplete the soil of these essential nutrients over time.\n\nD. Increased fertilization: While this might seem counterintuitive, over-fertilization can lead to nutrient imbalances and even toxicity, which can harm plant growth and indirectly deplete soil nutrients as plants struggle to absorb the correct balance of nutrients. Additionally, over-fertilization can lead to the loss of some nutrients through leaching and runoff.\n\nGiven these analyses, the most direct way soil nutrients can be depleted is through increased irrigating, as it leads to nutrient leaching.\n\n#### C",
+      "choices": [
+        "overgrazing",
+        "wind erosion",
+        "increased irrigating",
+        "increased fertilization"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7154263",
+      "dataset": "arc",
+      "previous_parsed": "B",
+      "proposed_parsed": "B",
+      "details": {
+        "value": "B",
+        "status": "ok",
+        "candidates": [
+          "B"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "If the population of phytoplankton was destroyed, several ecological and environmental changes would occur. Phytoplankton play a crucial role in the carbon cycle by absorbing carbon dioxide during photosynthesis. This process helps to mitigate the greenhouse effect and contributes to the production of oxygen.\n\nLet's analyze each option:\n\nA. Sea temperatures would decrease.\n- Phytoplankton do not directly control sea temperatures. Temperature changes are influenced by various factors including solar radiation, ocean currents, and atmospheric conditions. The destruction of phytoplankton would not directly cause a decrease in sea temperatures.\n\nB. Greenhouse gases would increase.\n- Phytoplankton absorb carbon dioxide, a greenhouse gas, during photosynthesis. If they were destroyed, the amount of carbon dioxide in the atmosphere would increase, leading to higher levels of greenhouse gases.\n\nC. Atmospheric oxygen would increase.\n- Phytoplankton produce oxygen as a byproduct of photosynthesis. The destruction of phytoplankton would result in a decrease, not an increase, of atmospheric oxygen.\n\nD. Sea levels would drastically decrease.\n- The destruction of phytoplankton would not directly cause a drastic decrease in sea levels. Sea levels are influenced by factors such as ice melt, water temperature, and ocean currents.\n\nGiven the analysis, the most likely outcome of destroying the phytoplankton population is an increase in greenhouse gases.\n\n#### B",
+      "choices": [
+        "Sea temperatures would decrease.",
+        "Greenhouse gases would increase.",
+        "Atmospheric oxygen would increase.",
+        "Sea levels would drastically decrease."
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7162838",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "In this experiment, the researchers are testing the effects of different supplements on the memory and motor skills of laboratory rats. The independent (manipulated) variable is the one that is changed or manipulated by the researchers to observe its effect on the dependent variables (memory and motor skills tests).\n\nLet's analyze each option:\nA. The motor skills test - This is a dependent variable because it is the outcome being measured.\nB. The aging process - This is not directly manipulated in the experiment; it is a factor that could influence the results but is not the independent variable.\nC. The memory test - Similar to the motor skills test, this is a dependent variable.\nD. The supplements - This is the variable that is being manipulated (blueberries, strawberries, or spinach). The type of supplement given to the rats is what the researchers are changing to observe its effect on the rats' memory and motor skills.\n\nTherefore, the independent variable is the supplements.\n\n#### D",
+      "choices": [
+        "the motor skills test",
+        "the aging process",
+        "the memory test",
+        "the supplements"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7207410",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "Storm chasers contribute significantly to the study of storms by collecting data at the beginning of storms, which is crucial for understanding their formation and behavior. This data includes various meteorological measurements such as temperature, humidity, wind speed, and direction, which are essential for validating and modifying storm formation theories.\n\nThe other options are less relevant:\n- A. Their views of storm damages are important but do not directly modify theories of storm formation.\n- B. Personal experiences in storms, while valuable, do not provide the systematic data needed to modify theories.\n- D. Enthusiasm, while important for motivation, does not add to the scientific knowledge base.\n\nTherefore, the most significant contribution of storm chasers to modifying theories of storm formation is their data collected at the beginning of storms.\n\n#### C",
+      "choices": [
+        "their views of storm damages",
+        "their personal experiences in storms",
+        "their data collected at the beginning of storms",
+        "their enthusiasm for studying different storms"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7221095",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine which of the given options is an abiotic element in an ecosystem, we need to understand the difference between biotic and abiotic factors. Biotic factors are living components of an ecosystem, such as plants, animals, and microorganisms. Abiotic factors, on the other hand, are non-living components, such as water, sunlight, temperature, and soil.\n\nLet's analyze each option:\n\nA. The average yearly rainfall in the ecosystem: This is a non-living factor that affects the ecosystem. Rainfall is a key abiotic factor as it influences water availability, which is crucial for plant growth and overall ecosystem health.\n\nB. The types of producers found in the ecosystem: Producers, such as plants, are living organisms and thus biotic factors.\n\nC. The size of a predator population in the ecosystem: This refers to the number of living organisms, making it a biotic factor.\n\nD. The microorganisms living in the soil of the ecosystem: Microorganisms are living organisms and therefore biotic factors.\n\nGiven this analysis, the only option that represents an abiotic element is A, the average yearly rainfall in the ecosystem.\n\n#### A",
+      "choices": [
+        "the average yearly rainfall in the ecosystem",
+        "the types of producers found in the ecosystem",
+        "the size of a predator population in the ecosystem",
+        "the microorganisms living in the soil of the ecosystem"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7233660",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how the nature of plate motion limits possible changes in sea level, we need to consider the scale and dynamics of plate tectonics.\n\n1. **Scale of Plate Motion**: Plate tectonics involve the movement of large, rigid plates on the Earth's surface. While these movements can be significant, they are generally slow and occur over vast areas. The changes in sea level due to plate motion would be gradual and not abrupt.\n\n2. **Impact on Sea Level**: The movement of plates can affect the distribution of water by changing the shape and volume of ocean basins. However, the overall volume of water on Earth remains constant. Any change in one basin would be offset by changes in another, maintaining the global sea level.\n\n3. **Options Analysis**:\n   - **A. by making only small changes**: This is not necessarily true. Plate motion can cause significant changes in the shape and volume of ocean basins.\n   - **B. by changing only a few specific ocean basins**: While plate motion can affect specific basins, it does not limit changes to just a few.\n   - **C. by causing changes to occur at very slow rates**: This is true. Plate motion is a slow process, and the changes in sea level would be gradual.\n   - **D. by causing paired changes with equal and opposite effects**: This is also true. The changes in one basin are typically balanced by changes in another, maintaining overall sea level.\n\nGiven the nature of plate motion, the most accurate answer is that changes in sea level due to plate motion would occur at very slow rates and would be balanced by paired changes with equal and opposite effects.\n\n#### C",
+      "choices": [
+        "by making only small changes",
+        "by changing only a few specific ocean basins",
+        "by causing changes to occur at very slow rates",
+        "by causing paired changes with equal and opposite effects"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7236023",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to consider the Coriolis effect and the general circulation patterns in a low-pressure system in the Northern Hemisphere. \n\n1. **Coriolis Effect**: In the Northern Hemisphere, the Coriolis effect causes moving objects to be deflected to the right. This means that air moving outward from a low-pressure system will be deflected to the right.\n\n2. **General Circulation in a Low-Pressure System**: In a low-pressure system, air moves inward towards the center, then rises, and moves outward at higher altitudes. As the air moves outward, it cools and sinks, but due to the Coriolis effect, this outward-moving air will be deflected to the right.\n\nGiven these points, the air particles at 1000 meters, moving outward from the low-pressure center, will move down and to the right.\n\n#### D",
+      "choices": [
+        "Air particles move up and to the left.",
+        "Air particles move up and to the right.",
+        "Air particles move down and to the left.",
+        "Air particles move down and to the right."
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7238963",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the possible allele combinations in the zygote, we need to consider the genotypes of the parents and the rules of Mendelian inheritance.\n\n- The man has the genotype cc.\n- The woman has the genotype Cc.\n\nWhen the man (cc) and the woman (Cc) produce a zygote, the man will contribute a c allele, and the woman can contribute either a C or a c allele.\n\nLet's break it down:\n\n1. The man will always contribute a c allele.\n2. The woman has a 50% chance of contributing a C allele and a 50% chance of contributing a c allele.\n\nTherefore, the possible combinations in the zygote are:\n- If the woman contributes a C, the zygote will have the genotype Cc.\n- If the woman contributes a c, the zygote will have the genotype cc.\n\nThus, the possible allele combinations in the zygote are Cc or cc.\n\n#### A",
+      "choices": [
+        "Cc or cc",
+        "CC or Cc",
+        "CC only",
+        "Cc only"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7242743",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The process of post-translational modification, packaging, and directing proteins to their appropriate destinations involves the endoplasmic reticulum (ER) and the Golgi apparatus. The endoplasmic reticulum is primarily responsible for the initial folding and modification of proteins, and it can be categorized into the rough ER, where ribosomes are attached and synthesize proteins that require further modification. The Golgi apparatus then modifies, packages, and sorts these proteins for transport to their final destinations.\n\n- **Endoplasmic Reticulum (A)**: This is where the initial folding and some modifications of proteins occur, especially for those destined for secretion or transport to other organelles.\n- **Lysosomes (B)**: These organelles are involved in the degradation of proteins and other macromolecules, not in their synthesis, modification, or transport.\n- **Mitochondria (C)**: These organelles are involved in energy production through cellular respiration and do not play a direct role in the modification and transport of proteins.\n- **Golgi Apparatus (D)**: This organelle modifies, packages, and sorts proteins for transport to their final destinations, but it does not initiate the synthesis or extensive modification of proteins.\n\nGiven the roles of these organelles, the endoplasmic reticulum is the primary structural component involved in the synthesis and initial modification of proteins.\n\n#### A",
+      "choices": [
+        "endoplasmic reticulum",
+        "lysosomes",
+        "mitochondria",
+        "Golgi apparatus"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7246995",
+      "dataset": "arc",
+      "previous_parsed": "C",
+      "proposed_parsed": "C",
+      "details": {
+        "value": "C",
+        "status": "ok",
+        "candidates": [
+          "C"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the correct type of energy transformation used by plant cells to bring nutrient molecules inside the cell membrane, we need to consider the process of active transport. Active transport involves moving molecules against their concentration gradient, which requires energy. In plant cells, this energy is typically provided by the hydrolysis of adenosine triphosphate (ATP), a process that converts chemical energy stored in ATP into the energy needed for the transport.\n\nLet's analyze the options:\n\nA. Thermal energy to kinetic energy: This transformation involves heat energy being converted into the energy of motion. This is not directly related to the energy used in active transport.\n\nB. Potential energy to light energy: This transformation involves converting stored potential energy into light energy, which is not relevant to the energy used in active transport.\n\nC. Chemical energy to kinetic energy: This transformation involves the energy stored in chemical bonds (chemical energy) being converted into the energy of motion (kinetic energy). This is the correct process, as ATP's chemical energy is used to power the active transport of nutrients.\n\nD. Kinetic energy to potential energy: This transformation involves the energy of motion being converted into stored potential energy, which is not the process used in active transport.\n\nGiven the analysis, the correct answer is C. \n\n#### C",
+      "choices": [
+        "thermal energy to kinetic energy",
+        "potential energy to light energy",
+        "chemical energy to kinetic energy",
+        "kinetic energy to potential energy"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7269238",
+      "dataset": "arc",
+      "previous_parsed": "D",
+      "proposed_parsed": "D",
+      "details": {
+        "value": "D",
+        "status": "ok",
+        "candidates": [
+          "D"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine the most renewable fuel for a diesel engine, we need to consider the sustainability and renewability of each option:\n\nA. Conventional diesel fuel: This is derived from petroleum, which is a non-renewable resource. Therefore, it is not a renewable fuel.\n\nB. Distilled kerosene: Similar to conventional diesel, kerosene is derived from petroleum and is not a renewable fuel.\n\nC. Conventionally produced vegetable oil: While vegetable oil can be derived from plants, the conventional production methods often involve intensive farming practices that can be harmful to the environment. Additionally, the production of vegetable oil can compete with food crops for land, potentially leading to deforestation and other environmental issues.\n\nD. Organically produced vegetable oil: This option is derived from plants and is produced using organic farming methods, which are generally more sustainable and environmentally friendly. Organic farming practices avoid the use of synthetic pesticides and fertilizers, reduce soil erosion, and promote biodiversity. This makes organically produced vegetable oil a more renewable and sustainable fuel option compared to the others.\n\nGiven the above reasoning, the most renewable fuel for a diesel engine is organically produced vegetable oil.\n\n#### D",
+      "choices": [
+        "conventional diesel fuel",
+        "distilled kerosene",
+        "conventionally produced vegetable oil",
+        "organically produced vegetable oil"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_SC_400172",
+      "dataset": "arc",
+      "previous_parsed": "A",
+      "proposed_parsed": "A",
+      "details": {
+        "value": "A",
+        "status": "ok",
+        "candidates": [
+          "A"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "The scientist who claimed that Earth was the center of the universe is Aristotle. Aristotle's geocentric model, which placed Earth at the center of the universe, was widely accepted in the ancient world and influenced many thinkers, including Ptolemy, before being challenged by Copernicus.\n\n#### A",
+      "choices": [
+        "Aristotle",
+        "Copernicus",
+        "Einstein",
+        "Newton"
+      ]
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-213",
+      "dataset": "gsm8k",
+      "previous_parsed": "2.5E+2",
+      "proposed_parsed": "2.5E+2",
+      "details": {
+        "value": "2.5E+2",
+        "status": "ok",
+        "candidates": [
+          "2.5E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total number of tomato seeds planted by Mike and Ted in both the morning and the afternoon.\n\nFirst, let's calculate the number of seeds each planted in the morning:\n- Mike planted 50 seeds in the morning.\n- Ted planted twice as much as Mike, so Ted planted \\(2 \\times 50 = 100\\) seeds in the morning.\n\nNext, let's calculate the number of seeds each planted in the afternoon:\n- Mike planted 60 seeds in the afternoon.\n- Ted planted 20 fewer seeds than Mike, so Ted planted \\(60 - 20 = 40\\) seeds in the afternoon.\n\nNow, we sum up the seeds planted by each person:\n- Total seeds planted by Mike: \\(50 + 60 = 110\\)\n- Total seeds planted by Ted: \\(100 + 40 = 140\\)\n\nFinally, we add the totals for both Mike and Ted to find the overall total:\n- Total seeds planted by both: \\(110 + 140 = 250\\)\n\n#### 250",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-231",
+      "dataset": "gsm8k",
+      "previous_parsed": "7",
+      "proposed_parsed": "7",
+      "details": {
+        "value": "7",
+        "status": "ok",
+        "candidates": [
+          "7"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to determine how many beakers without copper ions were tested, given that 45 drops were used and 8 beakers with copper ions were found.\n\nFirst, let's calculate the number of beakers tested in total. Since 45 drops were used and each beaker is tested by 3 drops, the total number of beakers tested is:\n\\[ \\frac{45 \\text{ drops}}{3 \\text{ drops/beaker}} = 15 \\text{ beakers} \\]\n\nOut of these 15 beakers, 8 have copper ions. Therefore, the number of beakers without copper ions that were tested is:\n\\[ 15 \\text{ beakers} - 8 \\text{ beakers with copper ions} = 7 \\text{ beakers without copper ions} \\]\n\n#### 7",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2564",
+      "dataset": "gsm8k",
+      "previous_parsed": "4.7E+4",
+      "proposed_parsed": "4.7E+4",
+      "details": {
+        "value": "4.7E+4",
+        "status": "ok",
+        "candidates": [
+          "4.7E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to follow a series of steps to calculate John's net profit from fixing and racing the car.\n\n1. **Calculate the cost after the discount:**\n   - The original cost to fix the car is $20,000.\n   - John gets a 20% discount, so he pays 80% of the original cost.\n   - \\( 20,000 \\times 0.80 = 16,000 \\)\n\n2. **Calculate the prize money John keeps:**\n   - The prize for the race is $70,000.\n   - John keeps 90% of the prize money.\n   - \\( 70,000 \\times 0.90 = 63,000 \\)\n\n3. **Calculate the net profit:**\n   - Net profit is the prize money John keeps minus the cost to fix the car.\n   - \\( 63,000 - 16,000 = 47,000 \\)\n\n#### 47000",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2591",
+      "dataset": "gsm8k",
+      "previous_parsed": "48",
+      "proposed_parsed": "48",
+      "details": {
+        "value": "48",
+        "status": "ok",
+        "candidates": [
+          "48"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total number of papayas consumed by Jake, his brother, and his father over 4 weeks.\n\n1. First, let's find out how many papayas each person eats in one week:\n   - Jake eats 3 papayas per week.\n   - His brother eats 5 papayas per week.\n   - His father eats 4 papayas per week.\n\n2. Next, we calculate the total number of papayas each person eats in 4 weeks:\n   - Jake: \\(3 \\text{ papayas/week} \\times 4 \\text{ weeks} = 12 \\text{ papayas}\\)\n   - His brother: \\(5 \\text{ papayas/week} \\times 4 \\text{ weeks} = 20 \\text{ papayas}\\)\n   - His father: \\(4 \\text{ papayas/week} \\times 4 \\text{ weeks} = 16 \\text{ papayas}\\)\n\n3. Now, we add up the total number of papayas consumed by all three over 4 weeks:\n   - Total papayas: \\(12 \\text{ (Jake)} + 20 \\text{ (brother)} + 16 \\text{ (father)} = 48 \\text{ papayas}\\)\n\n####48",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2720",
+      "dataset": "gsm8k",
+      "previous_parsed": "12",
+      "proposed_parsed": "12",
+      "details": {
+        "value": "12",
+        "status": "ok",
+        "candidates": [
+          "12"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how many more boxes of biscuits Kaylee needs to sell, we first need to calculate the total number of boxes she has already sold.\n\n1. Kaylee sold 12 boxes of lemon biscuits to her aunt.\n2. She sold 5 boxes of chocolate biscuits to her mother.\n3. She sold 4 boxes of oatmeal biscuits to a neighbor.\n\nNow, we add these quantities together to find the total number of boxes sold so far:\n\n\\[ 12 + 5 + 4 = 21 \\]\n\nKaylee's goal is to sell 33 boxes of biscuits. To find out how many more boxes she needs to sell, we subtract the number of boxes she has already sold from her goal:\n\n\\[ 33 - 21 = 12 \\]\n\n####12",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-3921",
+      "dataset": "gsm8k",
+      "previous_parsed": "3.88",
+      "proposed_parsed": "3.88",
+      "details": {
+        "value": "3.88",
+        "status": "ok",
+        "candidates": [
+          "3.88"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To find the average number of branches per foot for the trees Daisy climbed, we need to follow these steps:\n\n1. Calculate the total number of branches.\n2. Calculate the total height of the trees.\n3. Divide the total number of branches by the total height to find the average branches per foot.\n\nLet's start with the first step:\n\n1. **Total number of branches:**\n   - First tree: 200 branches\n   - Second tree: 180 branches\n   - Third tree: 180 branches\n   - Fourth tree: 153 branches\n\n   Total branches = 200 + 180 + 180 + 153 = 713 branches\n\n2. **Total height of the trees:**\n   - First tree: 50 feet\n   - Second tree: 40 feet\n   - Third tree: 60 feet\n   - Fourth tree: 34 feet\n\n   Total height = 50 + 40 + 60 + 34 = 184 feet\n\n3. **Average branches per foot:**\n   \\[\n   \\text{Average branches per foot} = \\frac{\\text{Total branches}}{\\text{Total height}} = \\frac{713}{184} \\approx 3.88\n   \\]\n\n#### 3.88",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4004",
+      "dataset": "gsm8k",
+      "previous_parsed": "15",
+      "proposed_parsed": "15",
+      "details": {
+        "value": "15",
+        "status": "ok",
+        "candidates": [
+          "15"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total length of wire John has.\n2. Determine how many necklaces can be made from the total length of wire.\n\nStep 1: Calculate the total length of wire.\nJohn buys 3 spools of wire, each 20 feet long. Therefore, the total length of wire is:\n\\[ 3 \\text{ spools} \\times 20 \\text{ feet per spool} = 60 \\text{ feet} \\]\n\nStep 2: Determine how many necklaces can be made.\nEach necklace requires 4 feet of wire. To find out how many necklaces can be made from 60 feet of wire, we divide the total length of wire by the length required for one necklace:\n\\[ 60 \\text{ feet} \\div 4 \\text{ feet per necklace} = 15 \\text{ necklaces} \\]\n\n####15",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4109",
+      "dataset": "gsm8k",
+      "previous_parsed": "5E+2",
+      "proposed_parsed": "5E+2",
+      "details": {
+        "value": "5E+2",
+        "status": "ok",
+        "candidates": [
+          "5E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total distance Kristine traveled by train, bus, and cab.\n\n1. **Train Distance**: Kristine traveled 300 km by train.\n2. **Bus Distance**: She traveled half the distance of the train by bus, which is \\( \\frac{300}{2} = 150 \\) km.\n3. **Cab Distance**: She traveled three times fewer kilometers by cab than by bus. This means she traveled \\( \\frac{150}{3} = 50 \\) km by cab.\n\nNow, we sum up all the distances:\n- Train: 300 km\n- Bus: 150 km\n- Cab: 50 km\n\nTotal distance = 300 km + 150 km + 50 km = 500 km\n\n####500",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4256",
+      "dataset": "gsm8k",
+      "previous_parsed": "7.2E+2",
+      "proposed_parsed": "7.2E+2",
+      "details": {
+        "value": "7.2E+2",
+        "status": "ok",
+        "candidates": [
+          "7.2E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total earnings Tim makes in a week based on the number of tasks he completes and the payment per task.\n\n1. First, we determine how many tasks Tim completes in a day:\n   - Tim does 100 tasks a day.\n\n2. Next, we calculate the total number of tasks he completes in a week:\n   - Since he works 6 days a week, the total number of tasks in a week is \\(100 \\text{ tasks/day} \\times 6 \\text{ days/week} = 600 \\text{ tasks/week}\\).\n\n3. Now, we calculate his earnings per week:\n   - Each task pays $1.2, so for 600 tasks, his earnings are \\(600 \\text{ tasks} \\times \\$1.2/\\text{task} = \\$720\\).\n\n#### 720",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4785",
+      "dataset": "gsm8k",
+      "previous_parsed": "24",
+      "proposed_parsed": "24",
+      "details": {
+        "value": "24",
+        "status": "ok",
+        "candidates": [
+          "24"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to determine how many times Rosie circles the track during their workout.\n\nFirst, let's find out how many times Lou circles the track. The track is one-quarter of a mile long, and Lou runs three miles each day. To find the number of laps Lou completes, we divide the total distance he runs by the length of the track:\n\n\\[\n\\text{Number of laps Lou runs} = \\frac{3 \\text{ miles}}{0.25 \\text{ miles per lap}} = 12 \\text{ laps}\n\\]\n\nSince Rosie runs at twice the speed of Lou, she will complete twice as many laps in the same amount of time. Therefore, we multiply the number of laps Lou runs by 2 to find the number of laps Rosie runs:\n\n\\[\n\\text{Number of laps Rosie runs} = 12 \\text{ laps} \\times 2 = 24 \\text{ laps}\n\\]\n\nThus, Rosie circles the track 24 times during their workout.\n\n####24",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4800",
+      "dataset": "gsm8k",
+      "previous_parsed": "3.6E+4",
+      "proposed_parsed": "3.6E+4",
+      "details": {
+        "value": "3.6E+4",
+        "status": "ok",
+        "candidates": [
+          "3.6E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "First, we need to determine how many phones Aliyah has. We know that Aliyah has 10 more phones than Vivienne, and Vivienne has 40 phones. Therefore, we can calculate the number of phones Aliyah has as follows:\n\n\\[ \\text{Number of phones Aliyah has} = \\text{Number of phones Vivienne has} + 10 = 40 + 10 = 50 \\]\n\nNext, we need to find the total number of phones both sisters have together:\n\n\\[ \\text{Total number of phones} = \\text{Number of phones Aliyah has} + \\text{Number of phones Vivienne has} = 50 + 40 = 90 \\]\n\nNow, we need to calculate the total amount of money they will have if they sell all their phones at $400 each:\n\n\\[ \\text{Total amount of money} = \\text{Total number of phones} \\times \\text{Price per phone} = 90 \\times 400 = 36000 \\]\n\n####36000",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4875",
+      "dataset": "gsm8k",
+      "previous_parsed": "6",
+      "proposed_parsed": "6",
+      "details": {
+        "value": "6",
+        "status": "ok",
+        "candidates": [
+          "6"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to determine how many times Tony will fill his 84-ounce water bottle each week, given that he drinks 72 ounces of water per day.\n\nFirst, we calculate the total amount of water Tony drinks in a week:\n\\[ 72 \\text{ ounces/day} \\times 7 \\text{ days/week} = 504 \\text{ ounces/week} \\]\n\nNext, we need to find out how many times he will fill his 84-ounce bottle to get 504 ounces of water:\n\\[ \\frac{504 \\text{ ounces}}{84 \\text{ ounces/bottle}} = 6 \\]\n\nTherefore, Tony will fill his 84-ounce water bottle 6 times each week. \n\n####6",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5348",
+      "dataset": "gsm8k",
+      "previous_parsed": "1.44E+4",
+      "proposed_parsed": "1.44E+4",
+      "details": {
+        "value": "1.44E+4",
+        "status": "ok",
+        "candidates": [
+          "1.44E+4"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To find the area of Blossom's room in square inches, we need to follow these steps:\n\n1. **Convert the length of the room from feet to inches:**\n   - Since there are 12 inches in a foot, and the room is 10 feet long in each direction, we multiply 10 feet by 12 inches per foot.\n   - \\( 10 \\text{ feet} \\times 12 \\text{ inches/foot} = 120 \\text{ inches} \\).\n\n2. **Calculate the area in square inches:**\n   - The room is a square with each side measuring 120 inches.\n   - The area of a square is given by the formula \\( \\text{side} \\times \\text{side} \\).\n   - Therefore, the area is \\( 120 \\text{ inches} \\times 120 \\text{ inches} \\).\n\n3. **Perform the multiplication:**\n   - \\( 120 \\times 120 = 14400 \\).\n\n#### 14400",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5527",
+      "dataset": "gsm8k",
+      "previous_parsed": "7",
+      "proposed_parsed": "7",
+      "details": {
+        "value": "7",
+        "status": "ok",
+        "candidates": [
+          "7"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to determine the height difference between platforms and then figure out which platform David was on.\n\n1. **Determine the total fall distance:**\n   - Walter fell 4 meters and then fell for an additional three times that depth.\n   - Additional fall distance: \\(3 \\times 4 = 12\\) meters.\n   - Total fall distance: \\(4 + 12 = 16\\) meters.\n\n2. **Determine the height difference between platforms:**\n   - Walter fell from the 8th platform to the ground, covering 16 meters.\n   - Since the platforms are evenly spaced, the height difference between each platform is the total fall distance divided by the number of intervals (which is 7, since he fell from the 8th to the ground, making 7 intervals).\n   - Height difference per platform: \\( \\frac{16}{7} \\) meters.\n\n3. **Determine David's platform:**\n   - Walter fell past David after falling 4 meters.\n   - Since the height difference per platform is \\( \\frac{16}{7} \\) meters, we can find out how many platforms he passed by dividing 4 meters by the height difference.\n   - Number of platforms passed: \\( \\frac{4}{\\frac{16}{7}} = \\frac{4 \\times 7}{16} = \\frac{28}{16} = 1.75 \\).\n   - Since the number of platforms must be a whole number, and he passed 1.75 platforms, he passed 1 full platform and part of another, meaning he was on the 7th platform when he was passed.\n\n#### 7",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5654",
+      "dataset": "gsm8k",
+      "previous_parsed": "135",
+      "proposed_parsed": "135",
+      "details": {
+        "value": "135",
+        "status": "ok",
+        "candidates": [
+          "135"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to calculate the total practice time for both the school week and the weekend, and then sum these times.\n\n1. **School Week Practice:**\n   - Daniel practices for 15 minutes each day.\n   - There are 5 days in the school week.\n   - Total practice time for the school week = 15 minutes/day * 5 days = 75 minutes.\n\n2. **Weekend Practice:**\n   - On the weekend, he practices twice as long each day as during the school week.\n   - Therefore, he practices 15 minutes * 2 = 30 minutes each day on the weekend.\n   - There are 2 days in the weekend.\n   - Total practice time for the weekend = 30 minutes/day * 2 days = 60 minutes.\n\n3. **Total Weekly Practice:**\n   - Total practice time for the whole week = School week practice + Weekend practice\n   - Total practice time = 75 minutes + 60 minutes = 135 minutes.\n\n#### 135",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5669",
+      "dataset": "gsm8k",
+      "previous_parsed": "6E+2",
+      "proposed_parsed": "6E+2",
+      "details": {
+        "value": "6E+2",
+        "status": "ok",
+        "candidates": [
+          "6E+2"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To calculate Jett's profit, we need to determine his total expenses and subtract them from the selling price of the cow.\n\n1. **Initial Cost of the Cow:**\n   - Jett bought the cow for $600.\n\n2. **Daily Food Cost:**\n   - Jett spent $20 per day on food for 40 days.\n   - Total food cost = $20/day * 40 days = $800.\n\n3. **Vaccination and Deworming Cost:**\n   - Jett spent $500 on vaccination and deworming.\n\n4. **Total Expenses:**\n   - Total expenses = Initial cost + Food cost + Vaccination and deworming cost\n   - Total expenses = $600 + $800 + $500 = $1900.\n\n5. **Selling Price:**\n   - Jett sold the cow for $2500.\n\n6. **Profit Calculation:**\n   - Profit = Selling price - Total expenses\n   - Profit = $2500 - $1900 = $600.\n\n#### 600",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-6274",
+      "dataset": "gsm8k",
+      "previous_parsed": "4",
+      "proposed_parsed": null,
+      "details": {
+        "value": null,
+        "status": "invalid",
+        "candidates": []
+      },
+      "changed": true,
+      "answer_raw": "To solve this problem, we need to calculate the total area of the front yard and then subtract the areas of the sidewalk and the flower beds.\n\n1. **Calculate the total area of the front yard:**\n   \\[\n   \\text{Total area} = \\text{width} \\times \\text{length} = 200 \\, \\text{feet} \\times 50 \\, \\text{feet} = 10000 \\, \\text{square feet}\n   \\]\n\n2. **Calculate the area of the sidewalk:**\n   \\[\n   \\text{Sidewalk area} = \\text{width} \\times \\text{length} = 3 \\, \\text{feet} \\times 50 \\, \\text{feet} = 150 \\, \\text{square feet}\n   \\]\n\n3. **Calculate the area of the flower beds:**\n   - Two flower beds in front of the house:\n     \\[\n     \\text{Area of one flower bed} = 4 \\, \\text{feet} \\times 25 \\, \\text{feet} = 100 \\, \\text{square feet}\n     \\]\n     \\[\n     \\text{Total area of two flower beds} = 2 \\times 100 \\, \\text{square feet} = 200 \\, \\text{square feet}\n     \\]\n   - One flower bed:\n     \\[\n     \\text{Area} = 10 \\, \\text{feet} \\times 12 \\, \\text{feet} = 120 \\, \\text{square feet}\n     \\]\n   - One flower bed:\n     \\[\n     \\text{Area} = 7 \\, \\text{feet} \\times 8 \\, \\text{feet} = 56 \\, \\text{square feet}\n     \\]\n   - Total area of all flower beds:\n     \\[\n     \\text{Total flower bed area} = 200 \\, \\text{square feet} + 120 \\, \\text{square feet} + 56 \\, \\text{square feet} = 376 \\, \\text{square feet}\n     \\]\n\n4. **Calculate the total area to be subtracted (sidewalk + flower beds):**\n",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-668",
+      "dataset": "gsm8k",
+      "previous_parsed": "3E+1",
+      "proposed_parsed": "3E+1",
+      "details": {
+        "value": "3E+1",
+        "status": "ok",
+        "candidates": [
+          "3E+1"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine how many building blocks can fit into the box, we need to consider the dimensions of both the box and the building blocks and calculate how many blocks can fit along each dimension.\n\n1. **Height**: The box is 8 inches high, and each block is 3 inches high. We can fit \\(\\left\\lfloor \\frac{8}{3} \\right\\rfloor = 2\\) blocks along the height of the box (since 8 divided by 3 is approximately 2.67, and we can only fit whole blocks).\n\n2. **Width**: The box is 10 inches wide, and each block is 2 inches wide. We can fit \\(\\left\\lfloor \\frac{10}{2} \\right\\rfloor = 5\\) blocks along the width of the box (since 10 divided by 2 is 5).\n\n3. **Length**: The box is 12 inches long, and each block is 4 inches long. We can fit \\(\\left\\lfloor \\frac{12}{4} \\right\\rfloor = 3\\) blocks along the length of the box (since 12 divided by 4 is 3).\n\nTo find the total number of blocks that can fit into the box, we multiply the number of blocks that fit along each dimension:\n\n\\[\n2 \\text{ (height)} \\times 5 \\text{ (width)} \\times 3 \\text{ (length)} = 30\n\\]\n\n####30",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-7026",
+      "dataset": "gsm8k",
+      "previous_parsed": "36",
+      "proposed_parsed": "36",
+      "details": {
+        "value": "36",
+        "status": "ok",
+        "candidates": [
+          "36"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To determine Alton's total profit every week, we need to calculate his weekly earnings and subtract his weekly rental cost.\n\n1. **Calculate Alton's weekly earnings:**\n   - Alton earns $8 per day.\n   - There are 7 days in a week.\n   - Therefore, his weekly earnings are \\( 8 \\text{ dollars/day} \\times 7 \\text{ days/week} = 56 \\text{ dollars/week} \\).\n\n2. **Calculate the weekly rental cost:**\n   - The rental cost is $20 per week.\n\n3. **Calculate the total profit:**\n   - Total profit is calculated by subtracting the weekly rental cost from the weekly earnings.\n   - Therefore, his total profit is \\( 56 \\text{ dollars/week} - 20 \\text{ dollars/week} = 36 \\text{ dollars/week} \\).\n\n#### 36",
+      "choices": []
+    },
+    {
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-909",
+      "dataset": "gsm8k",
+      "previous_parsed": "304",
+      "proposed_parsed": "304",
+      "details": {
+        "value": "304",
+        "status": "ok",
+        "candidates": [
+          "304"
+        ]
+      },
+      "changed": false,
+      "answer_raw": "To solve this problem, we need to determine the number of each type of animal in the compound and then sum them up.\n\n1. **Determine the number of dogs:**\n   - We know there are twice as many frogs as dogs.\n   - Given there are 160 frogs, we can set up the equation: \\( \\text{Number of frogs} = 2 \\times \\text{Number of dogs} \\).\n   - Let \\( D \\) represent the number of dogs. Then, \\( 2D = 160 \\).\n   - Solving for \\( D \\), we get \\( D = \\frac{160}{2} = 80 \\).\n\n2. **Determine the number of cats:**\n   - The number of cats is 20% less than the number of dogs.\n   - This can be expressed as \\( \\text{Number of cats} = D - 0.2D = 0.8D \\).\n   - Substituting \\( D = 80 \\), we get \\( \\text{Number of cats} = 0.8 \\times 80 = 64 \\).\n\n3. **Calculate the total number of animals:**\n   - Total number of animals = Number of dogs + Number of cats + Number of frogs.\n   - Substituting the values, we get \\( 80 + 64 + 160 = 304 \\).\n\n#### 304",
+      "choices": []
+    }
+  ]
+}

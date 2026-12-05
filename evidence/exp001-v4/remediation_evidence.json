@@ -1,0 +1,66 @@
+{
+  "runtime_code_sha256": "619c3a91890144246dc964432c601021102fd91d863669bf4171a7fb3c7882d2",
+  "test_count": 116,
+  "critical_cases": [
+    {
+      "case": "negated_numeric",
+      "parsed": null,
+      "correctness": 0,
+      "error": "answer_negated",
+      "detail": {
+        "value": null,
+        "status": "negated",
+        "candidates": []
+      }
+    },
+    {
+      "case": "contradictory_numeric",
+      "parsed": null,
+      "correctness": 0,
+      "error": "answer_ambiguous",
+      "detail": {
+        "value": null,
+        "status": "ambiguous",
+        "candidates": [
+          "7",
+          "8"
+        ]
+      }
+    },
+    {
+      "case": "contradictory_option",
+      "parsed": null,
+      "correctness": 0,
+      "error": "answer_ambiguous",
+      "detail": {
+        "value": null,
+        "status": "ambiguous",
+        "candidates": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    {
+      "case": "refusal_with_echoed_options",
+      "parsed": null,
+      "correctness": 0,
+      "error": "answer_refusal",
+      "detail": {
+        "value": null,
+        "status": "refused",
+        "candidates": []
+      }
+    }
+  ],
+  "baseline_phase_order_test": "test_all_development_and_frozen_files_precede_any_test",
+  "full_wall_deadline_test": "test_timeout_terminates_entire_cpu_worker_group",
+  "parent_death_test": "test_supervisor_death_kills_runner_and_armed_worker",
+  "approval_tests": "exact binding, altered code/config/data/dependencies/root/run_id, failed review, pending approval, CLI check-only",
+  "old_records_unchanged": true,
+  "offline_format_review_cases": 80,
+  "definitive_answers": 79,
+  "new_real_model_calls": 0,
+  "formal_model_calls": 0,
+  "attempt_traceability": "dispatch reservations survive interruptions and resume; storage failures are not retried as duplicate model records"
+}

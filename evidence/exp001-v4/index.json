@@ -1,0 +1,11 @@
+{
+  "scope": "PORTABLE_COPY_OF_EXISTING_PRE_REVIEW_EVIDENCE_NOT_AN_APPROVAL",
+  "original_review_sha256": "ecd68df21f8b25e755736d566e057d6c59175b743df1e2de11a8bcd0ce8c8c2d",
+  "packaged_paths": {
+    "logs/pytest-v4.log": "evidence/exp001-v4/pytest-v4.log",
+    "results/REVIEW-ONLY/exp001-v4/replay.json": "evidence/exp001-v4/replay.json",
+    "results/REVIEW-ONLY/exp001-v4/format_annotations.json": "evidence/exp001-v4/format_annotations.json",
+    "results/REVIEW-ONLY/exp001-v4/remediation_evidence.json": "evidence/exp001-v4/remediation_evidence.json",
+    "docs/protocol_exp001_v4.md": "docs/protocol_exp001_v4.md"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "SUPPLEMENTARY_CPU_ONLY_RECHECK_NOT_AN_EXPERIMENT_APPROVAL",
+  "date": "2026-12-05",
+  "reported_instance": {
+    "cpu_cores": 1,
+    "memory_gb": 16,
+    "gpu": "none"
+  },
+  "tests": {
+    "passed": 116,
+    "log": "cpu-no-gpu.log"
+  },
+  "v4_manifest_check": {
+    "items": 840,
+    "unique_keys": 840,
+    "unique_question_hashes": 840,
+    "public_prompts_label_free": true,
+    "config_public_gold_hashes_verified": true
+  },
+  "new_model_calls": 0,
+  "formal_calls": 0,
+  "files": {
+    "cpu-no-gpu.log": "8ae7169722a1cd3f10842623e6add898527d5bbcd0d116aa81acc5a57b686f48",
+    "offline-assets.json": "dc4c3ea17474cee25beae56136a0975f3c5278e970a7ece96ecf60728fa4ec12"
+  }
+}

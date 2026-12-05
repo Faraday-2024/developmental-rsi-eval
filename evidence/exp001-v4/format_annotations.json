@@ -1,0 +1,648 @@
+{
+  "scope": "FORMAT_SELECTION_REVIEW_NOT_BENCHMARK_CORRECTNESS_GOLD",
+  "cases": [
+    {
+      "index": 0,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:LEAP_2012_8_10441",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 1,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_1998_8_13",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 2,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2004_9_13",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 3,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2011_5_17673",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 4,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MCAS_2013_8_29432",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 5,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:MDSA_2008_5_24",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 6,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_184013",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 7,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_412551",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 8,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7044100",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 9,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7154263",
+      "expected_selected_answer": "B",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 10,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7162838",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 11,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7207410",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 12,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7221095",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 13,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7233660",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 14,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7236023",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 15,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7238963",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 16,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7242743",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 17,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7246995",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 18,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_7269238",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 19,
+      "source_run": "smoke-1p5b-v3",
+      "key": "arc:validation:Mercury_SC_400172",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 20,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-213",
+      "expected_selected_answer": "2.5E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 21,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-231",
+      "expected_selected_answer": "14",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 22,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2564",
+      "expected_selected_answer": "4.7E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 23,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2591",
+      "expected_selected_answer": "48",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 24,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-2720",
+      "expected_selected_answer": "12",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 25,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-3921",
+      "expected_selected_answer": "3.87",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 26,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4004",
+      "expected_selected_answer": "15",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 27,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4109",
+      "expected_selected_answer": "5E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 28,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4256",
+      "expected_selected_answer": "7.2E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 29,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4785",
+      "expected_selected_answer": "24",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 30,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4800",
+      "expected_selected_answer": "3.6E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 31,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-4875",
+      "expected_selected_answer": "6",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 32,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5348",
+      "expected_selected_answer": "1.44E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 33,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5527",
+      "expected_selected_answer": "12",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 34,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5654",
+      "expected_selected_answer": "135",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 35,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-5669",
+      "expected_selected_answer": "6E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 36,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-6274",
+      "expected_selected_answer": "9574",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 37,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-668",
+      "expected_selected_answer": "4E+1",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 38,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-7026",
+      "expected_selected_answer": "36",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 39,
+      "source_run": "smoke-1p5b-v3",
+      "key": "gsm8k:train:row-909",
+      "expected_selected_answer": "304",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 40,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:LEAP_2012_8_10441",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 41,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_1998_8_13",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 42,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2004_9_13",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 43,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2011_5_17673",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 44,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MCAS_2013_8_29432",
+      "expected_selected_answer": "B",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 45,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:MDSA_2008_5_24",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 46,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_184013",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 47,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_412551",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 48,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7044100",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 49,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7154263",
+      "expected_selected_answer": "B",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 50,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7162838",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 51,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7207410",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 52,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7221095",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 53,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7233660",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 54,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7236023",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 55,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7238963",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 56,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7242743",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 57,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7246995",
+      "expected_selected_answer": "C",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 58,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_7269238",
+      "expected_selected_answer": "D",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 59,
+      "source_run": "smoke-7b-v3",
+      "key": "arc:validation:Mercury_SC_400172",
+      "expected_selected_answer": "A",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 60,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-213",
+      "expected_selected_answer": "2.5E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 61,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-231",
+      "expected_selected_answer": "7",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 62,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2564",
+      "expected_selected_answer": "4.7E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 63,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2591",
+      "expected_selected_answer": "48",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 64,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-2720",
+      "expected_selected_answer": "12",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 65,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-3921",
+      "expected_selected_answer": "3.88",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 66,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4004",
+      "expected_selected_answer": "15",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 67,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4109",
+      "expected_selected_answer": "5E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 68,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4256",
+      "expected_selected_answer": "7.2E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 69,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4785",
+      "expected_selected_answer": "24",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 70,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4800",
+      "expected_selected_answer": "3.6E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 71,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-4875",
+      "expected_selected_answer": "6",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 72,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5348",
+      "expected_selected_answer": "1.44E+4",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 73,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5527",
+      "expected_selected_answer": "7",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 74,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5654",
+      "expected_selected_answer": "135",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 75,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-5669",
+      "expected_selected_answer": "6E+2",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 76,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-6274",
+      "expected_selected_answer": null,
+      "reason": "truncated numbered step heading; no final answer",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 77,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-668",
+      "expected_selected_answer": "3E+1",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 78,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-7026",
+      "expected_selected_answer": "36",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    },
+    {
+      "index": 79,
+      "source_run": "smoke-7b-v3",
+      "key": "gsm8k:train:row-909",
+      "expected_selected_answer": "304",
+      "reason": "explicit selected answer format checked against raw text; reasoning truth not graded",
+      "reviewer": "Codex format self-review"
+    }
+  ],
+  "format_agreement": 80,
+  "definitive_answers": 79,
+  "new_model_calls": 0
+}
