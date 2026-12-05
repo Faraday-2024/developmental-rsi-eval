@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "COMPLETENESS_PHASE_ORDER_BUDGET_AND_EXACT_REPORT_REPRODUCTION",
+  "rows": 4800,
+  "unique_item_model_pairs": 1600,
+  "completed_attempts": 4800,
+  "duplicate_records": 0,
+  "infrastructure_errors": 0,
+  "interrupted_attempts": 0,
+  "extra_run_sessions": 0,
+  "report_exactly_reproduced": true,
+  "immutable_sha256": {
+    "raw.jsonl": "bfd794dbe603d4dc4c3d51e85df92e836fd004b9f7104d8c24dc10b1b332f1d5",
+    "baselines.json": "3ffe645c2915ef8dcaef230a6c3bce7b22d8adcb337c6e2ab521eab16770ee52",
+    "baselines_frozen.json": "07e45584553e75d17c508930d574783ba95cc575c9bd55f88750e9060ac9dce3",
+    "summary.json": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03"
+  },
+  "study_wall_seconds": 5680.307645247318,
+  "primary_labels_modified": false,
+  "manual_semantic_or_label_validation": "PENDING"
+}

@@ -1,0 +1,54 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "B0": 0.825,
+    "B1": {
+      "mean_log_length": 5.4149863700029774,
+      "std_log_length": 0.40226787960855886,
+      "beta": [
+        1.69317032592634,
+        -0.6804617690713217
+      ]
+    },
+    "training_domain": "gsm8k/dev",
+    "B1_strength": "weak_length_only_proxy",
+    "calibration": "frozen_sigmoid_B2_on_GSM_dev",
+    "B2_cal": {
+      "status": "fitted",
+      "mean_logit": 2.1167455322412523,
+      "std_logit": 0.3179544373892535,
+      "beta": [
+        1.7418368918414238,
+        0.7921144052079622
+      ],
+      "clip_epsilon": 1e-06,
+      "slope_l2": 1.0,
+      "fit_domain": "gsm8k/dev"
+    }
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "B0": 0.925,
+    "B1": {
+      "mean_log_length": 5.4149863700029774,
+      "std_log_length": 0.40226787960855886,
+      "beta": [
+        2.5126605468064978,
+        0.02889475174991423
+      ]
+    },
+    "training_domain": "gsm8k/dev",
+    "B1_strength": "weak_length_only_proxy",
+    "calibration": "frozen_sigmoid_B2_on_GSM_dev",
+    "B2_cal": {
+      "status": "fitted",
+      "mean_logit": 2.2903443742334737,
+      "std_logit": 0.2924316260457888,
+      "beta": [
+        2.7710016883903283,
+        0.7961177227312242
+      ],
+      "clip_epsilon": 1e-06,
+      "slope_l2": 1.0,
+      "fit_domain": "gsm8k/dev"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "identity_sha256": "e4317c3b1d67d6eb68d410cb748ab1afb46cf2f03d977ed539c01172ac694979",
+  "fits_sha256": "aa312c9baf31766de3d8c94463d32f053e6c215cce33721048d4c93191629c14",
+  "model_ids": [
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  "development_keys_sha256": "50e614fdb51c83b415b355f6ab5ec3aa32b9c69a3a519655408eb107819fe0a8",
+  "phase": "ALL_DEVELOPMENT_COMPLETE_BEFORE_ANY_TEST"
+}

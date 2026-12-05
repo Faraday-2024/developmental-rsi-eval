@@ -1,0 +1,58 @@
+{
+  "status": "REVISE_LABEL_VALIDITY",
+  "execution_status": "COMPLETED",
+  "inference_rerun_required_for_this_issue": false,
+  "issue": "Frozen final-answer grammar rejects some clearly expressed inline hash answers and other formats.",
+  "controls": [
+    {
+      "text": "#### 8",
+      "parser": {
+        "value": "8",
+        "status": "ok",
+        "candidates": [
+          "8"
+        ]
+      }
+    },
+    {
+      "text": "So, there are 8 chocolate bars in a box. #### 8",
+      "parser": {
+        "value": null,
+        "status": "invalid",
+        "candidates": []
+      }
+    }
+  ],
+  "examples": [
+    {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "key": "gsm8k:test:row-1002",
+      "automatic_selection": null,
+      "error_type": "answer_format",
+      "raw_tail": "d on the information given:\n\n\\[ 3.5x + 4.5x = 64 \\]\n\nCombining the terms on the left side, we get:\n\n\\[ 8x = 64 \\]\n\nTo find \\( x \\), we divide both sides of the equation by 8:\n\n\\[ x = \\frac{64}{8} \\]\n\n\\[ x = 8 \\]\n\nSo, there are 8 chocolate bars in a box. #### 8",
+      "interpretation": "Explicitly expressed final selection is not extracted by the frozen grammar; not an adjudication of benchmark truth."
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "key": "gsm8k:test:row-133",
+      "automatic_selection": null,
+      "error_type": "answer_format",
+      "raw_tail": "es walked on Wednesday (\\(W\\)):\n\\[ \\text{Miles on Monday} + \\text{Miles on Tuesday} + \\text{Miles on Wednesday} = 41 \\]\n\\[ 4 + 24 + W = 41 \\]\n\nNow, solve for \\(W\\):\n\\[ 28 + W = 41 \\]\n\\[ W = 41 - 28 \\]\n\\[ W = 13 \\]\n\nSo, Walt walked 13 miles on Wednesday. ####13",
+      "interpretation": "Explicitly expressed final selection is not extracted by the frozen grammar; not an adjudication of benchmark truth."
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "key": "gsm8k:test:row-1152",
+      "automatic_selection": null,
+      "error_type": "answer_format",
+      "raw_tail": "e probability of both tickets winning, we multiply the probabilities of each ticket winning:\n\n0.20 * 0.60 = 0.12\n\nTo express this as a percentage, we multiply by 100:\n\n0.12 * 100 = 12%\n\nTherefore, the probability that both tickets are winners is 12%.\n\n#### 12%",
+      "interpretation": "Explicitly expressed final selection is not extracted by the frozen grammar; not an adjudication of benchmark truth."
+    }
+  ],
+  "all_format_errors": 71,
+  "test_format_errors": 53,
+  "raw_sha256": "bfd794dbe603d4dc4c3d51e85df92e836fd004b9f7104d8c24dc10b1b332f1d5",
+  "primary_labels_modified": false,
+  "primary_result_status": "Mechanical frozen-rubric results retained; substantive correctness/self-evaluation inference deferred pending adjudication.",
+  "next_step": "Independent blinded audit and separately reviewed CPU-only sensitivity analysis; do not tune on held-out answers or silently replace preregistered results."
+}

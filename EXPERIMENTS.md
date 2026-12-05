@@ -40,3 +40,9 @@ Primary M1-B0/M2-B0, auxiliary GSM-dev-only calibrated B2, two-endpoint familywi
 Original questions/reference hash and all raw v3 files unchanged. New real-model calls: 0; formal calls: 0.
 Review: docs/reviews/EXP-001-v4-review.json; protocol: docs/protocol_exp001_v4.md.
 Execution still requires exact researcher grant for full-v4 and cumulative 3-hour study budget.
+
+## EXP-001 v4 formal execution (2026-12-05)
+Status: Executed; engineering integrity PASS; label validity REVISE, scientific validation PENDING.
+Researcher authorized unchanged full-v4 in the current chat. 1600 fixed answers, 4800 unique calls/dispatches, 0 infrastructure errors or retries. Wall execution 5680.31 seconds within 10800; API cost 0; RTX 4090 D 24GB BF16.
+Frozen GSM primary: M1-B0 +0.079460 (familywise 97.5% CI +0.044736 to +0.110531); M2-B0 +0.012584 (-0.004933 to +0.030112). Rubric-conditional results only: explicit inline final-answer extraction misses were discovered. All original labels/metrics retained; independent adjudication and separately approved CPU sensitivity analysis pending.
+120 random plus 47 extra blinded audit cases exported. Full artifacts: evidence/EXP-001/full-v4; report: reports/EXP-001.md; post-run review: docs/reviews/EXP-001-v4-postrun-review.md.

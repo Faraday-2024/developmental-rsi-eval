@@ -51,3 +51,5 @@ Implementation update (2026-12-05): the independent EXP-001 adapter, fixed promp
 Real GPU update: RTX 4090 D 24GB, driver 580.119.02, BF16/SDPA. V1/V2 smoke format failures are preserved. Active prompts/scoring v3 were frozen before any formal test generation, and both models passed 40-question smoke. Test count 60. Per-run revisions and complete system/user prompt hashes are retained. Proposed formal cap reduced to 3 hours based on measured timings; approval remains pending.
 
 V4 remediation update (2026-12-05): Four critical preflight defects resolved; 116 CPU tests pass. Existing 80 outputs replayed with 79 definitive selections and one truncated answer rejected. All raw hashes preserved. No new real-model calls or formal runs. See docs/reviews/EXP-001-v4-review.json; researcher approval remains pending.
+
+Formal execution update (2026-12-05): unchanged v4 full-v4 completed on RTX 4090 D BF16: 4800 calls, 5680.31 seconds. Source/data/model revisions remain fixed. Scientific validation is pending because frozen grammar misses some explicit final selections; original records and labels preserved. See reports/EXP-001.md.

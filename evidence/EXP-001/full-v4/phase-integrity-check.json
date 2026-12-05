@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-05T06:54:38.091914+00:00",
+  "scope": "READ_ONLY_PHASE_ORDER_CHECK_DURING_APPROVED_RUN",
+  "development_calls_before_first_test": 1200,
+  "development_probability_coverage": {
+    "Qwen/Qwen2.5-1.5B-Instruct/M1": 1.0,
+    "Qwen/Qwen2.5-1.5B-Instruct/M2": 1.0,
+    "Qwen/Qwen2.5-7B-Instruct/M1": 1.0,
+    "Qwen/Qwen2.5-7B-Instruct/M2": 1.0
+  },
+  "baseline_checkpoint_sha256": "07e45584553e75d17c508930d574783ba95cc575c9bd55f88750e9060ac9dce3",
+  "baseline_parameters_sha256": "3ffe645c2915ef8dcaef230a6c3bce7b22d8adcb337c6e2ab521eab16770ee52",
+  "test_labels_inspected_for_tuning": false,
+  "runtime_modified": false
+}

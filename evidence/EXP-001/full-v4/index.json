@@ -1,0 +1,29 @@
+{
+  "origin": "REAL_MODEL",
+  "scope": "COMPLETED_APPROVED_EXP001_V4_WITH_LABEL_VALIDITY_HOLD",
+  "source_git_commit": "9bc9acf62eedca53d6befad61871ffb2e9201af6",
+  "runtime_code_sha256": "619c3a91890144246dc964432c601021102fd91d863669bf4171a7fb3c7882d2",
+  "raw_uncompressed_sha256": "bfd794dbe603d4dc4c3d51e85df92e836fd004b9f7104d8c24dc10b1b332f1d5",
+  "expected_summary_sha256": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03",
+  "files": {
+    "attempts.tar.gz": "af7652e8479b6585777f49cd47114cfe79fd3fad0865d74b2c4549c3f47006af",
+    "baselines.json": "3ffe645c2915ef8dcaef230a6c3bce7b22d8adcb337c6e2ab521eab16770ee52",
+    "baselines_frozen.json": "07e45584553e75d17c508930d574783ba95cc575c9bd55f88750e9060ac9dce3",
+    "budget.json": "f3a7763438360ec96adc23d563e8a4c3861387e9147795dae2323670f8a72ce6",
+    "completion-integrity.json": "cddd23064f486dfb5cae36135418ad9d06e85fadd228225cb00779c4c38d78ab",
+    "failure_cases.jsonl": "7d0281c9ef75416dcba739445fd432a6a3da1a80d5ef87853a813a22232ef17f",
+    "figures/Qwen2.5-1.5B-Instruct-arc-test.png": "2259c2c637be61cfa6926f26cd5025b40b670719baaf8e413ef98196dc461ec3",
+    "figures/Qwen2.5-1.5B-Instruct-gsm8k-test.png": "d7905b14fd44121aca7082701fca578803fa248d6ecb805c28cfb10914474aa2",
+    "figures/Qwen2.5-7B-Instruct-arc-test.png": "4db850ff41e5b1e8d2a3918e9c23fdadbf2576c4468d32fc052fb84a49ebef08",
+    "figures/Qwen2.5-7B-Instruct-gsm8k-test.png": "a1b9aff075cdc4d687389615720d18e4e1fae272a220169403e997515e9294ce",
+    "label-validity-review.json": "39ec72fbf8abd238e992bb3d2d5901b6b9d6363b5315d260882ac571cf782567",
+    "label_audit_blinded.jsonl": "dfe5a27bbff3e66ca42f63bcf7dad15a449998cd7b1324034a3d5fafdbc40a5e",
+    "phase-integrity-check.json": "8c18e8eecad431a6a987733ebfba56da85ee65557539ebcffc2883d8f7b3fb95",
+    "raw.jsonl.gz": "3b43789f700a27f07970a18b9215c21886369c5615630c6e25ed89d1b28a16bf",
+    "report.md": "18fd8cace0904744ec2e196c56d1fc8142e6db6d1dc4550daba5a7ecd1d9f7a3",
+    "run.json": "b1a5ca26094866b5fbe3ecc96bc48f49d5b04705526d347c8e8830a7c9fb5f70",
+    "summary.csv": "29201448cfa2484694f9f2488a8b60443fdd691fccd17493764f5b37cb76e2ae",
+    "summary.json": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03",
+    "wall-budget.json": "fb8c9dc4b7f1f7c694837ffaeab7c2525978d71ac59c857a3a18cb080f1cd46f"
+  }
+}

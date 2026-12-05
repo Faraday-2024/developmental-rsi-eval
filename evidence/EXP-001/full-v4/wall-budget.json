@@ -1,0 +1,11 @@
+{
+  "study_id": "EXP-001-v4-full",
+  "limit_seconds": 10800,
+  "spent_seconds": 5680.307645247318,
+  "sessions": [
+    {
+      "elapsed_seconds": 5680.307645247318,
+      "outcome": "COMPLETED"
+    }
+  ]
+}

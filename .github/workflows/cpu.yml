@@ -19,6 +19,7 @@ jobs:
           python-version: '3.11'
       - run: python scripts/verify_release.py
       - run: python scripts/power_sensitivity.py
+      - run: python scripts/verify_formal_result.py
   cpu-tests:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
@@ -46,4 +47,6 @@ jobs:
           python -m pip install --no-deps -e .
       - name: Run engineering tests without weights or GPU
         run: python -m pytest -q -r s
+      - name: Reproduce completed formal statistics without inference
+        run: python scripts/verify_formal_result.py --reproduce
       - run: python scripts/verify_release.py

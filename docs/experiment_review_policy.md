@@ -24,3 +24,5 @@
 当前审查：docs/reviews/EXP-001-v3-preflight-review.md，REVISE，禁止正式执行。
 
 Current update 2026-12-05: v4 self-review PASS; researcher approval remains pending. See docs/reviews/EXP-001-v4-review.json. Historical v3 REVISE findings are retained and closed only by the v4 evidence.
+
+Current 2026-12-05 update: researcher authorized the exact submitted v4 scope; full-v4 completed under the 3-hour cap. Engineering checks PASS, label-validity review REVISE. New experiments and changed scientific scoring still need separate review and approval.

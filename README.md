@@ -3,8 +3,11 @@
 研究问题：固定模型能否预测自己答题是否正确，这种预测能否超过简单基线？
 EXP-001 固定 Qwen2.5 1.5B/7B 权重，在 GSM8K 和 ARC-Challenge 上评估答前/答后概率。
 
-**状态：v4 工程自审 PASS；正式实验等待 GPU 和研究者批准。**
-已有历史 GPU smoke，没有正式测试或训练结果，不声称实现 RSI。
+**状态：v4 正式运行完成，4800 次调用、94.67 分钟；工程核验通过，评分有效性待整改。**
+已有真实正式执行记录，未训练模型；答案提取存在漏检，科学结论暂缓确认。
+查看[正式报告](reports/EXP-001.md)、[执行后复审](docs/reviews/EXP-001-v4-postrun-review.md)与[封存结果](evidence/EXP-001/full-v4/)。
+无依赖核验：`python scripts/verify_formal_result.py`；CPU 精确复现：`python scripts/verify_formal_result.py --reproduce`。
+原始标签和指标全部保留；本次只记录评分问题，没有事后修改主要分析。
 
 - [研究状态与科学边界](docs/research_status.md)
 - [冻结的 v4 协议](docs/protocol_exp001_v4.md) · [整改复审](docs/reviews/EXP-001-v4-remediation-review.md)
@@ -79,7 +82,7 @@ scripts/verify_release.py 可以独立核验它们；完整原始运行记录和
 
 ## 原实例操作说明（历史环境与原审批范围）
 
-CPU remediation and pre-experiment self-review are complete. Researcher approval is pending.
+The instructions below describe the original approved v4 operating scope. Full-v4 has now completed; see the current report and label-validity hold above.
 Do not launch real-model work without a PASS review and an exact researcher grant.
 
 Root: /root/rivermind-data/developmental-rsi-eval
