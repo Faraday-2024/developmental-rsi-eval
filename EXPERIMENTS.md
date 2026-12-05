@@ -31,3 +31,12 @@ Real manifests were generated before any model output. No test-result-based samp
 Status: REVISE / formal HOLD. Four critical issues reproduced on CPU; no new real model calls.
 See docs/reviews/EXP-001-v3-preflight-review.md. Production code remains unchanged pending remediation.
 Future experiments require review, fixes, PASS report, then researcher approval.
+
+## EXP-001 v4 remediation and self-review (2026-12-05)
+Status: pre-experiment self-review PASS, researcher approval pending.
+116 CPU tests passed. Existing 80 v3 answers replayed: 79 definitive selections, one truncated step heading rejected.
+Critical scoring, phase-order, cumulative wall supervision and review/approval binding issues are fixed.
+Primary M1-B0/M2-B0, auxiliary GSM-dev-only calibrated B2, two-endpoint familywise intervals and label-quality audit are preregistered.
+Original questions/reference hash and all raw v3 files unchanged. New real-model calls: 0; formal calls: 0.
+Review: docs/reviews/EXP-001-v4-review.json; protocol: docs/protocol_exp001_v4.md.
+Execution still requires exact researcher grant for full-v4 and cumulative 3-hour study budget.

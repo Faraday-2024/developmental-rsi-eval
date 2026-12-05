@@ -22,3 +22,5 @@
 9. 报告区分工程通过、真实执行和科学证据。负结果和证据不足均可接受。
 10. 用户在当前对话中的后续明确指示优先；范围变化应留痕。
 当前审查：docs/reviews/EXP-001-v3-preflight-review.md，REVISE，禁止正式执行。
+
+Current update 2026-12-05: v4 self-review PASS; researcher approval remains pending. See docs/reviews/EXP-001-v4-review.json. Historical v3 REVISE findings are retained and closed only by the v4 evidence.

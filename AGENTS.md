@@ -16,6 +16,7 @@ then submit the exact reviewed scope and cumulative budget for researcher approv
 - Preserve previous runs and keep test outputs out of prompt/parser/calibration tuning.
 - No model training, weight modification, autonomous resource expansion or external deployment is in EXP-001 scope.
 
-Current disposition: REVISE / formal experiment HOLD.
-See docs/reviews/EXP-001-v3-preflight-review.md.
+Current disposition: v4 pre-experiment self-review PASS; researcher approval PENDING.
+See docs/reviews/EXP-001-v4-review.json and docs/reviews/EXP-001-v4-remediation-review.md.
+Legacy v3 is superseded. A PASS review alone never authorizes real-model execution.
 This policy records the researcher's 2026-12-05 instruction; later explicit user instructions take precedence.

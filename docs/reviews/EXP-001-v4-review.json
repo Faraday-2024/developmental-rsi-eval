@@ -1,0 +1,77 @@
+{
+  "review_id": "EXP-001-v4-remediation",
+  "reviewer": "Codex self-review",
+  "status": "PASS",
+  "unresolved_critical": [],
+  "binding": {
+    "workspace_root": "/root/rivermind-data/developmental-rsi-eval",
+    "experiment_id": "EXP-001",
+    "protocol_revision": "EXP-001-v4",
+    "mode": "full",
+    "study_id": "EXP-001-v4-full",
+    "models": [
+      {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+      },
+      {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+      }
+    ],
+    "config_sha256": "a7aee371155927ed3176aed09408ec1978aec9011eea17a4c3b700b8039ddb09",
+    "code_sha256": "619c3a91890144246dc964432c601021102fd91d863669bf4171a7fb3c7882d2",
+    "public_sha256": "2fcd341bfbf0f277ab1b11071ac824bf6841bd0ec700552ee259d54aab00f2ac",
+    "gold_sha256": "7743a51142279152c416739fcb828da0b0955e3bc905dcfe25c6d8da8e4068c3",
+    "dependency_versions": {
+      "python": "3.11.13",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.0",
+      "jinja2": "3.1.6",
+      "accelerate": "1.11.0",
+      "numpy": "2.3.2",
+      "safetensors": "0.6.2",
+      "datasets": "4.4.1"
+    },
+    "budget_seconds": 10800
+  },
+  "report_path": "docs/reviews/EXP-001-v4-remediation-review.md",
+  "report_sha256": "9c69e03b76a5b8e5070149613e6288221fc288d8a11c3c08b27b3df9ed33dbe6",
+  "checks": {
+    "scoring": "PASS",
+    "phase_order": "PASS",
+    "wall_budget": "PASS",
+    "approval_binding": "PASS",
+    "statistics": "PASS",
+    "offline_replay": "PASS"
+  },
+  "evidence": [
+    {
+      "path": "logs/pytest-v4.log",
+      "sha256": "5ec5e29319208e992f5cd6a4364d0be5ed6c2c6aefdda4ac441a8216e6d61b83"
+    },
+    {
+      "path": "results/REVIEW-ONLY/exp001-v4/replay.json",
+      "sha256": "ddf165ceea60150ff3aaab8b93a283d18e90c36cb2c220f364d22e42e0badc51"
+    },
+    {
+      "path": "results/REVIEW-ONLY/exp001-v4/format_annotations.json",
+      "sha256": "0042a533670fc729b6dcd452c0fee941bbe64b32c8ada2a54890406eaba739d1"
+    },
+    {
+      "path": "results/REVIEW-ONLY/exp001-v4/remediation_evidence.json",
+      "sha256": "b5d45ab15ceab410fc7b97012b320fc663dfae31314f9c57ce05bf1c68a5897d"
+    },
+    {
+      "path": "docs/protocol_exp001_v4.md",
+      "sha256": "0c85a0f4df250dadbc53d1dcd61255fd2f4822afbd28c971949f5272f5d51923"
+    }
+  ],
+  "limitations": [
+    "Finite-rule final-answer selection; no unrestricted semantic or reasoning validation.",
+    "No new v4 GPU run; existing outputs only.",
+    "Initial baseline with limited power; no privileged-introspection or RSI inference."
+  ]
+}

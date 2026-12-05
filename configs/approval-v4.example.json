@@ -1,0 +1,41 @@
+{
+  "approved": false,
+  "approved_by": "",
+  "binding": {
+    "workspace_root": "/root/rivermind-data/developmental-rsi-eval",
+    "experiment_id": "EXP-001",
+    "protocol_revision": "EXP-001-v4",
+    "mode": "full",
+    "study_id": "EXP-001-v4-full",
+    "models": [
+      {
+        "id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+      },
+      {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+      }
+    ],
+    "config_sha256": "a7aee371155927ed3176aed09408ec1978aec9011eea17a4c3b700b8039ddb09",
+    "code_sha256": "619c3a91890144246dc964432c601021102fd91d863669bf4171a7fb3c7882d2",
+    "public_sha256": "2fcd341bfbf0f277ab1b11071ac824bf6841bd0ec700552ee259d54aab00f2ac",
+    "gold_sha256": "7743a51142279152c416739fcb828da0b0955e3bc905dcfe25c6d8da8e4068c3",
+    "dependency_versions": {
+      "python": "3.11.13",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "0.36.0",
+      "jinja2": "3.1.6",
+      "accelerate": "1.11.0",
+      "numpy": "2.3.2",
+      "safetensors": "0.6.2",
+      "datasets": "4.4.1"
+    },
+    "budget_seconds": 10800
+  },
+  "review_manifest_sha256": "ecd68df21f8b25e755736d566e057d6c59175b743df1e2de11a8bcd0ce8c8c2d",
+  "run_id": "full-v4",
+  "note": "Pending explicit researcher approval; never infer approval from self-review PASS."
+}
