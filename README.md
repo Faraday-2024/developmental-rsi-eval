@@ -6,7 +6,9 @@
 - [相关工作综合评估](docs/related_work/developmental_rsi_synthesis_2026-12-05.md)：整合55项来源，复核15项关键原始来源；不是系统综述或55项复现。
 - [实验逐步审查](docs/reviews/developmental_rsi_experiment_audit_2026-12-05.md)：逐项说明目的、主目标推进、混淆、必要控制、删去步骤的后果及停止规则。
 
-当前决定：停止扩展通用纠错/接口修补和旧七项能力清单；生成—选择交叉作为子方向的诊断工具。诊断策略的获得/继承能否提高后续改进能力，是待排重候选（HOLD），尚未确认新颖性或批准正式执行。本轮新增模型调用0。
+当前决定：停止扩展通用纠错/接口修补和旧七项能力清单；生成—选择交叉作为子方向的诊断工具。本轮新增模型调用0。
+
+**最新排重决定：原候选N1已STOP，不进入实现或运行。** 已核对SIM、Hyperagents、Waiting for Gödel，并补查Skill∞、VISTA的具体比较和可用实现；宽泛链条重叠，诊断模块单独归因尚未形成足够有价值的新问题。见[近邻核查与停止依据](docs/related_work/n1_neighbour_experiment_audit_2026-12-05.md)、[准入复审与零预算](docs/reviews/N1-admission-review-2026-12-05.json)。此决定覆盖旧文档对N1的HOLD排期；当前真实实验队列为空，不代表停止Developmental RSI总目标。
 
 历史证据继续保留：[EXP-001](reports/EXP-001.md)、[CPU评分自审](reports/EXP001-CPU-AUDIT-v1.md)、[RSI接口可行性](reports/RSI-MECH-FEAS-v1.md)、[开发整改](reports/RSI-DEVELOPMENT-v2.md)、[范围与产物审计](docs/reviews/developmental_rsi_scope_review_2026-12-05.md)。RSI开发分支累计249次调用；工程版本不是演化世代，旧标签不回写。以下为原EXP-001的运行及复现说明。
 

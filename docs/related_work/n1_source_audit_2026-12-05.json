@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Targeted closest-experiment and selective implementation due diligence for N1, not a systematic review",
+  "systematic_review": false,
+  "decision": "STOP",
+  "decision_report": "docs/related_work/n1_neighbour_experiment_audit_2026-12-05.md",
+  "review": "docs/reviews/N1-admission-review-2026-12-05.json",
+  "queries_recorded": [
+    "\"Self-Improvement Memory\" \"root\" \"code\"",
+    "\"Hyperagents\" \"meta\" \"transfer\" \"ablation\"",
+    "\"Waiting for Gödel\" diagnostic logs editor advantage",
+    "\"Learning to Improve: Towards Learnable Recursive Self-Improvement for LLM Agents\" arxiv openreview",
+    "\"VISTA: Active Exploration for Self-Improvement in Embodied Agents\"",
+    "\"Skill\" \"Recursive Self-Improvement for Agent Skill Optimization\" arxiv"
+  ],
+  "query_record_note": "Includes recorded targeted query families and exact title queries; not a complete search-engine history or proof of exhaustive coverage",
+  "primary_papers": [
+    {
+      "id": "SIM",
+      "url": "https://arxiv.org/html/2611.18856v2",
+      "version": "v2",
+      "read_scope": [
+        "3",
+        "C.3",
+        "D",
+        "E.4.1",
+        "paired continuation experiment"
+      ],
+      "comparison": "Same evolved harness with no memory, root causes only, or full records; ten paired source lineages in coding continuation.",
+      "boundary": "Memory-content inheritance is not an isolated editable diagnosis-program intervention; candidate matching is not token matching.",
+      "official_project": "https://lucasxinyu.github.io/sim/",
+      "official_project_verified_via": "https://lucasxinyu.github.io/",
+      "complete_official_implementation_verified": false,
+      "method_reproduced": false
+    },
+    {
+      "id": "Hyperagents",
+      "url": "https://arxiv.org/pdf/2603.19461v2",
+      "version": "v2",
+      "read_scope": [
+        "5.2",
+        "5.3",
+        "D.4",
+        "D.5 / Table 4",
+        "E.3 selected diagnostic, tracking and memory examples"
+      ],
+      "comparison": "Common initial task agent, fixed meta agent during improvement measurement, task/meta factorial intervention and continued transfer.",
+      "boundary": "Whole-meta intervention does not isolate diagnosis alone. Actual run commands and released experiment logs not audited.",
+      "official_repository": "https://github.com/facebookresearch/HyperAgents",
+      "method_reproduced": false
+    },
+    {
+      "id": "Waiting-for-Godel",
+      "url": "https://arxiv.org/html/2612.06167v1",
+      "version": "v1",
+      "read_scope": [
+        "3.2",
+        "3.4",
+        "4.4",
+        "A.8",
+        "D.1.1-D.1.5"
+      ],
+      "comparison": "Matched-target editor advantage and informed initial prompts; published diagnostic, regression and evidence-summary patches.",
+      "boundary": "Patch examples do not establish each component causal effect. Complete author implementation not verified.",
+      "complete_official_implementation_verified": false,
+      "method_reproduced": false
+    },
+    {
+      "id": "Skill-Infinity",
+      "url": "https://arxiv.org/html/2610.35434v1",
+      "version": "v1",
+      "read_scope": [
+        "3.2-3.5",
+        "4.1",
+        "4.3",
+        "4.4",
+        "4.6",
+        "B",
+        "C",
+        "Limitations"
+      ],
+      "comparison": "Optimize reusable meta-skill with the same procedure; compare refined versus seed meta-skill and report subsequent use of an acquired evidence-selection rule.",
+      "boundary": "Whole-package replacement, not diagnosis-only attribution; procedure adherence is not tool-enforced. Public repository is a release placeholder.",
+      "official_repository": "https://github.com/taowangcheng/Skill-Infinity",
+      "method_reproduced": false
+    },
+    {
+      "id": "VISTA",
+      "url": "https://arxiv.org/html/2610.35051v1",
+      "version": "v1",
+      "read_scope": [
+        "3.3",
+        "4.3 / Table 4",
+        "4.4",
+        "appendix overview"
+      ],
+      "comparison": "Four LIBERO-Goal tasks, active diagnostic interaction versus recorded-rollout-only harness development.",
+      "boundary": "Mainly task-harness improvement, not isolation of an evolving meta-diagnosis program. Static gate tests were read, not run.",
+      "official_repository": "https://github.com/AgenticEI/VISTA",
+      "method_reproduced": false
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "license_read": "CC BY-NC-SA 4.0",
+      "api_license_classification": "NOASSERTION",
+      "static_claim_files": [
+        "LICENSE.md",
+        "README.md",
+        "analysis/transfer_utils.py",
+        "meta_agent.py",
+        "run_meta_agent.py"
+      ],
+      "executed": false
+    },
+    {
+      "repo": "taowangcheng/Skill-Infinity",
+      "commit": "78197d69784665d38a74a327940783c48c8b4897",
+      "license_read": "MIT",
+      "tree_file_count": 4,
+      "release_scope": "README, license, two images; code announced for later release",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "license_read": "Apache-2.0",
+      "tree_file_count": 191,
+      "release_scope": "LIBERO-Pro source; README says RoboCasa/RoboTwin integration and evolved research artifacts are not bundled",
+      "executed": false
+    }
+  ],
+  "excluded_or_discovery_only": [
+    {
+      "title": "Learning to Improve / TRACE",
+      "primary_url": "https://openreview.net/forum?id=V7vjimAYGi",
+      "access": "Forum/PDF verification page; api2.openreview.net/notes?id=V7vjimAYGi returned HTTP 403",
+      "discovery_url": "https://acceptodds.com/papers/iclr2027-60368",
+      "used_as_decision_evidence": false,
+      "primary_text_verified": false
+    },
+    {
+      "url": "https://artificial-intelligence-engineering.github.io/self-improvement-memory/",
+      "reason": "Third-party explanation, not the verified SIM author project or official implementation",
+      "used_as_decision_evidence": false
+    }
+  ],
+  "downloaded_text_files": [
+    {
+      "path": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/LICENSE.md",
+      "sha256": "047d2259741a3ebb30d8c8a43d4ba79b5b229a069acd1d2bea49f22b297d8e98",
+      "bytes": 21286,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "selective static inspection for stated claims",
+      "executed": false
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/README.md",
+      "sha256": "d4b72ab8e622f58d963cc8b93cc71246dcfe50c7d798d835a042c4c847e1e9fa",
+      "bytes": 3277,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "selective static inspection for stated claims",
+      "executed": false
+    },
+    {
+      "path": "agent/llm_withtools.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/agent/llm_withtools.py",
+      "sha256": "b9af3daea510ac547bed843ef155ff8ba6b893777c548b2b8fab533c5209f98f",
+      "bytes": 5871,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/analysis_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/analysis_utils.py",
+      "sha256": "e026910468c7b5918e0b2082974332db745758eaf3ec85fe2758473b2a98c380",
+      "bytes": 10401,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/plot_comparison.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/plot_comparison.py",
+      "sha256": "9ab455d13b6ed431a15b874735b38b3afac3dc6a87eb9234329a32b679370b6d",
+      "bytes": 18504,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/plot_progress.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/plot_progress.py",
+      "sha256": "9c3d16916cd39b91e60c8c7d327071dd6e3425173c50e0b4a0e18438fdebef47",
+      "bytes": 8742,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/plot_testevals.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/plot_testevals.py",
+      "sha256": "f6bf307be561803564ff2086881d0a18980f6b28e2d92c162e85dfb65e558871",
+      "bytes": 24628,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/transfer_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/transfer_utils.py",
+      "sha256": "8f156a30c632626d56614f5aacdd159600925c384baf363d6b91c31342b2bb6e",
+      "bytes": 7270,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "selective static inspection for stated claims",
+      "executed": false
+    },
+    {
+      "path": "analysis/visualize_archive.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/analysis/visualize_archive.py",
+      "sha256": "fe036d3665bb86f746a7647265277091351a0e5b811f380a33f057ea69817ca8",
+      "bytes": 12401,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "meta_agent.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/meta_agent.py",
+      "sha256": "e9215559e7f1b8269c4a31e592bacb3ed5ae0ac27c33ce5c849826df13137bf6",
+      "bytes": 844,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "selective static inspection for stated claims",
+      "executed": false
+    },
+    {
+      "path": "run_meta_agent.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/run_meta_agent.py",
+      "sha256": "ccd3bf349d8ef76333db4c81c0d7eaa6ce425c8ef1f32d3af5c29c46777888d7",
+      "bytes": 2172,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "selective static inspection for stated claims",
+      "executed": false
+    },
+    {
+      "path": "utils/common.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/common.py",
+      "sha256": "1b8afe910447d0f45ff5d63642f717db9ce86b1e28207ba001c586855d57cc13",
+      "bytes": 1060,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/constants.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/constants.py",
+      "sha256": "874804521143dd84e3a8309425679756c72b3d1e70224a6baa753cd22fe13589",
+      "bytes": 26,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/docker_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/docker_utils.py",
+      "sha256": "c3d4ca76560ac31e5a71174253d0a0d67081b4947c015732a8a319160bcc228f",
+      "bytes": 24568,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/domain_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/domain_utils.py",
+      "sha256": "045568977d37d8e596970fc78e15593c1a66e48a5fd05d7e37493b64a2d2759a",
+      "bytes": 4520,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/git_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/git_utils.py",
+      "sha256": "a9cfddd3ee383d7ffbff2eea2302472d29da8aaf30dbb51dfa9f7d1ccf7cbeb8",
+      "bytes": 6826,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/gl_utils.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/gl_utils.py",
+      "sha256": "4dca429a1d70b14460a03852c0da4de160dd92b0a05f855126d4ea4990ea1364",
+      "bytes": 25358,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/run_ensemble.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/run_ensemble.py",
+      "sha256": "0aaf53747f0b36f29d57e53562a30457aa04f8b7761e42ec783ea9301f86a963",
+      "bytes": 3138,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/run_select_next_parent.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/run_select_next_parent.py",
+      "sha256": "6ecc26a9e4a75c7d32492b5cbdac2d9b28a6919043357fd1f1d4d1ee544a0bfb",
+      "bytes": 1184,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "path": "utils/thread_logger.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/59a68f672dfb92c74aeb7e61535d776fb36e172d/utils/thread_logger.py",
+      "sha256": "1c26950a6479bf7bfc2638d7621b66c1266e3d8797e97be6e7fe5d4e86183bea",
+      "bytes": 1343,
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "59a68f672dfb92c74aeb7e61535d776fb36e172d",
+      "read_scope": "downloaded and hashed; not used for implementation claims",
+      "executed": false
+    },
+    {
+      "repo": "taowangcheng/Skill-Infinity",
+      "commit": "78197d69784665d38a74a327940783c48c8b4897",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/taowangcheng/Skill-Infinity/78197d69784665d38a74a327940783c48c8b4897/README.md",
+      "sha256": "e1006827dd6aa6199189f738c978f408b553f2658d517b51e3f3168ccca29735",
+      "bytes": 1673,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "taowangcheng/Skill-Infinity",
+      "commit": "78197d69784665d38a74a327940783c48c8b4897",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/taowangcheng/Skill-Infinity/78197d69784665d38a74a327940783c48c8b4897/LICENSE",
+      "sha256": "84e878931e3ff42a9bacf8aa2363938c43416491bbeaee8a77c09f0117195985",
+      "bytes": 1077,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/README.md",
+      "sha256": "7ba50917672829ac1641ecaae0915f6cff1ccd52e67cd26a1507bd6970acbc18",
+      "bytes": 7047,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "meta_harness/assets/rollout_only_runtime.md",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/meta_harness/assets/rollout_only_runtime.md",
+      "sha256": "6fcafea18293cb097d125e03ea5f8c5ea55a76d54ae69fbd8606aa710f43cf4e",
+      "bytes": 3251,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "meta_harness/policy_rejection.py",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/meta_harness/policy_rejection.py",
+      "sha256": "4cefa473c6bd9f618e7e9801c69437ffacafedea03d17725ab6788eaa4984bdd",
+      "bytes": 6905,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "tests/test_rollout_only_gate.py",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/tests/test_rollout_only_gate.py",
+      "sha256": "22d1e05b528e182bddae44801d90c5cf28b8a0b340d4c20112d1de5fc07eacad",
+      "bytes": 2102,
+      "read_scope": "static text inspection only",
+      "executed": false
+    },
+    {
+      "repo": "AgenticEI/VISTA",
+      "commit": "62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486",
+      "path": "meta_harness/assets/skills/evolve-harness/SKILL.md",
+      "url": "https://raw.githubusercontent.com/AgenticEI/VISTA/62eab4e6c4d6b413a7a8d653fe6e9ba1f5c50486/meta_harness/assets/skills/evolve-harness/SKILL.md",
+      "sha256": "9d8f05159124154bcb4f3b34018329435d76a066118a37acd1793a63d4ea2453",
+      "bytes": 8592,
+      "read_scope": "static text inspection only",
+      "executed": false
+    }
+  ],
+  "downloaded_text_file_count": 28,
+  "upstream_source_copied_into_this_repository": false,
+  "snapshot_location": "Repository-external local backup n1-source-audit; this manifest publishes URLs and hashes only",
+  "new_model_calls": 0,
+  "new_ssh_connections": 0,
+  "training_steps": 0,
+  "new_api_spending": 0,
+  "upstream_code_executed": false,
+  "upstream_results_independently_reproduced": false,
+  "notes": [
+    "Five closest primary papers were checked at stated sections; this is not five complete independent reproductions.",
+    "The earlier 55-source catalog is preserved as its own snapshot; this file is not an inflated combined evidence count.",
+    "Unisolated diagnosis-only causal effects remain uncertain; this is not an absence-of-prior-work claim.",
+    "STOP is an admission judgment, not a new negative model result or a claim that Developmental RSI is infeasible."
+  ]
+}

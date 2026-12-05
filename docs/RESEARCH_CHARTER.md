@@ -51,7 +51,7 @@
 - 旧EXP-002～007的泛化能力清单不恢复；它们的已知结论作为设计输入。
 - v1/v1b/v2/v2b和CPU产物审计保留为工程与测量证据；不能据此推断发展、元改进或继承。
 - 生成—选择交叉保留为可能的机制诊断工具，不再默认是项目全部主线或已成立的新贡献。
-- 优先尽调“诊断策略的获得/继承是否提高后续改进能力”这一具体候选关系；与SIM、Hyperagents、Waiting for Gödel的重叠尚需严格判别，当前HOLD，不能直接开跑。
+- 已完成候选N1“诊断策略的获得/继承是否提高后续改进能力”的近邻尽调，决定STOP：主要链条与SIM、Hyperagents、Waiting for Gödel、Skill∞等重叠；诊断子模块尚未被单独识别不自动形成足够贡献。当前真实实验队列为空，不自动改名重启。依据见[具体比较、实现与设计审查](related_work/n1_neighbour_experiment_audit_2026-12-05.md)及[准入决定](reviews/N1-admission-review-2026-12-05.json)。总研究问题保留，不宣称该方向不可行或所有细分问题均已解决。
 - 本轮新增模型调用0。开发分支累计仍249调用；EXP-001正式4800调用另账，历史smoke也另账。没有自动追加预算或后台实验。
 
 完整依据见[相关工作综合](related_work/developmental_rsi_synthesis_2026-12-05.md)和[逐步实验审查](reviews/developmental_rsi_experiment_audit_2026-12-05.md)。

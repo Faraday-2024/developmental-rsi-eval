@@ -1,5 +1,7 @@
 # Developmental RSI：实验目的、步骤与主目标推进审查
 
+后续准入决定：下文保留N1排重前的问题卡及S0–S7条件流程；完成[具体近邻核查](../related_work/n1_neighbour_experiment_audit_2026-12-05.md)后，原候选已[STOP](N1-admission-review-2026-12-05.json)，不执行S1以后，也不把这张历史问题卡当作批准协议。
+
 日期：2026-12-05（Asia/Shanghai）。依据研究者“全面审视实验，每一步都知道为什么做”的要求进行自审。研究目标以[研究章程](../RESEARCH_CHARTER.md)为准，文献依据见[综合评估](../related_work/developmental_rsi_synthesis_2026-12-05.md)。本轮只审查；新增模型调用、SSH连接、训练与预算均为0，旧评分/程序/结果不改写。
 
 ## 1. 审查结论

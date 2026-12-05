@@ -1,0 +1,45 @@
+{
+  "study_id": "N1-diagnosis-acquisition-inheritance-editor-advantage",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_type": "pre-experiment contribution and identifiability self-review",
+  "reviewer_provenance": "Codex self-review; not independent scientific confirmation",
+  "decision": "STOP",
+  "decision_scope": "The currently proposed N1, not the Developmental RSI research objective or every possible diagnosis study",
+  "rationale": [
+    "Broad acquisition, reuse and inheritance of improvement procedures overlap closely with primary prior experiments",
+    "No sufficiently consequential discriminating question was established for an isolated diagnosis-module effect",
+    "The proposed three-arm rollback comparison is redundant if only D changes, and incomplete for B/D interactions if B also changes"
+  ],
+  "residual_uncertainty": "Reviewed comparisons do not independently establish every diagnosis-only causal effect; targeted search cannot prove global absence of such work",
+  "evidence_report": "docs/related_work/n1_neighbour_experiment_audit_2026-12-05.md",
+  "source_manifest": "docs/related_work/n1_source_audit_2026-12-05.json",
+  "independent_review_completed": false,
+  "upstream_experiments_reproduced": false,
+  "execution_protocol_frozen": false,
+  "approval_artifact_created": false,
+  "execution_authorized_by_this_review": false,
+  "new_execution_budget": {
+    "model_calls": 0,
+    "model_input_tokens": 0,
+    "model_output_tokens": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "api_cost": 0
+  },
+  "actual_this_review": {
+    "model_calls": 0,
+    "ssh_connections": 0,
+    "training_steps": 0,
+    "upstream_code_executed": false,
+    "cpu_and_network_source_review_performed": true
+  },
+  "prior_counts_preserved": {
+    "rsi_development_model_calls": 249,
+    "rsi_development_output_tokens": 22768,
+    "rsi_development_seconds": 466.346535,
+    "exp001_formal_calls_separate": 4800,
+    "historical_smoke_separate": true
+  },
+  "next_action": "Remove N1 from the execution queue. Admit any future candidate only after a substantive unresolved prediction and minimal identifying comparison are concrete; do not automatically rename N1."
+}
