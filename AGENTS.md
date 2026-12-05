@@ -20,3 +20,10 @@ Current disposition: researcher authorized unchanged v4 full-v4 in the current c
 See docs/reviews/EXP-001-v4-review.json and docs/reviews/EXP-001-v4-remediation-review.md.
 Legacy v3 is superseded. A PASS review alone never authorizes real-model execution.
 This policy records the researcher's 2026-12-05 instruction; later explicit user instructions take precedence.
+
+## Git identity required by the researcher (2026-12-05)
+
+- Future commit author and committer: Faraday-2024 <243667644+Faraday-2024@users.noreply.github.com>.
+- Configure this identity locally in this repository and its SSH checkout. Do not override it with Codex identity or add a Codex co-author trailer.
+- The researcher explicitly chose to preserve historical commits. Do not rewrite history or force-push for the identity change.
+- Commit attribution does not change factual reviewer/provenance records in the scientific evidence.
