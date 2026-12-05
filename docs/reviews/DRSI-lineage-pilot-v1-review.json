@@ -27,7 +27,16 @@
     "additional_real_cli_guard_test": {"passed": 1},
     "final_new_module_windows_tests": {"passed": 15},
     "full_windows_suite": "Not passed: audit venv lacked torch/matplotlib; initial pyarrow collection error was remedied locally; Windows full run interrupted before completion",
-    "linux_full_suite": "GitHub CPU workflow runs on this delivery; inspect the exact commit's Actions result",
+    "linux_full_suite": {
+      "tested_commit": "0acdcaddbd832dd24bbdc23db2f62d198fb46a65",
+      "run_url": "https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47532277608",
+      "passed": 204,
+      "skipped": 1,
+      "skip_reason": "Old downloaded project manifest absent in clean checkout",
+      "source_and_evidence_job": "PASS",
+      "overall_workflow": "FAILURE: pre-existing EXP-001 exact frozen-baseline reproduction check",
+      "frozen_runtime_or_results_modified_to_make_ci_pass": false
+    },
     "real_model_calls": 0,
     "test_double_dispatches": 372,
     "cpu_fingerprint_contract": "35 source files normalized CRLF to LF; CPU replay only, not a REAL runtime binding"
@@ -52,6 +61,14 @@
       "required_resolution": "Keep any future pilot descriptive; formal study additionally requires a substantive contribution, precision plan and separately reviewed sample/cost design"
     }
   ],
+  "separate_legacy_reproduction_issue": {
+    "failure": "verify_formal_result.py --reproduce rejects rebuilt baseline parameters that are not exactly equal",
+    "read_only_windows_diagnostic_numpy": "2.3.2",
+    "observed_windows_B1_slope_absolute_differences": [1.1102230246251565e-16, 5.898059818321144e-17],
+    "scope": "These numbers diagnose the Windows audit environment only; failed Linux coefficients were not captured, so its cause is not established by this diagnostic",
+    "action": "Preserve the CI failure and exact guard; no tolerance relaxation, refit checkpoint, label or result replacement",
+    "affects_new_lineage_unit_tests": false
+  },
   "proposed_pilot_caps_not_allocated": {
     "model_calls": 372,
     "input_tokens": 1142784,

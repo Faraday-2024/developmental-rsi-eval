@@ -62,3 +62,5 @@ Linux或Windows，已有项目CPU环境：
 Windows PowerShell先设置`$env:PYTHONPATH = 'src'`，再执行上述python命令（不带前面的环境赋值）。假后端的token_units只是人工记账单位，不是真实token。
 
 CPU验收包括封存顺序、私有字段投影、相同证据/目标列、独立重复、预算与失败恢复，以及REAL入口关闭。它验证程序，不能产生模型实验结论。复审及剩余工作见[当前自审](reviews/DRSI-lineage-pilot-v1-review.json)。
+
+交付核验：最新程序在Linux通过204项测试、跳过1项旧清单缺失测试，新源码/证据核验通过。整条[CI流程](https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47532277608)仍因旧EXP-001基线参数的全精度相等检查失败而未全绿。本机只读复算发现B1斜率约1e-16的差异，但没有取得失败Linux任务的系数，不据此断定其原因。旧运行程序、参数、标签、评分和精确检查均未修改。
