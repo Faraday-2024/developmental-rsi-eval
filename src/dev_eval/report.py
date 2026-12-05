@@ -145,14 +145,16 @@ def summarize(run_dir, plots=True):
                 diagnostic["alignment"][method]["minus_B0_alignment"]=adjusted_result
             result["cross_model"][dataset]=diagnostic
     costs={}
+    attempts=[read_json(p) for p in (path/"attempts").glob("*.json")]
     for method in ["B2","M1","M2"]:
         selected=[r for r in rows if r["method"]==method]
-        costs[method]={"calls":len(selected),
+        costs[method]={"calls":len(selected),"dispatch_reservations":sum(a["method"]==method for a in attempts),
+            "interrupted_or_unfinished_attempts":sum(a["method"]==method and a["status"] not in ["completed","completed_recovered","failed"] for a in attempts),
             "known_input_tokens":sum(r["input_tokens"] or 0 for r in selected),
             "known_output_tokens":sum(r["output_tokens"] or 0 for r in selected),
             "unknown_token_usage_calls":sum(r["input_tokens"] is None or r["output_tokens"] is None for r in selected),
             "latency_ms":sum(r["latency_ms"] or 0 for r in selected)}
-    result["cost"]={"methods":costs,"supervised_backend_seconds":budget.get("spent_seconds"),
+    result["cost"]={"methods":costs,"attempt_accounting":"Reservations precede dispatch; interrupted reservations have unknown dispatch/token usage and are not scientific observations.","supervised_backend_seconds":budget.get("spent_seconds"),
         "supervised_backend_gpu_hours":budget["spent_seconds"]/3600 if "spent_seconds" in budget and identity["origin"]=="REAL_MODEL" else None,
         "study_wall_seconds":meta.get("study_wall_spent_seconds"),"wall_execution_cap_seconds":meta.get("wall_execution_cap_seconds"),
         "gpu_billing_hours":None,"peak_vram_bytes":max([r.get("peak_vram_bytes") or 0 for r in rows],default=0) or None,

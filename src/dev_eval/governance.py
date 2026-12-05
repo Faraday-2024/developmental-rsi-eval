@@ -7,7 +7,7 @@ def file_hash(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 def versions():
-    names=["torch","transformers","accelerate","numpy","safetensors","datasets"]
+    names=["torch","transformers","tokenizers","huggingface-hub","jinja2","accelerate","numpy","safetensors","datasets"]
     return dict(python=platform.python_version(),**{n:importlib.metadata.version(n) for n in names})
 
 def binding(config,plan,mode,models=None,root=None):

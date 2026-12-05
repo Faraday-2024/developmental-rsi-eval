@@ -99,6 +99,7 @@ def _generate_items(config, items, gold, assets, models, store, budget, client_f
                             "probability_raw":None,"probability_parsed":None,"status":"pending","error_type":None,
                             "input_tokens":None,"output_tokens":None,"latency_ms":None,
                             "origin":store.meta["identity"]["origin"]}
+                        row["attempt_id"]=store.start_attempt(row)
                         started = time.monotonic()
                         try:
                             result = budget.invoke(lambda seconds: client.generate(prompt,cap,method=="B2",seconds),
@@ -121,14 +122,20 @@ def _generate_items(config, items, gold, assets, models, store, budget, client_f
                                 error = "probability_truncated" if result["finish_reason"]=="length" else ("probability_format" if p is None else None)
                                 row.update(probability_raw=result["text"],probability_parsed=p,error_type=error,
                                     status="format_error" if error else "ok")
-                            store.append(row)
                         except BudgetExceeded:
+                            store.finish_attempt(row["attempt_id"],"budget_stop_unknown_dispatch",row)
                             raise
                         except Exception as exc:
                             row.update(status="infra_error",error_type=type(exc).__name__+": "+str(exc),
                                 latency_ms=1000*(time.monotonic()-started))
                             store.append(row)
+                            store.finish_attempt(row["attempt_id"],"failed",row)
                             raise InferenceError(row["error_type"]) from exc
+                        except BaseException:
+                            store.finish_attempt(row["attempt_id"],"interrupted_unknown_dispatch",row)
+                            raise
+                        store.append(row)
+                        store.finish_attempt(row["attempt_id"],"completed",row)
             finally:
                 client.close()
 

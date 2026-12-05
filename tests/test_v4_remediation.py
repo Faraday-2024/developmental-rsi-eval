@@ -260,3 +260,31 @@ def test_blinded_label_audit_is_deterministic_and_does_not_change_primary(tmp_pa
     assert len(cases)==4
     assert not any("model_id" in x or "correctness" in x or "probability_parsed" in x for x in cases)
     assert (tmp_path/"private/label_audit_mapping.json").exists()
+
+def test_interrupted_attempts_are_counted_without_regenerating_fixed_answer(tmp_path,setup_run):
+    Double.interrupt=True
+    with pytest.raises(KeyboardInterrupt):perform(tmp_path,setup_run)
+    perform(tmp_path,setup_run)
+    result=summarize(tmp_path,False)
+    assert sum(m["calls"] for m in result["cost"]["methods"].values())==36
+    assert sum(m["dispatch_reservations"] for m in result["cost"]["methods"].values())==37
+    assert sum(m["interrupted_or_unfinished_attempts"] for m in result["cost"]["methods"].values())==1
+    assert sum(m=="B2" for _,m,_ in Double.calls)==12
+
+def test_unfinished_dispatch_reservation_survives_resume(tmp_path):
+    from dev_eval.store import Store
+    row={"run_id":"TEST_DOUBLE","model_id":"TEST_DOUBLE","key":"x","role":"dev","method":"B2","origin":"TEST_DOUBLE","prompt_sha256":"fake"}
+    with Store(tmp_path,{"test":True}) as s:aid=s.start_attempt(row)
+    with Store(tmp_path,{"test":True}) as s:
+        assert read_json(tmp_path/"attempts"/(aid+".json"))["status"]=="abandoned_on_resume"
+
+def test_storage_failure_is_not_retried_as_duplicate_model_record(tmp_path,setup_run,monkeypatch):
+    from dev_eval.store import Store
+    calls=[]
+    def fail_append(self,row):
+        calls.append(row)
+        raise OSError("TEST_DOUBLE storage failure")
+    monkeypatch.setattr(Store,"append",fail_append)
+    with pytest.raises(OSError,match="storage failure"):perform(tmp_path,setup_run)
+    assert len(calls)==1
+    assert calls[0]["status"]!="infra_error"

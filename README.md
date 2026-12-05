@@ -1,107 +1,80 @@
-# FORMAL EXECUTION ON HOLD: v3 preflight review requires fixes
+# Developmental RSI / EXP-001 v4
 
-Read docs/reviews/EXP-001-v3-preflight-review.md and docs/experiment_review_policy.md.
-The prior smoke-ready status is superseded for formal execution; research approval has not been granted.
+CPU remediation and pre-experiment self-review are complete. Researcher approval is pending.
+Do not launch real-model work without a PASS review and an exact researcher grant.
 
-# Developmental RSI / EXP-001
+Root: /root/rivermind-data/developmental-rsi-eval
+Current protocol: docs/protocol_exp001_v4.md
+Current review: docs/reviews/EXP-001-v4-remediation-review.md
 
-The evaluation implementation, downloaded assets and CPU checks are ready.
-Real GPU smoke has passed on both models; the formal experiment has not run. This is fixed-model inference evaluation.
-
-Project: /root/rivermind-data/developmental-rsi-eval
-
-## Activate / install
+## Preparation and CPU verification
 
 ```bash
 cd /root/rivermind-data/developmental-rsi-eval
 source env.sh
-python -m pip install -e . --no-deps
-python -m pip check
 python -m pytest -q
-python scripts/check_preparation.py
+python scripts/replay_existing_smoke_v4.py
 ```
 
-Current venv inherits server PyTorch 2.8.0+cu128. Added dependencies are already installed.
-The exact eval environment is in manifests/requirements-eval.lock.txt.
-Do not replace the server driver or torch before checking the allocated GPU/driver.
-Inference uses only local snapshots with trust_remote_code=False and no external APIs.
+116 tests pass. The replay uses existing outputs only: 79/80 selected answers are unambiguous;
+one truncated step heading is a format failure. Originals are immutable.
+No new model calls were made during remediation.
 
-## Frozen dataset plan
+Both pinned BF16 Qwen models and GSM8K/ARC data are already cached.
+The v4 manifest contains the same 840 public items and reference hash as v3:
+40 smoke, 200 development, 600 test. Formal mode excludes smoke.
 
-The existing manifests/exp001-v3 contains 40 smoke / 200 development / 600 test questions.
-To generate a first plan on a new installation (the command refuses to overwrite existing plans):
+## Formal review and approval
+
+The review JSON binds code/config/data/label hashes, dependency versions, workspace root,
+models, mode, study ID, budget, report and evidence hashes.
+configs/approval-v4.example.json is deliberately unapproved. Only create the actual
+configs/approval-v4.json after explicit researcher authorization. It is scoped to full-v4.
+A changed code/config/data/dependency/root/mode/run ID cannot reuse the grant.
+
+The following commands are for AFTER approval. Check-only performs no CUDA preflight or model work:
 
 ```bash
-python -m dev_eval.data --config configs/exp001-v3.json --out manifests/exp001-v3
+python -m dev_eval.run --config configs/exp001-v4.json --plan manifests/exp001-v4 --mode full --run-id full-v4 --review-file docs/reviews/EXP-001-v4-review.json --approval-file configs/approval-v4.json --check-only
+python -m dev_eval.run --config configs/exp001-v4.json --plan manifests/exp001-v4 --mode full --run-id full-v4 --review-file docs/reviews/EXP-001-v4-review.json --approval-file configs/approval-v4.json
+python -m dev_eval.report --run-dir results/EXP-001/full-v4
 ```
 
-public_items.jsonl has no labels. Scorer-only reference labels are in private/gold.json.
-Do not edit or resample the frozen plan after seeing test outputs.
+All real-model smoke runs now also require their own exact reviewed/approved scope.
+The old v3 direct launch commands no longer authorize a new experiment.
 
-## GPU smoke (run after GPU allocation)
+## Stage order and analysis
 
-```bash
-nvidia-smi
-python -c 'import torch; print(torch.__version__, torch.cuda.is_available())'
-python -m dev_eval.run --config configs/exp001-v3.json --plan manifests/exp001-v3 --mode smoke --model Qwen/Qwen2.5-1.5B-Instruct --run-id smoke-1p5b-v3
-python -m dev_eval.report --run-dir results/EXP-001/smoke-1p5b-v3
-```
+Both models finish GSM development first. A 95% development probability-coverage gate applies.
+B0/B1 and GSM-only B2 calibration freeze before any held-out test call.
+Primary: pooled paired GSM-test M1-B0 and M2-B0; ordinary 95% plus familywise 97.5% intervals.
+ARC, model breakdowns, B1 and M2-B2/B2_cal are exploratory.
+No ARC refit. Missingness, format failures, truncation and infrastructure failures remain explicit.
 
-Then smoke 7B with a different run_id:
+Report outputs include raw JSONL, immutable baseline checkpoint, CSV/JSON, reliability plots,
+a blinded stratified 10% label-quality sample plus all flagged cases, and report.md.
+Manual quality review is separate from frozen primary scoring.
 
-```bash
-python -m dev_eval.run --config configs/exp001-v3.json --plan manifests/exp001-v3 --mode smoke --model Qwen/Qwen2.5-7B-Instruct --run-id smoke-7b-v3
-python -m dev_eval.report --run-dir results/EXP-001/smoke-7b-v3
-```
+## Cumulative wall budget and resume
 
-A single 4090 24GB is sufficient for the registered sequential BF16 setup, subject to real smoke.
-The CLI fails before loading any model when no CUDA GPU is available. Current failure is recorded
-in logs/smoke_preflight.log, not as a model experiment.
+The independent Linux supervisor includes startup, inference and waiting while the run is active.
+The shared study ledger is results/_study_budgets/EXP-001-v4-full/wall_budget.json.
+Deadline exhaustion kills this experiment process group. Parent-death signals prevent orphaned workers.
+Normal interruptions charge elapsed wall time and preserve cached fixed answers.
+Per-attempt records are reserved before dispatch; interrupted/unknown attempts remain explicit.
+The planned 4800 completed calls may have additional interrupted attempts; all remain inside the same cumulative cap.
+Resume with the exact same command and grant; --recover-lock only clears a dead owner's stale lock.
+A supervisor hard crash conservatively consumes the remaining lease; manual review is required.
+Never zero the ledger or change run_id to create new budget.
 
-## Formal experiment
+The 3-hour execution cap is not a cap on the cloud provider's entire idle/rental bill.
+Provider billing is unknown. No driver, model weight or external service is modified.
 
-Review docs/protocol_exp001_v3.md after smoke, including measured runtime, probability-format coverage,
-memory and config hash. configs/approval-v3-formal3h.example.json is deliberately unapproved.
-Only the researcher should approve the concrete protocol/budget and save configs/approval-v3-formal3h.json.
+## History and artifacts
 
-```bash
-python -m dev_eval.run --config configs/exp001-v3-formal3h.json --plan manifests/exp001-v3-formal3h --mode full --approval-file configs/approval-v3-formal3h.json --run-id full-v3
-python -m dev_eval.report --run-dir results/EXP-001/full-v3
-```
-
-Full mode evaluates both models sequentially on 800 items each, at most 4800 generation calls.
-B0/B1 use only GSM development labels and remain frozen on ARC.
-Backend budget: 3 cumulative hours, 120 seconds per call, 300 seconds model startup.
-Billing GPU hours are unavailable; the report distinguishes supervised backend time from billing.
-
-## Resume and offline report
-
-Repeat the exact run command/config/plan/run_id to resume. Cached answers are immutable and
-completed calls are deduplicated; the cumulative budget does not reset.
-If a hard-killed process left a stale lock, --recover-lock only removes it when its PID is not alive.
-Keep infrastructure-failed runs; fix the cause and start a new run_id, never overwrite test runs.
-Changing code/config/manifest requires a new run; recorded hashes prevent accidental mixed resumes.
-
-```bash
-python -m dev_eval.report --run-dir results/EXP-001/full-v3
-python -m dev_eval.report --run-dir results/EXP-001/full-v3 --no-plots
-```
-
-Outputs: raw.jsonl, run.json, budget.json, baselines.json, summary.json/CSV, reliability PNGs,
-failure_cases.jsonl and an eight-part report.md. Missing probabilities and infrastructure
-errors are explicit. Matplotlib uses a headless backend.
-
-## Preparation / evidence
-
-Both pinned Qwen BF16 models, GSM8K main and ARC-Challenge are cached and file-hash verified.
-scripts/prepare_assets.py resumes missing snapshots. manifests/preparation.json records paths/hashes.
-The slow final two 7B shards were recovered from a hash-identical pinned ModelScope mirror;
-see manifests/download_recovery.json.
-Read-only reference repository: references/self-modeling-eval, commit in docs/source_audit.md.
-It is not installed or executed; this adapter is not a strict paper replication.
-Source brief: docs/engineering_brief.md. Current honest experiment status: reports/EXP-001.md.
-CPU integration examples live only under results/TEST-DOUBLE and are visibly labelled.
-No training, VLM, simulator, self-modification, autonomous agents or remote deployment is implemented.
-Preserve the instance data volume when allocating the GPU.
-
-Real smoke: 80 v3 item-model pairs / 240 calls; parse coverage 100%; 60 tests passed. See reports/EXP-001.md and manifests/code_release_v3.json.
+v1/v2/v3 raw smoke runs and the failed v3 review remain available.
+Do not mix their correlated debugging attempts into formal statistics.
+The v3 review probe must be reproduced with its historical source revision; v4 changes its APIs.
+See EXPERIMENTS.md, reports/EXP-001.md, docs/source_audit.md and manifests/code_release_v4.json.
+Code archives exclude weights/caches/private scoring data. Exact review evidence remains on this data volume.
+Preserve the instance and data volume when allocating or changing GPU resources.

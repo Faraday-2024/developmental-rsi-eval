@@ -1,4 +1,4 @@
-import json, os, time
+import json, os, time, uuid
 from pathlib import Path
 from .common import atomic_json, canonical, read_json
 
@@ -29,6 +29,7 @@ class Store:
             self.raw = self.path/"raw.jsonl"
             self.records = {}
             self._read()
+            self._recover_attempts()
         except BaseException:
             self.close()
             raise
@@ -60,6 +61,26 @@ class Store:
         if self.raw.stat().st_size and not self.raw.read_bytes().endswith(b"\n"):
             with self.raw.open("ab") as f:
                 f.write(b"\n")
+    def _recover_attempts(self):
+        completed={r.get("attempt_id"):r for r in self.records.values() if r.get("attempt_id")}
+        for path in (self.path/"attempts").glob("*.json"):
+            event=read_json(path)
+            if event["status"]=="reserved":
+                row=completed.get(event["attempt_id"])
+                event.update(status="completed_recovered" if row else "abandoned_on_resume")
+                atomic_json(path,event)
+    def start_attempt(self,row):
+        attempt_id=uuid.uuid4().hex
+        event={k:row[k] for k in ["run_id","model_id","key","role","method","origin","prompt_sha256"]}
+        event.update(attempt_id=attempt_id,status="reserved",started_unix=time.time(),input_tokens=None,output_tokens=None)
+        atomic_json(self.path/"attempts"/(attempt_id+".json"),event)
+        return attempt_id
+    def finish_attempt(self,attempt_id,status,row=None):
+        path=self.path/"attempts"/(attempt_id+".json")
+        event=read_json(path);event.update(status=status)
+        if row:
+            for key in ["input_tokens","output_tokens","latency_ms","error_type"]:event[key]=row.get(key)
+        atomic_json(path,event)
     @staticmethod
     def key(row):
         return row["model_id"],row["key"],row["method"]
