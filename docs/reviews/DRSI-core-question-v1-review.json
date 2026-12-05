@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "artifact_id": "Q-CORE-v1",
+  "artifact_type": "research question card and identifiability analysis, not an execution protocol",
+  "reviewer_provenance": "Codex self-review, not independent scientific confirmation",
+  "question_card_completed": true,
+  "real_experiment_admission": "REVISE",
+  "novelty_confirmed": false,
+  "implementation_review_passed": false,
+  "N1_disposition_preserved": "STOP",
+  "main_goal": "Conditions under which acquired improvement ability transfers, accumulates or stalls",
+  "focused_relation": "Interaction between improver origin and target lineage under common-target, informed-baseline and bounded-resource comparisons",
+  "evidence": [
+    "docs/proposals/developmental_rsi_core_question_2026-12-05.md",
+    "docs/related_work/developmental_rsi_conditions_2026-12-05.md",
+    "docs/related_work/developmental_rsi_conditions_sources_2026-12-05.json"
+  ],
+  "completed_findings": [
+    "Generic strategy mismatch and continued adaptation are already studied; not claimed as a new mechanism",
+    "Existing cross-domain optimizer transfer is positive evidence against a universal lineage-only explanation",
+    "Common-target editing and head-start adjustment are established measurement ideas",
+    "Equal average advantage can arise from portable gains or a diagonal-only gain matrix; the analytic example is not model evidence",
+    "Observed ancestry logs cannot reconstruct unperformed counterfactual editing jobs",
+    "Lineage dependence alone cannot uniquely identify code co-adaptation rather than familiarity or learned source content"
+  ],
+  "open_admission_findings": [
+    {
+      "id": "C1",
+      "severity": "critical",
+      "finding": "Substantive contribution beyond existing transfer and interaction research has not been cleared",
+      "required_resolution": "Establish a consequential conditional prediction and verify closest complete designs; drop the candidate if already sufficiently answered"
+    },
+    {
+      "id": "C2",
+      "severity": "critical",
+      "finding": "Current two-instruction editor does not implement this card's system, public-evidence, independent-acquisition and cross-target contracts",
+      "required_resolution": "Concrete minimal implementation and CPU counterexamples, frozen data/evaluation boundaries and compatibility checks before any real calls"
+    },
+    {
+      "id": "C3",
+      "severity": "critical",
+      "finding": "No measured per-job cost or justified formal precision, sample size and cumulative budget exists",
+      "required_resolution": "Specify acquisition and editing dispatch bounds, include evaluation and failures, freeze effect thresholds and a resource-bound implementation review"
+    }
+  ],
+  "completed_this_turn": {
+    "source_review_and_condition_matrix": true,
+    "competing_predictions_and_identifying_comparison": true,
+    "analytic_counterexample": "hand calculation only; not synthetic model output or a novel theorem",
+    "senior_briefing": "docs/briefings/developmental_rsi_progress_for_senior_2026-12-05.md",
+    "new_model_calls": 0,
+    "new_ssh_connections": 0,
+    "training_steps": 0,
+    "new_api_spending": 0,
+    "upstream_code_executed": false
+  },
+  "new_execution_budget": {
+    "model_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "api_spending": 0
+  },
+  "approval_artifact_created": false,
+  "actual_run_started": false,
+  "prior_rsi_development_model_calls": 249,
+  "exp001_formal_model_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "old_evidence_and_labels_changed": false
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Targeted condition comparison and hypothesis formulation for Q-CORE-v1; not systematic novelty clearance",
+  "systematic_review": false,
+  "novelty_confirmed": false,
+  "primary_paper_count": 8,
+  "queries": [
+    "recursive self improvement optimizer transfer target maturity headroom diminishing returns meta optimizer nonstationarity",
+    "\"recursive self-improvement\" \"bottleneck\" \"shift\"",
+    "\"self-improvement\" \"editor advantage\" \"target\"",
+    "\"self-improvement\" \"optimizer\" \"negative transfer\"",
+    "\"recursive self-improvement\" \"non-stationary\"",
+    "\"self-improvement\" \"optimizer\" \"stale\"",
+    "\"The RSI Tax\" saturation evaluator",
+    "\"Continually Adapting Optimizers Improve\"",
+    "\"recursive self-improvement\" \"co-adaptation\"",
+    "\"recursive self-improvement\" \"lineage\" \"transfer\"",
+    "\"ModularRSI\" \"generalizable\"",
+    "\"meta-optimizer\" \"co-adaptation\" \"target\""
+  ],
+  "primary_papers": [
+    {
+      "id": "Hyperagents",
+      "url": "https://arxiv.org/pdf/2603.19461v2",
+      "version": "v2",
+      "read_scope": [
+        "5.2 from prior audit",
+        "5.3",
+        "D.4-D.5"
+      ],
+      "use": "Positive meta transfer; continued-transfer contrast in 5.3 not statistically significant",
+      "implementation_scope": "Prior pinned selective audit reused; raw logs not downloaded or analysed",
+      "method_reproduced": false
+    },
+    {
+      "id": "Waiting-for-Godel",
+      "url": "https://arxiv.org/html/2612.06167v1",
+      "version": "v1",
+      "read_scope": [
+        "3.4",
+        "4.3-4.4",
+        "6"
+      ],
+      "use": "Common targets from each archive, informed baseline, unstable quality gains and lower token usage",
+      "implementation_scope": "Prior published patches only; complete official implementation not verified",
+      "method_reproduced": false
+    },
+    {
+      "id": "Skill-Infinity",
+      "url": "https://arxiv.org/html/2610.35434v1",
+      "version": "v1",
+      "read_scope": [
+        "3, 4.3 and appendix C from prior audit",
+        "primary record re-opened"
+      ],
+      "use": "Editable meta-skill, seed substitution and use of acquired rules",
+      "implementation_scope": "Prior pinned repository is a code-release placeholder",
+      "method_reproduced": false
+    },
+    {
+      "id": "SIM",
+      "url": "https://arxiv.org/html/2611.18856v2",
+      "version": "v2",
+      "read_scope": [
+        "3, C.3, E.4.1 from prior audit"
+      ],
+      "use": "Root-cause/full-record inheritance and paired continuation",
+      "implementation_scope": "Verified author project from prior audit; complete implementation not linked there",
+      "method_reproduced": false
+    },
+    {
+      "id": "metaTextGrad",
+      "url": "https://arxiv.org/html/2505.18524v2",
+      "version": "v2, 2025-10-22",
+      "read_scope": [
+        "abstract and method overview",
+        "4.4-4.5"
+      ],
+      "use": "Optimizer optimization and cross-model/dataset transfer are existing work",
+      "implementation_scope": "Paper only; no repository audit or reuse",
+      "method_reproduced": false
+    },
+    {
+      "id": "Meta-Guard",
+      "title": "Continually Adapting Optimizers Improve Meta-Generalization",
+      "url": "https://opt-ml.org/papers/2023/paper109.pdf",
+      "version": "OPT2023 workshop paper; follows paper date, not crawl date",
+      "read_scope": [
+        "abstract",
+        "2-5"
+      ],
+      "use": "Mismatch and continued optimizer adaptation already studied in a gradient/LSTM setting",
+      "implementation_scope": "Paper only; no repository audit or execution",
+      "method_reproduced": false
+    },
+    {
+      "id": "ModularRSI",
+      "url": "https://arxiv.org/pdf/2609.14857v2",
+      "version": "v2, 2026-10-09",
+      "read_scope": [
+        "abstract",
+        "3",
+        "5.3",
+        "6.1-6.5"
+      ],
+      "use": "Disjoint evolution, modular task-harness transfer and ablations",
+      "official_repository": "https://github.com/IQuestLab/ModularRSI",
+      "implementation_scope": "Official README read online; implementation not copied, executed or fully audited",
+      "method_reproduced": false
+    },
+    {
+      "id": "RSI-Tax",
+      "url": "https://arxiv.org/html/2611.13524v1",
+      "version": "v1, 2026-11-10",
+      "read_scope": [
+        "abstract",
+        "introduction, cost decomposition and discussion",
+        "prior synthesis"
+      ],
+      "use": "Acquisition, verification and execution cost accounting",
+      "implementation_scope": "Paper only; no reproduction",
+      "method_reproduced": false
+    }
+  ],
+  "supplementary_author_document": {
+    "title": "RI Is Not RSI: Why Self-Improving Systems Require a Baseline",
+    "url": "https://huggingface.co/blog/daicelabs/ri-is-not-rsi",
+    "type": "Author technical article, not peer-reviewed consensus",
+    "read_scope": [
+      "comparison definitions",
+      "head-start adjusted estimand",
+      "pilot and limitations overview"
+    ],
+    "use": "Existing distinction between descendant quality and progress beyond starting advantage; no pilot independently verified"
+  },
+  "discovery_only": [
+    {
+      "title": "Evolving with Open Worlds: Towards Recursive Self-Improvement for Future Forecasting",
+      "url": "https://arxiv.org/abs/2610.29784",
+      "read_scope": "Abstract/method overview only; detailed results not used"
+    },
+    {
+      "title": "Self-Evolution Should Be Stable, Not Frozen: Lyapunov-Gated Recursive Self-Improvement",
+      "url": "https://acceptodds.com/papers/iclr2027-35186",
+      "read_scope": "Third-party discovery only; not primary evidence or novelty clearance"
+    }
+  ],
+  "previous_repository_pins": "docs/related_work/n1_source_audit_2026-12-05.json",
+  "new_repository_source_downloads_claimed": 0,
+  "upstream_methods_reproduced": 0,
+  "new_model_calls": 0,
+  "new_ssh_connections": 0,
+  "training_steps": 0,
+  "new_api_spending": 0,
+  "analytic_example": "Symbolic two-by-two matrices, hand calculation only; not model evidence or a novel theorem",
+  "limitations": [
+    "Targeted reading cannot establish global absence of origin-by-target interaction studies",
+    "Complete cross-lineage editing matrix is not available in inspected reports; unobserved edits cannot be reconstructed from ancestry edges",
+    "No executable protocol, formal compute estimate or approval created",
+    "Prior 55-source catalog preserved; counts are reading records, not independent confirmations"
+  ]
+}

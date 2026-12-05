@@ -2,6 +2,8 @@
 
 本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
+当前主线是解释系统如何从经验改变改进方法，以及这种能力何时可迁移、继续积累或停滞。[核心问题卡](docs/proposals/developmental_rsi_core_question_2026-12-05.md)已给出“改进器来源×目标谱系”的具体预测与交叉比较；[条件对照](docs/related_work/developmental_rsi_conditions_2026-12-05.md)承接八项论文的已有答案。新颖性、实现与预算尚未通过真实实验准入，[自审结论为REVISE](docs/reviews/DRSI-core-question-v1-review.json)，无新模型调用。对外说明见[给师兄的项目进展说明](docs/briefings/developmental_rsi_progress_for_senior_2026-12-05.md)，含可直接口头汇报的版本。
+
 本轮两项审查已完成：
 - [相关工作综合评估](docs/related_work/developmental_rsi_synthesis_2026-12-05.md)：整合55项来源，复核15项关键原始来源；不是系统综述或55项复现。
 - [实验逐步审查](docs/reviews/developmental_rsi_experiment_audit_2026-12-05.md)：逐项说明目的、主目标推进、混淆、必要控制、删去步骤的后果及停止规则。
