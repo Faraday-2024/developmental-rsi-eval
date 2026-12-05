@@ -1,0 +1,13 @@
+{
+  "status": "FROZEN_FOR_APPROVED_SELF_AUDIT",
+  "files": {
+    "audits/exp001-cpu-v1/protocol.json": "bd72a51795b2ab88f5ce80b36b9a4fa489b996d6dcfa6b9763419ffb82a47ffb",
+    "scripts/cpu_audit.py": "a9294cbbac68e10bccd35fe0a195a79d92cf9f0e495fd6a9ac819322396deafc",
+    "scripts/cpu_audit_analyze.py": "ae295e40b3c54ba207e49486a931f62bcef1bda555da07a14cfad1f23b1aaecc",
+    "scripts/audit_tools/selection.py": "093345b9d639e685aba960a2b4e66fabb826b3d84a7d17602a657d50e8770594",
+    "tests/test_cpu_audit.py": "428ecad16ed20c650667fa3d29e8266923b1f3726bc7012999eea7d7e665b59b"
+  },
+  "authorization": "Researcher: proceed; self-audit first, independent confirmation later",
+  "gpu_calls": 0,
+  "api_calls": 0
+}

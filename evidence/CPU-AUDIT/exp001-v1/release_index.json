@@ -1,0 +1,16 @@
+{
+  "status": "SELF_AUDIT_ONLY",
+  "independent_validation": "PENDING",
+  "manual_resolution_sha256": "8197d16c6f73ee0a49b0638ca2ea64d1f54ab01c9fcad6ca6957e78b98010749",
+  "artifacts": {
+    "annotations.jsonl": "a9ec7ebf9eb3787c769c7fd18fe496edbde814614ffdb418f288d7cdc7fedbbd",
+    "annotations.lock.json": "9d2e4ff116ac36556a0b7f93752a5a1e52aeb7fe9e308f25665228971bed8efb",
+    "derived_decisions.jsonl": "6c46246a5893f2597cd51e8ef6ba4e985e4cc7ccb8b5bbdc3079ff376b499b03",
+    "draft_annotations.jsonl": "ba1ef4a35b1f19f6bc2296209f228e08b6bdd93548fb64de91b9560125096cd9",
+    "freeze.json": "514db38adac40985a2dd8b8a1411dcd01a264acaa2995e037a2dbdcc0ad7af74",
+    "packet.jsonl": "2dd421b9929463f86c22cc8254396cc0dd90ba3d0e901004c1549cc0467a5ae5",
+    "packet_manifest.json": "d7f39027a38dc0d73e218ccf5e2ac748c59a8328355428330d0f23d3aa788668",
+    "prepare_integrity.json": "b2c8f3fa1df70db7fe142d8b9791b45f6b7c170fc691eb1a1d95e5ebb022a568",
+    "sensitivity.json": "aa5c497b9de9f1844c2a4f036f7234bea1ef4d3c9e4c220f3c00fbf1b32ae104"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "audit_id": "EXP001-CPU-AUDIT-v1",
+  "date": "2026-12-05",
+  "kind": "POSTHOC_RULE_ASSISTED_SELF_AUDIT_NOT_INDEPENDENT_VALIDATION",
+  "authorization": "Researcher: proceed; then explicitly chose self-audit first, independent confirmation later.",
+  "source_raw_sha256": "bfd794dbe603d4dc4c3d51e85df92e836fd004b9f7104d8c24dc10b1b332f1d5",
+  "scope": {
+    "development_answers": 400,
+    "test_random": 120,
+    "test_extra_flagged": 47,
+    "total": 567
+  },
+  "budget": {
+    "gpu_calls": 0,
+    "api_calls": 0,
+    "api_cost": 0
+  },
+  "blinding": [
+    "model_id",
+    "role",
+    "sampling_reason",
+    "probabilities",
+    "automatic_selection",
+    "correctness",
+    "reference_answer"
+  ],
+  "selection_rules": {
+    "target": "expressed final selection, not reasoning truth",
+    "markers": "inline/standalone/repeated ####, balanced boxed, explicit answer phrases",
+    "terminal": "unambiguous number or option, not step headings",
+    "conflict_refusal": "abstain; unresolved cases may receive a logged manual SELF resolution",
+    "percent": "as-written number retained, percent recorded; no silent fractional conversion",
+    "units": "record, do not invent conversions; clock/composite quantities reviewed explicitly"
+  },
+  "analysis": {
+    "baseline": "refit unchanged B0/B1/B2 calibration on all 400 development scenario labels",
+    "hybrid": "change resolved audited cases only; unaudited test and unresolved labels explicitly retain original values",
+    "random": "120 random cases separated from 47 extra flagged cases",
+    "intervals": "original cluster bootstrap seed42, 2000 repetitions, 95% and 97.5%",
+    "probabilities": "all original predictions unchanged",
+    "interpretation": "conditional partial-label-change scenario, not whole-test corrected performance"
+  },
+  "stop": "Additional random-case material discrepancies keep scientific validation on hold. No automatic full-test audit or new inference.",
+  "preservation": "Frozen v4 src and artifacts unchanged. Freeze audit sources before preparing packet; lock selections before reference lookup. Known failures were already inspected, so this is post-hoc, not preregistration."
+}

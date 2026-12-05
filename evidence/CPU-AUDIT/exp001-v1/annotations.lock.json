@@ -1,0 +1,9 @@
+{
+  "scope": "SELECTIONS_LOCKED_BEFORE_REFERENCE_LOOKUP",
+  "annotations_sha256": "a9ec7ebf9eb3787c769c7fd18fe496edbde814614ffdb418f288d7cdc7fedbbd",
+  "packet_sha256": "2dd421b9929463f86c22cc8254396cc0dd90ba3d0e901004c1549cc0467a5ae5",
+  "cases": 567,
+  "resolved": 559,
+  "provenance": "RULE_ASSISTED_SELF_AUDIT_WITH_LOGGED_MANUAL_RESOLUTIONS",
+  "independent_confirmation": "PENDING"
+}

@@ -23,6 +23,8 @@ This policy records the researcher's 2026-12-05 instruction; later explicit user
 
 ## Git identity required by the researcher (2026-12-05)
 
+Latest authorization/status: researcher approved the bounded CPU self-audit and explicitly deferred independent confirmation. EXP001-CPU-AUDIT-v1 completed with 567 rule-assisted self-audit cases and a conditional partial-label-change sensitivity analysis; independent/scientific validation remains PENDING. No new model experiment is authorized. Preserve original v4 and frozen audit sources; see reports/EXP001-CPU-AUDIT-v1.md.
+
 - Future commit author and committer: Faraday-2024 <243667644+Faraday-2024@users.noreply.github.com>.
 - Configure this identity locally in this repository and its SSH checkout. Do not override it with Codex identity or add a Codex co-author trailer.
 - The researcher explicitly chose to preserve historical commits. Do not rewrite history or force-push for the identity change.

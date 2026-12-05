@@ -1,0 +1,15 @@
+{
+  "cases": 567,
+  "development": 400,
+  "test_random": 120,
+  "test_extra": 47,
+  "packet_sha256": "2dd421b9929463f86c22cc8254396cc0dd90ba3d0e901004c1549cc0467a5ae5",
+  "forbidden_fields_absent": [
+    "model_id",
+    "role",
+    "probability",
+    "automatic_selection",
+    "correctness",
+    "reference_answer"
+  ]
+}

@@ -20,6 +20,7 @@ jobs:
       - run: python scripts/verify_release.py
       - run: python scripts/power_sensitivity.py
       - run: python scripts/verify_formal_result.py
+      - run: python scripts/reproduce_cpu_audit.py --integrity-only
   cpu-tests:
     runs-on: ubuntu-22.04
     timeout-minutes: 20
@@ -49,4 +50,6 @@ jobs:
         run: python -m pytest -q -r s
       - name: Reproduce completed formal statistics without inference
         run: python scripts/verify_formal_result.py --reproduce
+      - name: Reproduce conditional CPU self-audit statistics
+        run: python scripts/reproduce_cpu_audit.py
       - run: python scripts/verify_release.py

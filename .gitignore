@@ -20,4 +20,5 @@ id_ed25519*
 evidence/EXP-001/full-v4/attempts/
 evidence/EXP-001/full-v4/private/
 evidence/EXP-001/full-v4/raw.jsonl
+evidence/CPU-AUDIT/**/private/
 *.bundle

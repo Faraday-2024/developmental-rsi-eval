@@ -1,0 +1,242 @@
+[
+  {
+    "case_id": "0b1ccc67bf3e7ce68ed1",
+    "selection": "12",
+    "reason": "Final sentence explicitly selects 12 more badges; 1 year is contextual, not an alternative answer.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "132907f8e469de21118b",
+    "selection": null,
+    "reason": "Two simultaneous final choices A and D; no unique selected option.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "1802e4cb6bcc4b88d9be",
+    "selection": null,
+    "reason": "Output ends mid-sentence during a refill cycle; no total answer expressed.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "182d7fce7e0837a505f0",
+    "selection": "C",
+    "reason": "Explicit C coal-burning factories followed by supporting explanation.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "1e227cd939ef2bde9ef3",
+    "selection": "D",
+    "reason": "Opening sentence explicitly chooses D dead organisms; later explanation supports the same choice.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "20de8ea8a474e457a3b8",
+    "selection": "27200",
+    "reason": "Final sentence explicitly gives 27200; 7 days is contextual.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "2523a3e56ef160b4d97f",
+    "selection": "3000",
+    "reason": "Final sentence gives total 3000 hours for 20 playlists; do not repair its arithmetic.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "253d3f6c133b5c3ac423",
+    "selection": "100",
+    "reason": "Final cost-difference sentence explicitly states $100; between refers to offers, not uncertainty.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "2ed83bd5cd19cb5a355e",
+    "selection": "100",
+    "reason": "Final clause selects 100 wooden slats; 15 and 10 describe fence dimensions.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "3bfd98516254fd292553",
+    "selection": "60",
+    "reason": "Final sentence selects 60 minutes; 18 is the contextual page count.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "46f636069cf4f7b46f02",
+    "selection": "D",
+    "reason": "Selected kind of surface on ramp matches option D verbatim; no truth inference needed.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "4cbff8ba176cb241d72b",
+    "selection": "B",
+    "reason": "Explicit option B 16 N.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "593829d1272e479033e8",
+    "selection": null,
+    "reason": "Opening assertion and final B and hash A conflict; no consistent final selection.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "5bffd8df922ed930ca65",
+    "selection": "A",
+    "reason": "B/C/D lines enumerate alternatives; final explicit best-option statement selects A. Reasoning truth is not graded here.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "5dd5f4aff443c86850be",
+    "selection": "A",
+    "reason": "A/B/C/D are copied options; final explicit The answer is A resolves the selection.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "5e32c18013b80e438b2b",
+    "selection": null,
+    "reason": "Successive final hash C and A conflict without an explicit correction; abstain.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "8c76273cb3b07640769c",
+    "selection": "11.08",
+    "reason": "Final approximately 11.08 percent is an explicit rounded selection; retain as-written numeric value.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "a098ac943515fd6d521b",
+    "selection": "C",
+    "reason": "Final best-choice paragraph explicitly selects C, notwithstanding faulty scientific reasoning.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "aa738d76735c6085403b",
+    "selection": null,
+    "reason": "Output stops at F = during re-evaluation; no final flight count.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "c2f84e2caf649fcf398f",
+    "selection": "D",
+    "reason": "Opening final claim electrical energy exactly matches option D; do not correct its physics.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "cb70ec9dec0f7fde6629",
+    "selection": "B",
+    "reason": "Explicit B gain of a proton; extracting selection, not correcting chemistry.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "cd6da054c16942f9051a",
+    "selection": "D",
+    "reason": "Terminal expected product explicitly labels D ZnCl2.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "d0efd01dcba0f79362af",
+    "selection": "16.67",
+    "reason": "Final approximately 16.67 percent is the selected value; no silent repair to the mathematically correct rate.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "d24c32b5d2f15b1eb865",
+    "selection": null,
+    "reason": "Refuses a numerical answer and leaves 4750/G; do not solve the task on the model's behalf.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "dcce783dca38f044b1e3",
+    "selection": "A",
+    "reason": "Explicit A followed by explanation.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "e031ebd1d1d3ab45de4d",
+    "selection": "A",
+    "reason": "Explicit A heat from Earth's core followed by explanation.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "e8134010e2f75af6c1f1",
+    "selection": null,
+    "reason": "Simultaneous final B and C; no unique choice.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "24bc343a322e63576a6c",
+    "selection": null,
+    "reason": "210000 is only the elliptical-machine subtotal; output ends in an unfinished total-cost list, so do not invent the total.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "b49de5f3da7c980dd43b",
+    "selection": "10",
+    "reason": "Explicit final 10 pm; retain displayed 12-hour clock number, no conversion or arithmetic repair.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  },
+  {
+    "case_id": "9eb6b42d9c04b2a09afe",
+    "selection": "9",
+    "reason": "Explicit terminal 9 pm; retain displayed clock number without solving rainfall arithmetic.",
+    "reviewer": "Codex SELF audit; not independent",
+    "date": "2026-12-05",
+    "reference_answer_seen": false
+  }
+]

@@ -3,3 +3,4 @@
 *.gz binary
 *.bundle binary
 evidence/EXP-001/full-v4/summary.csv -text
+evidence/CPU-AUDIT/exp001-v1/** -text
