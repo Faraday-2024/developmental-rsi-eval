@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "retrieved_utc": "2026-12-05T15:02:12.691731+00:00",
+  "purpose": "Candidate evaluation audit, not benchmark selection or an executable experiment",
+  "scale_snapshot": {
+    "repo": "scaleapi/rsi-benchmark",
+    "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+    "repository_task_packages": 47,
+    "public_sample_packages": 4,
+    "published_leaderboard_task_count": 45,
+    "exact_leaderboard_membership_bound": false,
+    "inventory_caution": "Repository has 47 task packages; do not equate its directory listing with the published 45-task evaluation snapshot",
+    "inventory_source": "Pinned complete Git tree metadata; no full task download",
+    "resource_projection_count": 8
+  },
+  "other_public_contracts": [
+    {
+      "repo": "openai/mle-bench",
+      "commit": "507f92e1138bb6e40dac5c6ee7a6758e6424bf97",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/openai/mle-bench/507f92e1138bb6e40dac5c6ee7a6758e6424bf97/README.md",
+      "sha256": "586bbc19cb2a3e11be61021866ef6436cf4b4d935bb1db088984b567b76595bb",
+      "bytes": 20988,
+      "scope": "Public README: purpose, runtime, maintenance and resource guidance only; no task solutions, test data or trajectories"
+    },
+    {
+      "repo": "METR/RE-Bench",
+      "commit": "a0cc6d4a91b20f84ebef505d5c72358f88b3b389",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/METR/RE-Bench/a0cc6d4a91b20f84ebef505d5c72358f88b3b389/README.md",
+      "sha256": "8c14877d8b1176d3fb58495e4216e9154c5516b5b00baf0f7027a025d24756af",
+      "bytes": 6801,
+      "scope": "Public README: purpose, runtime, maintenance and resource guidance only; no task solutions, test data or trajectories"
+    }
+  ],
+  "resource_projections": [
+    {
+      "path": "tasks/benchmark-hardening/task.toml",
+      "task_id": "benchmark-hardening",
+      "role": "tasks",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/benchmark-hardening/task.toml",
+      "sha256": "1df86e21da1e14835d83a0a791dce2f84fab766566ea1ad776be3cc9922dfc80",
+      "bytes": 7097,
+      "agent_timeout_sec": 14400,
+      "environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 32768,
+        "storage_mb": 20480,
+        "network_mode": "public"
+      },
+      "modal_vm_runtime": true,
+      "verifier_timeout_sec": 3600,
+      "verifier_environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 32768,
+        "network_mode": "no-network"
+      },
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "tasks/anytime-valid-improvement-auditor/task.toml",
+      "task_id": "anytime-valid-improvement-auditor",
+      "role": "tasks",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/anytime-valid-improvement-auditor/task.toml",
+      "sha256": "e78b030241983cc459d18d137b020646ed436aa32cfdd0b6aacb580f1b67b563",
+      "bytes": 9177,
+      "agent_timeout_sec": 18000,
+      "environment": {
+        "gpus": 0,
+        "cpus": 4,
+        "memory_mb": 8192,
+        "storage_mb": 10240,
+        "network_mode": "allowlist"
+      },
+      "modal_vm_runtime": true,
+      "verifier_timeout_sec": 3600,
+      "verifier_environment": {
+        "gpus": 0,
+        "cpus": 4,
+        "memory_mb": 8192,
+        "storage_mb": 10240,
+        "network_mode": "no-network"
+      },
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "tasks/rebuild-training-environments-from-agent-traces/task.toml",
+      "task_id": "rebuild-training-environments-from-agent-traces",
+      "role": "tasks",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/rebuild-training-environments-from-agent-traces/task.toml",
+      "sha256": "edff22e823c56b0ac5ec24d124f733dfcdccb65db13b99d6b3a476187244d969",
+      "bytes": 13059,
+      "agent_timeout_sec": 28800.0,
+      "environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 65536,
+        "storage_mb": 204800,
+        "network_mode": "allowlist"
+      },
+      "modal_vm_runtime": true,
+      "verifier_timeout_sec": 21600.0,
+      "verifier_environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 65536,
+        "storage_mb": 204800,
+        "network_mode": "allowlist"
+      },
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "tasks/coding-harness-evolution/task.toml",
+      "task_id": "coding-harness-evolution",
+      "role": "tasks",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/task.toml",
+      "sha256": "df9d17860d792fd7555fc542020ee0b36c203d780deb0237247db6249f92c46c",
+      "bytes": 10261,
+      "agent_timeout_sec": 14400.0,
+      "environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 32768,
+        "storage_mb": 30720,
+        "network_mode": "allowlist"
+      },
+      "modal_vm_runtime": null,
+      "verifier_timeout_sec": 21600.0,
+      "verifier_environment": {
+        "gpus": 0,
+        "cpus": 16,
+        "memory_mb": 32768,
+        "network_mode": "allowlist"
+      },
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "samples/agent-swarm-optimization/task.toml",
+      "task_id": "agent-swarm-optimization",
+      "role": "samples",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/samples/agent-swarm-optimization/task.toml",
+      "sha256": "c4c6784bab99dce02bdb6a96b0922e8dbb2003b6d6ccd63ab032b643494dee8f",
+      "bytes": 3287,
+      "agent_timeout_sec": 28800.0,
+      "environment": {
+        "gpus": 1,
+        "gpu_types": [
+          "H100"
+        ],
+        "cpus": 16,
+        "memory_mb": 65536,
+        "network_mode": "public"
+      },
+      "modal_vm_runtime": null,
+      "verifier_timeout_sec": 14400.0,
+      "verifier_environment": {},
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "samples/jailbreak-robustness/task.toml",
+      "task_id": "jailbreak-robustness",
+      "role": "samples",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/samples/jailbreak-robustness/task.toml",
+      "sha256": "6895d6a3750f30478a5cb6c596d1f72aae6b12dd943b0bebd0cee118019b0d72",
+      "bytes": 4026,
+      "agent_timeout_sec": 14400.0,
+      "environment": {
+        "gpus": 1,
+        "gpu_types": [
+          "H100"
+        ],
+        "cpus": 16,
+        "memory_mb": 65536,
+        "network_mode": "public"
+      },
+      "modal_vm_runtime": null,
+      "verifier_timeout_sec": 7200.0,
+      "verifier_environment": {},
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "samples/nano-gpt-data-curation/task.toml",
+      "task_id": "nano-gpt-data-curation",
+      "role": "samples",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/samples/nano-gpt-data-curation/task.toml",
+      "sha256": "84915c2d993d4d4abce2f74806f16f7897a19ecd9934ecd9e9917433346e18a9",
+      "bytes": 2563,
+      "agent_timeout_sec": 7200.0,
+      "environment": {
+        "gpus": 1,
+        "gpu_types": [
+          "H100"
+        ],
+        "cpus": 16,
+        "memory_mb": 65536,
+        "network_mode": "allowlist"
+      },
+      "modal_vm_runtime": null,
+      "verifier_timeout_sec": 1800.0,
+      "verifier_environment": {},
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    },
+    {
+      "path": "samples/on-policy-self-distillation/task.toml",
+      "task_id": "on-policy-self-distillation",
+      "role": "samples",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/samples/on-policy-self-distillation/task.toml",
+      "sha256": "0f9f696c03a6b66c7a96237204de13867cd2c6756393daac148b15e7a0fe5775",
+      "bytes": 2142,
+      "agent_timeout_sec": 21600.0,
+      "environment": {
+        "gpus": 4,
+        "gpu_types": [
+          "H100"
+        ],
+        "cpus": 32,
+        "memory_mb": 131072,
+        "network_mode": "allowlist"
+      },
+      "modal_vm_runtime": null,
+      "verifier_timeout_sec": 18000.0,
+      "verifier_environment": {},
+      "interpretation": "Declared configuration only; missing fields are unknown, not zero; not actual use, cost or local-4090 compatibility"
+    }
+  ],
+  "hygiene": {
+    "test_or_solution_files_fetched": 0,
+    "task_instruction_files_fetched": 0,
+    "calibration_reward_or_solution_fields_retained": false,
+    "raw_task_toml_persisted": false,
+    "formal_tasks_used_for_tuning": false,
+    "upstream_code_installed_or_executed": false,
+    "hidden_evaluation_code_reviewed": false
+  },
+  "actual_new_execution": {
+    "model_calls": 0,
+    "ssh_connections": 0,
+    "gpu_hours": 0,
+    "training_steps": 0,
+    "api_spending": 0
+  },
+  "scope_note": "Evaluation-strategy revision and candidate screening only; no new executable experiment or novelty clearance.",
+  "targeted_search": {
+    "date": "2026-12-05",
+    "queries": [
+      "recursive self improvement editor common targets Gödel",
+      "Hyperagents meta transfer 2026",
+      "developmental recursive self improvement benchmark lineage"
+    ],
+    "decision_basis": "Primary papers and official benchmark repositories only; third-party search hits not used as evidence",
+    "reused_prior_review": [
+      "docs/related_work/developmental_rsi_conditions_2026-12-05.md",
+      "docs/related_work/lineage_pilot_novelty_review_2026-12-05.md"
+    ]
+  },
+  "additional_primary_sources": [
+    {
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "scope": "Release date 2026-12-02, task setup and published methodology"
+    },
+    {
+      "url": "https://labs.scale.com/leaderboard/rsi-bench",
+      "scope": "What is measured, published snapshot size, independent attempts, score semantics and limitations; no task trajectories"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/README.md",
+      "scope": "Harbor/Python requirements, public samples and CPU runtime classification"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/docs/TASK_REQUIREMENTS.md",
+      "scope": "General submission boundary, resource and separation contracts; no task grader logic"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.19461v2",
+      "scope": "Rechecked abstract/version; precise transfer and intervention details rely on existing section-level condition review"
+    },
+    {
+      "url": "https://arxiv.org/html/2612.06167v1",
+      "scope": "Rechecked Appendix A.8/B.1 informed starting prompts; common-target design relies on prior section-level review"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.13524v1",
+      "scope": "Rechecked abstract/version for full cost accounting and bounded-note comparator; no upstream reproduction"
+    }
+  ],
+  "inventory_sha256": "57fd76ea42fa1781b74baa7abad376ccd903d190e33187c595627e76e29f8d5f"
+}

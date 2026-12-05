@@ -4,6 +4,8 @@
 
 ## 当前证据与处置
 
+研究者最新澄清：Developmental RSI主线保持，目标是经得起外部检验而非只优化RSI Bench；其他或混合基准可用。已完成[验证策略修订](proposals/developmental_rsi_validation_strategy_2026-12-05.md)及[自审](reviews/DRSI-validation-strategy-v1-review.json)，只读核查三个候选基准和8份Scale资源声明。下一步按具体主张选择一套主评测与最小必要对照，先绑定真实任务/模型/执行接口和全成本；不直接开跑旧372调用方案。旧代码、配置、协议、自审与证据保持原样，以下表格记载历史完成情况。
+
 | 分支 | 已完成 | 科学边界与下一步 |
 |---|---|---|
 | EXP-001静态自身正确性预测 | 1600份固定答案、4800调用；冻结汇总和CPU自审 | 标签有效性待独立确认；作为基线，不能推出发展或RSI |
@@ -21,9 +23,9 @@ RSI开发分支累计仍249调用、22768输出token、466.346535秒；EXP-001�
 
 旧七项的泛化能力排行榜与通用工程修补不继续扩展。生成—选择交叉保留为诊断工具，不代表项目全部目标。
 
-已按计划落实[最小CPU实现](../src/rsi_lineage/engine.py)及[预算方案](protocol_rsi_lineage_pilot_v1.md)，补查的cross-play与MGM说明一般来源失配与跨谱系迁移已有解释；当前只保留前瞻条件预测。跨谱系适用性不是所有递归改进的必要条件，不能将它当作RSI成败判据。最新[自审](reviews/DRSI-lineage-pilot-v1-review.json)区分CPU通过与真实运行REVISE；当前仍无获准的新模型运行。
+此前落实的[最小CPU实现](../src/rsi_lineage/engine.py)和[拟议预算](protocol_rsi_lineage_pilot_v1.md)保留为工程资产，不再默认是下一步真实实验。补查的cross-play与MGM说明一般来源失配与跨谱系迁移已有解释；前瞻条件预测仍是待论证的候选。跨谱系适用性不是所有递归改进的必要条件，不能将它当作RSI成败判据。旧[实现自审](reviews/DRSI-lineage-pilot-v1-review.json)区分CPU通过与真实运行REVISE；当前仍无获准的新模型运行。
 
-目前开展的是机制问题收敛：[核心问题卡](proposals/developmental_rsi_core_question_2026-12-05.md)研究改进器来源与目标谱系匹配是否限制编辑收益的可复用性。已形成竞争预测及最小识别要求；不是已确认新颖的机制或可执行实验。背景见[条件对照](related_work/developmental_rsi_conditions_2026-12-05.md)，给师兄的[汇报说明](briefings/developmental_rsi_progress_for_senior_2026-12-05.md)区分已有工程资产、待独立确认评分与当前设计。
+机制问题的一个候选是[核心问题卡](proposals/developmental_rsi_core_question_2026-12-05.md)：改进器来源与目标谱系匹配是否限制编辑收益的可复用性。已有竞争预测及最小识别要求，但不是已确认新颖的机制或可执行实验；必须和外部检验及投入价值一起筛选，不因已有CPU实现保留排期。背景见[条件对照](related_work/developmental_rsi_conditions_2026-12-05.md)，给师兄的[汇报说明](briefings/developmental_rsi_progress_for_senior_2026-12-05.md)区分已有工程资产、待独立确认评分与当前设计。
 
 原候选N1“获得/继承的诊断策略是否提高新目标上的后续改进能力”已完成排重，决定**STOP**。已有工作覆盖其主要链条；尚未单独归因诊断模块，不等于本方案已找到值得新做的问题。三臂回退方案还存在重复条件或缺少交互识别的问题。见[最近邻实验/实现核查](related_work/n1_neighbour_experiment_audit_2026-12-05.md)和[准入复审](reviews/N1-admission-review-2026-12-05.json)。没有冻结执行协议或追加预算，不以改名保留排期；Developmental RSI总目标继续保留。
 

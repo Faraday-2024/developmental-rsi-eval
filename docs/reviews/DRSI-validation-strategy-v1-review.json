@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-VALIDATION-v1",
+  "reviewer_provenance": "Codex self-review; not independent scientific confirmation",
+  "research_objective": "Developmental RSI: experience-induced changes to the improvement process, retention, transfer and bounded recursive accumulation",
+  "user_clarification": "Conclusions must withstand external examination; RSI Bench is an option, other or mixed benchmarks are allowed; maximize value per step",
+  "strategy_status": "UPDATED",
+  "specific_real_experiment_admission": "REVISE",
+  "actual_execution_approved": false,
+  "novelty_confirmed": false,
+  "strategy": "docs/proposals/developmental_rsi_validation_strategy_2026-12-05.md",
+  "source_record": "docs/benchmarks/external_evaluation_sources_2026-12-05.json",
+  "dispositions": {
+    "single_benchmark_as_research_objective": "REJECTED_BY_USER_CLARIFICATION",
+    "N1": "STOP_UNCHANGED",
+    "lineage_conditional_question": "CANDIDATE_REQUIRES_SUBSTANTIVE_ADDITIONAL_QUESTION",
+    "lineage_cpu_implementation": "PRESERVE_AS_ENGINEERING_ASSET",
+    "old_372_call_pilot_as_next_real_run": "WITHDRAWN_FROM_NEXT_STEP",
+    "old_372_call_cap_allocated_or_transferred": false,
+    "generic_cross_play_as_novelty": "REJECTED_UNCHANGED",
+    "legacy_EXP001_exact_CI_repair": "OUTSIDE_THIS_RESEARCH_STEP",
+    "external_benchmark_choice": "NOT_FROZEN",
+    "new_framework_construction": "NOT_JUSTIFIED"
+  },
+  "candidate_screen": {
+    "Scale_RSI_Bench": "Priority candidate for external AI R&D ability; neither sole target nor proof of recursion",
+    "MLE_bench": "Fallback or complementary only if it supplies necessary additional evidence; no bulk download",
+    "RE_Bench": "Not prioritized for new integration: upstream README marks deprecated",
+    "self_built_toys": "Engineering/mechanism fixtures only; insufficient sole external evidence"
+  },
+  "remaining_real_execution_findings": [
+    "One substantive additional question and competing predictions must be chosen after exact per-experiment prior-work review",
+    "The exact external task set, development/final split, version and expected inference dependencies are not bound",
+    "Published Scale leaderboard lists 45 tasks while pinned repository has 47 task packages; exact membership is not bound",
+    "Exact model, carried state, runner, sandbox, scoring boundary and baseline/control implementation are not bound",
+    "Precision, independent units, repeated attempts, whole-experiment cost and stopping rules require a concrete protocol",
+    "No reviewed model/API/CPU/GPU paid budget or exact researcher execution grant exists for this revised direction"
+  ],
+  "review_principles": [
+    "Select tasks using claim relevance, evaluation integrity and full cost, not observed model scores",
+    "One main external evaluation plus necessary mechanism comparison by default; add another benchmark only for an identified evidence gap",
+    "Separate fixed-online-budget improvement quality from end-to-end value including acquisition and verification",
+    "Allow reliable negative results; positive score gain is not an engineering admission requirement",
+    "Do not infer meta-improvement or sustained recursion from a single task/benchmark improvement",
+    "Do not infer RSI failure from poor cross-lineage transfer alone",
+    "Do not use hidden tests, solutions, calibration outcomes or final scores to tune the method"
+  ],
+  "actual_new_execution": {"model_calls": 0, "ssh_connections": 0, "gpu_hours": 0, "training_steps": 0, "api_spending": 0},
+  "paid_budget_allocated": false,
+  "old_rsi_development_calls": 249,
+  "old_exp001_formal_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "historical_sources_configs_protocols_reviews_and_evidence_modified": false,
+  "approval_artifact_created": false
+}
