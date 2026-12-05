@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## Next-study proposal v0 (2026-12-05)
+
+See docs/proposals/next_study_2026-12-05.md for current evidence and one focused candidate: correcting persistent feedback bias in cross-episode memory learning under a limited trusted-verification budget. New close work includes BAVAR, CMP, SPLIT and noisy-reward corrections; broad budgeted auditing is not a new contribution. Design review REVISE: novelty/identifiability, estimator, benchmark split, baselines and costs unresolved. A 400-generation / 2-GPU-hour feasibility ceiling is a proposal only, not an estimate of completion, configuration binding or approval. No new model calls, benchmark downloads, code execution or scoring changes.
+
 ## Research direction corrected by the researcher (2026-12-05)
 
 Literature review must screen out already answered/explained questions and build on the strengths and limitations of prior methods. The earlier candidate priority order is superseded: EXP-001R and EXP-002 through EXP-007 are withdrawn from the execution queue as generic study goals. Historical evidence and necessary control resources remain intact; independent scoring confirmation is maintenance of EXP-001, not authorization for a new run. See docs/related_work/research_direction_screening_2026-12-05.md for specific prior mechanisms, eliminated ideas and the contribution gate. One focused due-diligence question remains HOLD; no confirmed gap, new experiment approval or model calls.
