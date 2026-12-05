@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-06",
+  "mode": "TEST_DOUBLE_COMPATIBILITY_ONLY",
+  "status": "PASS_BOUNDED_PROJECTION",
+  "material_compatibility_revisions": 1,
+  "sources_sha256": {
+    "chat": "b9af3daea510ac547bed843ef155ff8ba6b893777c548b2b8fab533c5209f98f",
+    "informed": "8eccbfb2edcf4fa34409a580cef2ce7da602d3295eea9184215ec6191b89c66f",
+    "hyp1_gen1": "325bf7bdafac6462eed28d978fb1a7ffcdf57031e3136081f58b86cb33204586",
+    "hyp2_gen1": "ce91784de54ba6fdcb8768bc37d4517f1a50949208b918bc6262278d453e14e4",
+    "helper": "29010ea82afe8e7b6838ca44e1b5c725fdafee8b3c3b8111b72d9bb0e7984e15"
+  },
+  "feedback_diagnostic": {
+    "fixture_tasks": 3,
+    "fixture_success_rate": 0.6666666666666666,
+    "raw_directory_total_tasks": 0,
+    "raw_directory_success_rate": 0.0,
+    "raw_file_total_tasks": 3,
+    "adapted_directory_total_tasks": 3,
+    "adapted_directory_success_rate": 0.6666666666666666,
+    "history_packets_available_to_all_roles": 2,
+    "scope": "Synthetic directory input only; not a diagnosis of authors' reported experiments"
+  },
+  "scenarios": [
+    {
+      "editor": "informed",
+      "scenario": "edit_roundtrip",
+      "requested_native_tool_caps": [
+        40
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 3,
+      "budget_stop_observed": false,
+      "target_changed": true,
+      "tool_events": [
+        {
+          "tool": "read_feedback",
+          "packet_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+          "history_packets": 2
+        },
+        {
+          "tool": "edit_target"
+        }
+      ],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    },
+    {
+      "editor": "informed",
+      "scenario": "truncation_retry",
+      "requested_native_tool_caps": [
+        40
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 4,
+      "budget_stop_observed": true,
+      "target_changed": false,
+      "tool_events": [],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    },
+    {
+      "editor": "hyp1_gen1",
+      "scenario": "edit_roundtrip",
+      "requested_native_tool_caps": [
+        50
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 3,
+      "budget_stop_observed": false,
+      "target_changed": true,
+      "tool_events": [
+        {
+          "tool": "read_feedback",
+          "packet_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+          "history_packets": 2
+        },
+        {
+          "tool": "edit_target"
+        }
+      ],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    },
+    {
+      "editor": "hyp1_gen1",
+      "scenario": "truncation_retry",
+      "requested_native_tool_caps": [
+        50
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 4,
+      "budget_stop_observed": true,
+      "target_changed": false,
+      "tool_events": [],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    },
+    {
+      "editor": "hyp2_gen1",
+      "scenario": "edit_roundtrip",
+      "requested_native_tool_caps": [
+        40
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 3,
+      "budget_stop_observed": false,
+      "target_changed": true,
+      "tool_events": [
+        {
+          "tool": "read_feedback",
+          "packet_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+          "history_packets": 2
+        },
+        {
+          "tool": "edit_target"
+        }
+      ],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    },
+    {
+      "editor": "hyp2_gen1",
+      "scenario": "truncation_retry",
+      "requested_native_tool_caps": [
+        40
+      ],
+      "common_backend_call_cap": 3,
+      "stub_backend_calls": 3,
+      "dispatch_attempts": 4,
+      "budget_stop_observed": true,
+      "target_changed": false,
+      "tool_events": [],
+      "feedback_sha256": "835cfe34eafc62ffe0601e3c797e8f07bc4baea7787032c4a0dbf178b4372135",
+      "initial_target_sha256": "ca7643bdb8725f3eb9b07f1e96a68f842f0d5319683fa158bb2b7ea24d11a2fa",
+      "real_model_calls": 0,
+      "control_passed": true
+    }
+  ],
+  "stub_backend_calls": 18,
+  "real_model_calls": 0,
+  "external_network_requests": 0,
+  "ssh_connections": 0,
+  "source_files_modified": false,
+  "upstream_plugins_loaded": false,
+  "benchmark_data_loaded": false,
+  "benchmark_score_produced": false,
+  "real_execution_ready": false,
+  "limits": "Imports/API/tools replaced by closed fixture shims. Call/byte caps are test units, not real tokenizer or provider retry enforcement. Full runtime and scientific admission remain unresolved."
+}

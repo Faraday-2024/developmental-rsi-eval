@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-REUSE-COMPAT-v1",
+  "reviewer_provenance": "Codex self-review; not independent scientific adjudication",
+  "protocol": "docs/protocol_rsi_reuse_compat_v1.md",
+  "bounded_compatibility_status": "PASS_TEST_DOUBLE_PROJECTION_ONLY",
+  "bounded_stage_complete": true,
+  "material_compatibility_revisions": 1,
+  "further_compatibility_revisions_allocated": 0,
+  "real_experiment_admission": "REVISE",
+  "actual_real_execution_approved": false,
+  "novelty_confirmed": false,
+  "inputs": "evidence/DRSI-SOURCE-REUSE-v1/source_spec.json",
+  "primary_basis": {
+    "url": "https://arxiv.org/html/2612.06167v1",
+    "read_scope": "Rechecked section 3.2 for same-target/information/budget requirement; existing source-version and related-work reviews reused",
+    "upstream_source_pins": "Same immutable source surfaces and native chat loop as DRSI-SOURCE-REUSE-v1",
+    "no_new_archive_search_or_assets_fetched": true
+  },
+  "local_validation": {
+    "new_unit_tests_passed": 16,
+    "final_projected_scenarios_passed": 6,
+    "full_suite_not_run_locally": true,
+    "linux_ci_for_this_commit": "PENDING"
+  },
+  "evidence": {
+    "compatibility_report.json": "37ecad6c12c2ffb51f859749054a015338adae2466d03e015430210697b65269",
+    "provisional_report_excluded.json": "50bdcff8faf737538afed6fd33a87b41d2d50427d43c25ec6ee718472132766b"
+  },
+  "project_source_sha256_LF": {
+    "scripts/check_rsi_reuse_compatibility.py": "928a58ba2712b18be27188a9ba9e0e4ed854597592ffae04e7baa0df586ca3cd",
+    "tests/test_rsi_reuse_compatibility.py": "d8d540d8f8aaabdbfc131c975cfe56e3b43512c5973900d7d010185592ca44ec"
+  },
+  "observed_findings": [
+    "Under the chosen synthetic directory shape, raw helper returns nested path-to-JSON data while its analyzer expects flat metrics: 0 tasks/0 rate despite 3 records/2 successes; direct-file input works",
+    "One canonical loader shim preserves source bytes and maps directory and history views to validated flat records",
+    "Raw native tool caps 40/50 do not count the truncation-retry path; the common fake-dispatch gate rejects the fourth attempt after three entered calls",
+    "All three projected editor bodies use the same native chat logic, fixture tool set, available current/history evidence and common initial target bytes",
+    "Neither the helper-input counterexample nor retry fixture diagnoses the authors' reported experimental results"
+  ],
+  "implementation_findings_before_freeze": [
+    {
+      "finding": "Projection initially lacked Python repr builtin used by native logging",
+      "disposition": "Fixture binding fixed; the check failed before backend entry; no source/strategy/budget change"
+    },
+    {
+      "finding": "First successful protocol trace exposed current feedback but omitted historical records from the common tool, whereas the candidate helper could read history",
+      "disposition": "Not admitted as final common-information evidence; preserved in provisional_report_excluded.json. Common tool now exposes the exact current/history bundle used to derive helper files."
+    }
+  ],
+  "execution_accounting": {
+    "complete_native_worker_checks": 2,
+    "stub_backend_calls_in_complete_worker_checks": 36,
+    "final_worker_stub_calls": 18,
+    "initial_binding_failure_stub_calls": 0,
+    "unit_callback_exercises_separate_from_native_worker_checks": true,
+    "real_model_calls": 0,
+    "new_ssh_connections": 0,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "api_spending": 0,
+    "new_paid_instances_started": 0,
+    "literature_web_lookup_occurred": true
+  },
+  "scope_limits": [
+    "Imports and API/tool dependencies are replaced by closed shims; upstream function/class bodies are preserved, not full original programs",
+    "Only two declared fixture tools execute; no complete upstream plugin/dependency stack is loaded",
+    "Common call/byte/deadline limits are tested at the fake-dispatch boundary; real tokenizer/provider transport retries/process isolation are not bound",
+    "History is available to every role; a synthetic model trace cannot establish equal real model attention or strategy quality",
+    "No benchmark tasks, hidden tests, grader, solution, score or real valid submission used",
+    "Two ordinal early versions remain unproven candidates, not authors-selected best or independent population samples"
+  ],
+  "decisions": {
+    "bounded_cpu_compatibility_work": "CLOSED_PASS_WITH_SCOPE_LIMITS",
+    "extend_free_infrastructure_or_archive_search": "NO_ALLOCATION",
+    "naive_immediate_scored_comparison_of_these_three_programs": "NOT_ADMITTED",
+    "next_research_decision": "An explicit GO/STOP on one substantive prospective conditional comparison and full cost; no automatic next model run or another adapter phase"
+  },
+  "remaining_real_execution_findings": [
+    "Specific additional scientific question beyond known transfer/co-adaptation must justify the comparison",
+    "Independent evaluation material, sources/targets/repeats and precision must be frozen",
+    "Actual outer/inner models, inference routes and cumulative cost remain unbound",
+    "Whole runtime dependencies, isolation and provider-level dispatch/token accounting still require a concrete real execution protocol"
+  ],
+  "old_372_pilot_as_next_real_run": "WITHDRAWN_UNCHANGED",
+  "N1": "STOP_UNCHANGED",
+  "old_rsi_development_calls": 249,
+  "old_exp001_formal_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "historical_source_config_protocol_review_labels_and_evidence_modified": false,
+  "actual_approval_artifact_created": false,
+  "legacy_ci_policy": "Record existing EXP-001 exact-statistics failure; do not refit historical results, relax guards or debug unrelated infrastructure in this stage"
+}

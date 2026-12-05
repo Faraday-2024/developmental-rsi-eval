@@ -1,5 +1,7 @@
 # Developmental RSI 研究状态
 
+2026-12-06更新：[一次共同反馈/派发上限修订](protocol_rsi_reuse_compat_v1.md)已完成，6组最终TEST_DOUBLE投影场景和16项新单测通过；没有改动归档策略或历史结果。它排除了当前接口下的反馈目录误读和格式重试漏计风险，不能证明真实改进能力。当前与历史共同视图已补齐，初始有信息缺口的临时报告单独排除保留。阶段关闭，后续兼容修订和平台扩张不继续分配；下一项必须是具体主比较的科学GO/STOP与总成本决定。真实实验仍REVISE；本轮新增模型、SSH、GPU、训练和API支出均为0。以下保留前一阶段记录。
+
 更新：2026-12-05。当前总体问题与进入标准见[研究章程](RESEARCH_CHARTER.md)，本轮[相关工作综合](related_work/developmental_rsi_synthesis_2026-12-05.md)和[逐步实验审查](reviews/developmental_rsi_experiment_audit_2026-12-05.md)分别回答研究者的两项要求。
 
 ## 当前证据与处置
