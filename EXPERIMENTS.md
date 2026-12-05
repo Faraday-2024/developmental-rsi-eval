@@ -1,5 +1,9 @@
 # Experiment ledger
 
+## RSI-level evidence synthesis and mechanism-study recommendation (2026-12-05)
+
+Researcher clarified that the requested conclusions concern prior work on RSI, not the project's own EXP-001. See docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md. Literature supports bounded task/meta-level improvements in some settings; general sustained recursive gains remain unsettled. New priority proposal: paired proposer/selector component swaps and independent strong-validation diagnostics, measuring matched-target editing advantage and inheritance rather than task score alone. Prior feedback/memory v0 remains a subquestion. REVISE: no novelty clearance, implementation PASS or execution approval; model calls/training 0. Existing evidence and labels unchanged.
+
 ## Next-study proposal v0 (2026-12-05)
 
 See docs/proposals/next_study_2026-12-05.md for current evidence and one focused candidate: correcting persistent feedback bias in cross-episode memory learning under a limited trusted-verification budget. New close work includes BAVAR, CMP, SPLIT and noisy-reward corrections; broad budgeted auditing is not a new contribution. Design review REVISE: novelty/identifiability, estimator, benchmark split, baselines and costs unresolved. A 400-generation / 2-GPU-hour feasibility ceiling is a proposal only, not an estimate of completion, configuration binding or approval. No new model calls, benchmark downloads, code execution or scoring changes.

@@ -47,6 +47,7 @@ The researcher clarified that literature review must ELIMINATE redundant researc
 - Abandon covered or unidentifiable candidates instead of preserving old IDs. An author's future-work paragraph is not proof of a current research gap.
 - Current planning decision: old EXP-001R and EXP-002 through EXP-007 are withdrawn from the execution queue; historical runs remain immutable and EXP-001 independent scoring confirmation remains pending.
 - See docs/related_work/research_direction_screening_2026-12-05.md. Its focused candidate is HOLD, not a confirmed gap, PASS review or execution approval.
+- Latest researcher clarification: conclusions must synthesize prior RSI work, not restate EXP-001. Current main proposal is docs/proposals/rsi_synthesis_and_mechanism_study_2026-12-05.md: matched-target editor advantage, proposer/selector swaps and inherited gains. It is REVISE/unimplemented/unapproved. The earlier feedback-memory v0 is a subquestion, not an active execution queue.
 
 ## Git identity required by the researcher (2026-12-05)
 
