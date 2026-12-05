@@ -22,7 +22,20 @@
     "new_unit_tests_passed": 16,
     "final_projected_scenarios_passed": 6,
     "full_suite_not_run_locally": true,
-    "linux_ci_for_this_commit": "PENDING"
+    "linux_ci_for_this_commit": {
+      "tested_program_commit": "5607d452249b9be884c29a2aac94636bbe80460b",
+      "run_url": "https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47541018716",
+      "engineering_tests_passed": 229,
+      "engineering_tests_skipped": 1,
+      "skip_reason": "Downloaded old project manifest absent in clean checkout",
+      "source_and_evidence_job": "PASS",
+      "overall_workflow": "SUCCESS",
+      "old_formal_and_cpu_audit_reproduction_steps": "PASS_ON_THIS_RUN",
+      "linux_native_projection_cli_executed": false,
+      "historical_exact_reproduction_guard_or_results_changed": false,
+      "previous_failure_cause_diagnosed_or_claimed_fixed": false
+    },
+    "projection_validation_platform": "Windows / CPython 3.11; constrained native-body TEST_DOUBLE projection"
   },
   "evidence": {
     "compatibility_report.json": "37ecad6c12c2ffb51f859749054a015338adae2466d03e015430210697b65269",
