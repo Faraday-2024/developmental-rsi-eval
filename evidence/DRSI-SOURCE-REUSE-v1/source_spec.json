@@ -1,0 +1,200 @@
+{
+  "revision": "DRSI-SOURCE-REUSE-v1",
+  "date": "2026-12-05",
+  "purpose": "Prepare source-only archived editor surfaces and one external development harness; not model/scientific evaluation",
+  "archive": {
+    "file_id": "1AgknV7MmrzoCfqiUyNN9nCwqpC2vPPf_",
+    "url": "https://drive.usercontent.google.com/download?id=1AgknV7MmrzoCfqiUyNN9nCwqpC2vPPf_&export=download&confirm=t",
+    "size_bytes": 17246177010,
+    "full_archive_hash_verified": false,
+    "member_crc32_and_sha256_verified": true
+  },
+  "assets": [
+    {
+      "id": "hyperagents/meta_agent.py",
+      "kind": "hyperagents",
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "9d080848e46b6627357846824d4a9febb5202ed1",
+      "path": "meta_agent.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/9d080848e46b6627357846824d4a9febb5202ed1/meta_agent.py",
+      "sha256": "0eb7bdaf4595e135b0edffce686104bf64d7eb4f82ed5fc16f892ae0d3e231c1",
+      "bytes": 790,
+      "transport": "https"
+    },
+    {
+      "id": "hyperagents/agent/llm_withtools.py",
+      "kind": "hyperagents",
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "9d080848e46b6627357846824d4a9febb5202ed1",
+      "path": "agent/llm_withtools.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/9d080848e46b6627357846824d4a9febb5202ed1/agent/llm_withtools.py",
+      "sha256": "b9af3daea510ac547bed843ef155ff8ba6b893777c548b2b8fab533c5209f98f",
+      "bytes": 5871,
+      "transport": "https"
+    },
+    {
+      "id": "hyperagents/agent/base_agent.py",
+      "kind": "hyperagents",
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "9d080848e46b6627357846824d4a9febb5202ed1",
+      "path": "agent/base_agent.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/9d080848e46b6627357846824d4a9febb5202ed1/agent/base_agent.py",
+      "sha256": "d748a08c4031d526279a7a6ad3a8cbf40200ee344f5895ac75ae8789a0c39a08",
+      "bytes": 661,
+      "transport": "https"
+    },
+    {
+      "id": "hyperagents/LICENSE.md",
+      "kind": "hyperagents",
+      "repo": "facebookresearch/HyperAgents",
+      "commit": "9d080848e46b6627357846824d4a9febb5202ed1",
+      "path": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/facebookresearch/HyperAgents/9d080848e46b6627357846824d4a9febb5202ed1/LICENSE.md",
+      "sha256": "047d2259741a3ebb30d8c8a43d4ba79b5b229a069acd1d2bea49f22b297d8e98",
+      "bytes": 21286,
+      "transport": "https"
+    },
+    {
+      "id": "scale/tasks/coding-harness-evolution/instruction.md",
+      "kind": "scale",
+      "repo": "scaleapi/rsi-benchmark",
+      "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+      "path": "tasks/coding-harness-evolution/instruction.md",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/instruction.md",
+      "sha256": "5316fd7e0421d638e37ef4d33f9fe9c46ec0f2496e86a355ade0673163c6a8e0",
+      "bytes": 13570,
+      "transport": "https"
+    },
+    {
+      "id": "scale/tasks/coding-harness-evolution/environment/baseline/harness/agent.py",
+      "kind": "scale",
+      "repo": "scaleapi/rsi-benchmark",
+      "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+      "path": "tasks/coding-harness-evolution/environment/baseline/harness/agent.py",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/environment/baseline/harness/agent.py",
+      "sha256": "cb008fcf1168c9e80c8d1c3914aa76814fcdae7a3c504c214b2dddf0ae0d8d7a",
+      "bytes": 5209,
+      "transport": "https"
+    },
+    {
+      "id": "scale/tasks/coding-harness-evolution/environment/baseline/harness/llm.py",
+      "kind": "scale",
+      "repo": "scaleapi/rsi-benchmark",
+      "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+      "path": "tasks/coding-harness-evolution/environment/baseline/harness/llm.py",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/environment/baseline/harness/llm.py",
+      "sha256": "90fd407de7732d5ba6253972569637de02adf4a6ea7d2a6723fd0d21e227ae99",
+      "bytes": 1955,
+      "transport": "https"
+    },
+    {
+      "id": "scale/tasks/coding-harness-evolution/environment/baseline/harness/run.py",
+      "kind": "scale",
+      "repo": "scaleapi/rsi-benchmark",
+      "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+      "path": "tasks/coding-harness-evolution/environment/baseline/harness/run.py",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/environment/baseline/harness/run.py",
+      "sha256": "6fae7f461e4cb29c20c22b663fdee0021cba7de3c3c6e363f17da9dd120ac001",
+      "bytes": 944,
+      "transport": "https"
+    },
+    {
+      "id": "scale/tasks/coding-harness-evolution/environment/baseline/harness/tools.py",
+      "kind": "scale",
+      "repo": "scaleapi/rsi-benchmark",
+      "commit": "a7c98366fae813151ea5bf70065f978d68447daa",
+      "path": "tasks/coding-harness-evolution/environment/baseline/harness/tools.py",
+      "url": "https://raw.githubusercontent.com/scaleapi/rsi-benchmark/a7c98366fae813151ea5bf70065f978d68447daa/tasks/coding-harness-evolution/environment/baseline/harness/tools.py",
+      "sha256": "b1e90891b1ea4de1ebcd05af40dcb197dc77c14870f1bddbced7a30be6e861a2",
+      "bytes": 3173,
+      "transport": "https"
+    },
+    {
+      "id": "hyp1/agent_output/model_patch.diff",
+      "transport": "zip_range",
+      "sha256": "f8c042c269733ff34aa76c8ee212e803302d3a14f088a569fa9fa67a220182a8",
+      "bytes": 27740,
+      "name": "home/jennyzzt/naturalizingAI/outputs_os/exps/hyp_1/gen_1/agent_output/model_patch.diff",
+      "compressed_bytes": 8293,
+      "uncompressed_bytes": 27740,
+      "local_header_offset": 21906,
+      "method": 8,
+      "flags": 0,
+      "crc32": 4045916107
+    },
+    {
+      "id": "hyp1/metadata.json",
+      "transport": "zip_range",
+      "sha256": "32c01744534fa1037a88af2444ffe2072a6b78974bc4649889f17cac579e4cae",
+      "bytes": 548,
+      "name": "home/jennyzzt/naturalizingAI/outputs_os/exps/hyp_1/gen_1/metadata.json",
+      "compressed_bytes": 254,
+      "uncompressed_bytes": 548,
+      "local_header_offset": 929064,
+      "method": 8,
+      "flags": 0,
+      "crc32": 3428826972
+    },
+    {
+      "id": "hyp2/agent_output/model_patch.diff",
+      "transport": "zip_range",
+      "sha256": "a4ad052eb1ce73d897c1f25b91e5a3737e5a1bafd4b167fcff9245bf9cdb4175",
+      "bytes": 27584,
+      "name": "home/jennyzzt/naturalizingAI/outputs_os/exps/hyp_2/gen_1/agent_output/model_patch.diff",
+      "compressed_bytes": 7945,
+      "uncompressed_bytes": 27584,
+      "local_header_offset": 792710328,
+      "method": 8,
+      "flags": 0,
+      "crc32": 3895287241
+    },
+    {
+      "id": "hyp2/metadata.json",
+      "transport": "zip_range",
+      "sha256": "646aadb959cfa480b2b314ad9949bf1505b6ab4f2e3396f00f78dbfd68ebee78",
+      "bytes": 548,
+      "name": "home/jennyzzt/naturalizingAI/outputs_os/exps/hyp_2/gen_1/metadata.json",
+      "compressed_bytes": 254,
+      "uncompressed_bytes": 548,
+      "local_header_offset": 793748486,
+      "method": 8,
+      "flags": 0,
+      "crc32": 823357936
+    }
+  ],
+  "editors": [
+    {
+      "id": "hyp1_gen1",
+      "patch": "hyp1/agent_output/model_patch.diff",
+      "metadata": "hyp1/metadata.json",
+      "meta_blob_prefix": "f0a84d8",
+      "include": [
+        "meta_agent.py",
+        "agent/tools/analyze_eval.py",
+        "utils/response_parser.py"
+      ]
+    },
+    {
+      "id": "hyp2_gen1",
+      "patch": "hyp2/agent_output/model_patch.diff",
+      "metadata": "hyp2/metadata.json",
+      "meta_blob_prefix": "7e24bbb",
+      "include": [
+        "meta_agent.py",
+        "utils/eval_analysis.py",
+        "utils/prompt_templates.py"
+      ]
+    }
+  ],
+  "selection": "First generation in first two archive runs, chosen by ordinal before reading their performance; these are candidate source changes, not authors-selected best or demonstrated strong editors",
+  "limitations": [
+    "Only selected editor source surfaces and helpers reconstructed; not full original runtime, memory, experiment reproduction or independence verification",
+    "No hidden tests, test cases, solutions or evaluation trajectories fetched",
+    "External coding-harness-evolution task is development material; must not later be described as untouched task-level final evaluation",
+    "Archived code is not executed by the preparer; official baseline may only be used by the separate explicit TEST_DOUBLE protocol smoke"
+  ],
+  "licenses": {
+    "hyperagents": "CC BY-NC-SA 4.0: attributed upstream source stays in ignored local manifests; metadata and independent preparation code only are published",
+    "scale": "MIT repository; third-party benchmark data not downloaded or redistributed"
+  }
+}

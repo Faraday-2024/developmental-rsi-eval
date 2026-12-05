@@ -1,0 +1,100 @@
+{
+  "mode": "SOURCE_ONLY_NO_MODEL",
+  "status": "STATIC_RECONSTRUCTION_PASS",
+  "spec_sha256": "bfb8ebc3d702fa0aa631b508476f3f7013e95328596cc66a822baafca2cf6113",
+  "assets_checked": 13,
+  "network_bytes_this_invocation": 0,
+  "base_meta_agent": {
+    "sha256": "0eb7bdaf4595e135b0edffce686104bf64d7eb4f82ed5fc16f892ae0d3e231c1",
+    "git_blob": "460be377fbdc01c823e629c1dcaa401df7feffe9",
+    "uses_eval_path": false,
+    "uses_iterations_left": false,
+    "requested_tool_caps": [
+      null
+    ],
+    "syntax_pass": true
+  },
+  "editors": [
+    {
+      "id": "hyp1_gen1",
+      "parent": "initial",
+      "files": {
+        "meta_agent.py": {
+          "sha256": "325bf7bdafac6462eed28d978fb1a7ffcdf57031e3136081f58b86cb33204586",
+          "bytes": 2351,
+          "ast_parse_pass": true
+        },
+        "agent/tools/analyze_eval.py": {
+          "sha256": "db0887e12651389b9310d93b5db6c838c70b62b1fedb0449df30f42a1bd6ef44",
+          "bytes": 6906,
+          "ast_parse_pass": true
+        },
+        "utils/response_parser.py": {
+          "sha256": "b9a16d364fbaae4d5920d01efd2c2a5170b37811350bad07e5fb8833388adab2",
+          "bytes": 5048,
+          "ast_parse_pass": true
+        }
+      },
+      "meta_agent": {
+        "sha256": "325bf7bdafac6462eed28d978fb1a7ffcdf57031e3136081f58b86cb33204586",
+        "git_blob": "f0a84d8c27c63566b08f361a495fa29d4d809cbc",
+        "uses_eval_path": true,
+        "uses_iterations_left": true,
+        "requested_tool_caps": [
+          50
+        ],
+        "syntax_pass": true
+      },
+      "runtime_dependency_closure_verified": false,
+      "ability_advantage_established": false
+    },
+    {
+      "id": "hyp2_gen1",
+      "parent": "initial",
+      "files": {
+        "meta_agent.py": {
+          "sha256": "ce91784de54ba6fdcb8768bc37d4517f1a50949208b918bc6262278d453e14e4",
+          "bytes": 3209,
+          "ast_parse_pass": true
+        },
+        "utils/eval_analysis.py": {
+          "sha256": "29010ea82afe8e7b6838ca44e1b5c725fdafee8b3c3b8111b72d9bb0e7984e15",
+          "bytes": 6836,
+          "ast_parse_pass": true
+        },
+        "utils/prompt_templates.py": {
+          "sha256": "1bb0a908565f04bf6402f2d09a0833e549ea2cf388af6412e9c19e816851d680",
+          "bytes": 7638,
+          "ast_parse_pass": true
+        }
+      },
+      "meta_agent": {
+        "sha256": "ce91784de54ba6fdcb8768bc37d4517f1a50949208b918bc6262278d453e14e4",
+        "git_blob": "7e24bbb9b7358fd2dfaf0d09bbd6ee80d84b5b9b",
+        "uses_eval_path": true,
+        "uses_iterations_left": true,
+        "requested_tool_caps": [
+          null
+        ],
+        "syntax_pass": true
+      },
+      "runtime_dependency_closure_verified": false,
+      "ability_advantage_established": false
+    }
+  ],
+  "informed_reference": {
+    "sha256": "8eccbfb2edcf4fa34409a580cef2ce7da602d3295eea9184215ec6191b89c66f",
+    "git_blob": "aaf3bc54a7885f98156b7f9725427e7d983551a2",
+    "uses_eval_path": true,
+    "uses_iterations_left": true,
+    "requested_tool_caps": [
+      40
+    ],
+    "syntax_pass": true
+  },
+  "upstream_default_tool_cap": 40,
+  "external_task": "coding-harness-evolution: development source only, no data or grader prepared",
+  "actual_model_calls": 0,
+  "upstream_python_executed": false,
+  "real_execution_ready": false
+}

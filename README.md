@@ -2,6 +2,8 @@
 
 本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
+最新动手结果：[已有版本复建与外部接口核验](docs/protocol_rsi_source_reuse_v1.md)已完成。新增固定小材料准备脚本、知情参考策略及官方基线的离线接口smoke；两份归档元程序源码按精确历史哈希复建，9项新单测通过。编辑/反馈/结束与超时负控制仅用本地假响应，真实模型调用0、基准成绩0。源码发现信息与工具轮数差异，禁止直接拿弱原种子比较。源码准备通过不等于新贡献或运行就绪，[自审](docs/reviews/DRSI-source-reuse-v1-review.json)仍为真实实验REVISE；共享反馈、实际预算监督和模型环境待绑定。既有SSH实例无可见GPU，本轮仅只读核查。
+
 最新方向约束：研究者强调结论要经得起外部检验，RSI Bench、其他基准或混合评测均可，Developmental RSI主线保持。已更新[主张—证据—成本策略](docs/proposals/developmental_rsi_validation_strategy_2026-12-05.md)及[自审](docs/reviews/DRSI-validation-strategy-v1-review.json)：先选有新增辨别价值的问题，以一套外部主评测配必要的受控比较，不为凑多基准增加工作。旧372调用试跑撤出下一步真实排期，代码和证据保留。候选资源核查已完成，具体任务/模型/总预算尚未冻结，新增模型、SSH、训练和API支出均为0。
 
 已有实现资产：[前瞻谱系比较CPU原型](docs/protocol_rsi_lineage_pilot_v1.md)已完成控制图、数据隔离、全矩阵封存及最坏372次派发的假后端验证。它先冻结改进器，再用新任务构造目标；[补充贡献审查](docs/related_work/lineage_pilot_novelty_review_2026-12-05.md)承接已有cross-play与MGM结果，并纠正“跨谱系失败就意味着RSI失败”的推论。[真实试运行复审仍REVISE](docs/reviews/DRSI-lineage-pilot-v1-review.json)，REAL入口关闭，新增模型调用0。无依赖核验：`python scripts/verify_lineage_cpu.py`；结果仅证明CPU工程一致性，不代表继续准备该372调用运行。

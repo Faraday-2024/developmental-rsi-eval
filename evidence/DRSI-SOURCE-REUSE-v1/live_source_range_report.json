@@ -1,0 +1,9 @@
+{
+  "kind": "LIVE_PUBLIC_SOURCE_RANGE_CHECK_ONLY",
+  "asset": "hyp2/agent_output/model_patch.diff",
+  "bytes_read": 8317,
+  "sha256": "a4ad052eb1ce73d897c1f25b91e5a3737e5a1bafd4b167fcff9245bf9cdb4175",
+  "matches_pin": true,
+  "http_full_archive_read": false,
+  "model_calls": 0
+}

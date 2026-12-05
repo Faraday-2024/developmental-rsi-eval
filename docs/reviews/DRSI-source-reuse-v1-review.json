@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "review_id": "DRSI-SOURCE-REUSE-v1",
+  "reviewer_provenance": "Codex self-review; not independent scientific adjudication",
+  "protocol": "docs/protocol_rsi_source_reuse_v1.md",
+  "source_preparation_status": "PASS_SOURCE_ONLY",
+  "offline_contract_status": "PASS_TEST_DOUBLE_ONLY",
+  "real_experiment_admission": "REVISE",
+  "actual_real_execution_approved": false,
+  "novelty_confirmed": false,
+  "evidence": {
+    "source_spec.json": "bfb8ebc3d702fa0aa631b508476f3f7013e95328596cc66a822baafca2cf6113",
+    "source_report.json": "9eaf1270083031f51b4d0e86205025e12e90f2be97b92e4efd6b8ffbb8ae5e37",
+    "offline_contract_report.json": "c44ea6cc736ca8c5472d0612916b330acf7242e2e811b21b02f5127c9aae3a13",
+    "live_source_range_report.json": "879e297a5bec6b6ca50455aed60fd8934af5da911432541fd145a0e171fb6d57"
+  },
+  "project_source_sha256_LF": {
+    "scripts/prepare_rsi_reuse.py": "ecb772b5df160e32eaa79dc31e8aa196a8e4a80c58b344c5573e2687585e1383",
+    "scripts/smoke_rsi_external_contract.py": "0299da0474190eb860240a7e721b1d64ffa8e578e379a8a8b659b3866e8f1686",
+    "templates/rsi_reuse_informed_meta_agent.py": "8eccbfb2edcf4fa34409a580cef2ce7da602d3295eea9184215ec6191b89c66f",
+    "tests/test_rsi_source_preparation.py": "33f27b26c34493755335da7aabfa85e48736a77c5413f5b4ff6f24e3b1fa4a30"
+  },
+  "local_validation": {
+    "new_unit_tests_passed": 9,
+    "offline_scenarios_passed": 2,
+    "test_double_http_requests_per_complete_smoke": 2,
+    "real_public_range_fetch_sha_match": true,
+    "live_range_fetch_body_bytes": 8317,
+    "archive_generation_source_files_executed": false,
+    "official_baseline_executed_only_with_synthetic_local_provider": true,
+    "full_suite_not_run_locally": true,
+    "linux_ci_for_this_commit": "PENDING"
+  },
+  "concrete_value": [
+    "Pinned two existing candidate editor source surfaces and helpers without new evolution/model calls",
+    "Verified shared exact historical meta-agent base and postimage hashes",
+    "Rejected naive raw-seed comparison because eval-path use and one requested tool cap differ",
+    "Prepared an informed reference source; common runtime cap still required",
+    "Validated the official public harness edit/observation/finish protocol using no real model",
+    "Negative control prevents treating zero exit code without artifact as success"
+  ],
+  "source_selection": {
+    "rule": "First generation of first two archive runs by ordinal, not performance",
+    "authors_selected_best_editors": false,
+    "improver_advantage_established": false,
+    "archive_independence_independently_validated": false,
+    "runtime_dependency_closure_complete": false
+  },
+  "hygiene": {
+    "task": "coding-harness-evolution",
+    "role": "DEVELOPMENT_INTERFACE_MATERIAL",
+    "public_README_evaluation_background_seen": true,
+    "hidden_tests_solutions_graders_or_trajectories_fetched": false,
+    "official_benchmark_data_loaded": false,
+    "benchmark_score_produced": false,
+    "official_submission_validated": false,
+    "upstream_source_embedded_in_published_repo": false
+  },
+  "remaining_real_execution_findings": [
+    "Substantive prospective conditional contribution beyond prior migration/co-adaptation remains unestablished",
+    "Archived helpers must consume the shared public feedback format and full runtime/tool closure must be reviewed",
+    "A common enforced outer budget must cap all candidates, including raw code requesting 50 rounds",
+    "Exact outer model and designated inner coding model, inference route, independent evaluation, sample precision and total cost are not bound",
+    "Existing SSH instance has no visible GPU; no API inference budget or new resource grant is allocated"
+  ],
+  "next_bounded_step": {
+    "purpose": "No-model compatibility of shared feedback, tool interface and enforced outer budget for the two candidate source surfaces",
+    "maximum_material_revisions": 1,
+    "more_archive_search_or_evolution_authorized": false,
+    "new_real_model_calls_allocated": 0,
+    "failure_action": "Stop early-version reuse path; do not add prompts, versions or calls to force a difference"
+  },
+  "actual_new_execution": {
+    "real_model_calls": 0,
+    "successful_ssh_sessions": 2,
+    "failed_key_only_auth_checks": 1,
+    "gpu_execution_hours": 0,
+    "training_steps": 0,
+    "api_spending": 0,
+    "new_paid_instances_started": 0
+  },
+  "server_readonly_preflight": {
+    "server_modified": false,
+    "visible_gpu_devices": 0,
+    "system_python": "3.10.12",
+    "docker_on_probed_PATH": false,
+    "cached_models_not_located_in_examined_directories": "Not evidence all server caches are absent",
+    "endpoint_and_credentials_published": false
+  },
+  "cost_boundaries": {
+    "known_first_preparation_body_bytes_if_all_13_assets_missing": 71661,
+    "full_archive_bytes": 17246177010,
+    "full_archive_downloaded": false,
+    "full_archive_hash_verified": false,
+    "approximately_5_MiB_index_prefix_previously_read": true,
+    "replay_source_preparation_network_bytes": 0,
+    "existing_server_rental_bill_measured": false
+  },
+  "N1_status": "STOP_UNCHANGED",
+  "old_372_pilot_as_next_real_run": "WITHDRAWN_UNCHANGED",
+  "old_rsi_development_calls": 249,
+  "old_exp001_formal_calls_separate": 4800,
+  "historical_smoke_separate": true,
+  "historical_runtime_sources_configs_protocols_labels_and_evidence_modified": false,
+  "approval_artifact_created": false,
+  "minor_issue_deferred": "GitHub contributor display; researcher requested prioritizing research work"
+}
