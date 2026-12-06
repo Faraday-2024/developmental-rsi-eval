@@ -1,71 +1,35 @@
 # 当前任务书
 
-## 1. 身份、授权与结束点
+- Task ID：DRSI-PLAYBOOK-PREP-v1；状态：COMPLETED_CPU_ONLY，Git 交付后停止。
+- 授权：研究者要求“现在做吧，ssh30176……按你的节奏……快一点”，提供 Gemini 原型路径，随后说明目前没有 GPU。本轮执行 SSH 检查、原型复用、必要修正、CPU 核验及 Git 交付。不启动真实模型、训练、租卡或付费 API；旧 Pythia 运行预算不转移。
+- 结束点：完成关键修正和最小 CPU 验证即停止。本轮自限 50 分钟（2026-12-06 17:36:47 至 18:26:47+08:00）。不等待 GPU，不因新想法延长。前任务在 0bac8d3 已交付，历史保留。
 
-- Task ID：DRSI-MECHANISM-IMPLEMENT-v1；状态COMPLETED_AWAITING_RESEARCHER_REVIEW。内容关闭，仅余Git交付核验。
-- 批准依据：研究者于2026-12-06对“补推理实现＋运行自审，CPU先核验；真实运行另审”的具体下一步回复“那就做吧”。
-- 本轮批准：实现一个固定实验的推理、记录、门控、分析及预算约束，完成无模型CPU核验与自审，Git交付。
-- 未批准：任何预训练模型/API推理、GPU/SSH、下载权重、训练、付费资源或新研究对象。9288样本/2小时/30元仍是正式运行提议，未分配。
-- 前任务DRSI-MECHANISM-DESIGN-v1已在77698ee47a900365667dba96d0bef8d06ca87497交付关闭。DEC-MECH-002与原方案/解析产物保留，不回写历史绑定。
-- 自限150分钟：2026-12-06 15:47:01+08:00至18:17:01+08:00，含核查、实现、CPU验证、自审与Git交付；不是新实验预算。完成、预算到达或发现关键设计问题时记录并停止，不自动运行。
+## 问题、目标关系与前审
 
-## 2. 具体问题与长期目标
+原目标是 AI 学习能力的形成、保持、迁移与边界。本轮工程问题：已有“任务经历→经验规则→后续任务”的原型是否具备可信的评分、数据分离及来源记录？它是跨任务经验利用的低成本载体，不是新的 RSI 架构或已证明的认知必要条件。
 
-工程问题：能否用可审查的一次性程序，可靠执行[固定设计](docs/proposals/DRSI-feedback-mechanism-v1.md)，并把真实输出、预算消耗与预定解释完整对应？
+为什么现在做：原型和模型已缓存，当前无卡；先排除会伪造结果的评分和缓存问题，比等待、重写平台或 CPU 跑大模型便宜。ExpeL / Dynamic Cheatsheet 已研究冻结权重的经验提炼与记忆利用，复用其工程思路，不把通用有效性当新发现。当前要降低的是本地测量和执行不确定性。
 
-科学问题仍是同一Pythia预训练轨迹中，NEG/LABEL/MAP三种逻辑等价教学支架对阶段差距的补偿；研究外部教育代做哪些计算及依赖是否变化。实现不证明假设，不把反馈立为全项目关键瓶颈。
+允许：只读 /root/rivermind-data/drsi_playbook_exp/，在 src/experience_playbook/ 独立复用；修正整数比较、特殊评分规则处理、准备缓存绑定、运行隔离与提示记录；少量定向 CPU 测试、缓存数据程序化准备；一份简明方案兼自审及检查收据；更新任务、路线图并追加决策账本。
 
-当前路线图阶段仍是受控评估的立项与测量准备。现在要补的是真实执行条件，而不是重新选方向、扩大架构或再画假想曲线。
+不执行：改 Gemini 原目录；将 Stage 2 答案用于提示调优；真实模型/API 调用、下载权重、训练、租赁、扩平台或开放递归；重启旧 STOP、重跑 EXP-001。宪法、AGENTS 不改。
 
-## 3. 已有证据、复用与本轮不确定性
+复用：Gemini 六个模块及测试、HumanEvalPlus-Mini v0.1.10、Qwen2.5-7B-Instruct 缓存、现有 venv；核查 EvalPlus 官方特殊 oracle。本轮不声称完整复现 EvalPlus。
 
-已有：[设计代码](scripts/check_feedback_mechanism_design.py)、[384任务解析核验](evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json)、[原始来源/固定模型及tokenizer](evidence/DRSI-FEEDBACK-MECHANISM-v1/design_evidence.json)。其中治理文件哈希对应上轮77698ee的历史快照，本轮任务切换后不伪改旧证据。
+## 候选比较与资源
 
-复用现有src/dev_eval/supervision.py及其依赖的持久时限、进程清理；复用固定设计生成器和指标/阈值。保留旧被动探针STOP，不运行或修改它。
+拟比较 cold_start、原始经验片段、提炼规则三个条件。Stage 1 获取经验，Stage 2 任务 ID 分离，后者强测试反馈不返还模型。不预设收益。公开 HumanEval 不叫预训练未见终测；字符长度相同不等于 token、信息或计算相同。Mock 的优势由程序写定，只验管线。
 
-本轮解决：任务材料/选项续接绑定、右padding后的取分、资格失败门控、完整原始logit和请求预记账、失败/超时停止、来源真实性和完整性核验、结果分类是否严格符合设计。技术API仅查原始官方文档/源码，不重开广泛综述。
+本轮真实调用、训练、下载权重、新付费预算均为 0；只使用已有服务器 CPU 环境，当前实例无可见 GPU。拟议 10 个获取任务、15 个后续任务、最多 3 轮只是探索性 pilot 提议。真实版本、样本数、累计调用/时长/费用及运行批准尚未落实，不套用旧预算。
 
-## 4. 允许范围与不执行
+## 验收与停止
 
-允许编辑：
-- CURRENT_TASK.md、ROADMAP.md、仅追加DECISION_LOG.md；
-- scripts/feedback_mechanism_run.py、configs/feedback-mechanism-v1.json；
-- tests/test_feedback_mechanism_run.py；
-- docs/reviews/DRSI-feedback-mechanism-v1-review.json；
-- docs/proposals/DRSI-feedback-mechanism-v1-operations.md；
-- evidence/DRSI-FEEDBACK-MECHANISM-v1/下新增runtime_scope.json、runtime_checks.json、runtime_sources.json和必要的固定任务压缩材料。
+工程：大整数误判、特殊 oracle、缓存过期、旧运行混入及提示留存有可核查检查；目标 Linux CPU 运行；原目录不变。科学：只判断测量/管线有效性，不能判断规则是否改善学习。Mock 明确非认知证据。
 
-只读复用原设计、原方案和全部历史数据/评分/审查/停止决定；不改宪法、AGENTS或既有通用平台。CPU测试只能使用明确标为TEST_DOUBLE/解析参照的输出和小型数值数组，不加载语言模型。可复用已有本地依赖及小型官方API源码/文档，下载权重和完整基准均为0。
+交付：复用代码、定向测试、简明方案兼自审、来源哈希及 CPU 收据。失败、预算到达或完成即保存停止，不自动调题库或追加正式实验。真实收益、保持/迁移、通用检查单竞争解释、完整成本仍未知。
 
-## 5. 实现与验收
+## 本轮后审
 
-- 固定Pythia两个revision，保留三条件全部prompt及资格/正式分离；不改变主要问题、网格或指标。
-- 推理入口先验证精确scope、自审、研究者批准、版本与资源绑定；内部worker也验证，无隐藏绕过入口。无批准时不得进入任何模型加载/下载路径。
-- 正式运行将限Linux/CUDA、单一固定实例；本轮CPU检查不冒称Linux/GPU端到端通过。原始结果仅在完整、真实、来源与请求链一致时作正式分析。
-- 工程验收：定向CPU测试涵盖实际错误风险和完整执行闭环，允许注入故障；固定材料可重复、绑定可验证、旧科学资产不变。
-- 科学验收：实现不引入新假设或以格式错误伪造能力差；支持/削弱何种解释仍由未来真实结果决定。资格失败、无效控制、不完整及小差距保持分列。
-- 交付：实现/配置/固定材料、简明运行说明、自审结论及可核查CPU结果；真实机器、租赁报价或GPU兼容性无法本轮实测的，如实列待绑定/待验证。
-- 不以自审PASS当实验授权；交付后停，等待研究者决定真实运行。
+已复用六个模块并修正评分、缓存及运行隔离；推理前请求落盘，异常不丢失。目标 Linux/Python 3.11.13 最终 9 项 CPU 检查通过（26.18 秒），Mock 只验程序；10/15 任务材料程序化准备，164 题中受限执行器支持 160，4 题排除原因保留。见[收据](evidence/DRSI-PLAYBOOK-PREP-v1/cpu_checks.json)与[方案兼自审](docs/proposals/DRSI-playbook-pilot-v1.md)。
 
-## 6. Phase A 七问
-
-1. 原目标：AI学习能力的形成、变化、依赖与边界。
-2. 当前子问题：让等信息教学支架的固定比较能够被可靠执行。
-3. 当前价值：设计已交付，缺真实推理/计分/记录和成本控制；补齐后才有可批准的实验。
-4. 已有答案：采用既有ICL/奖励研究与Pythia资产，复用监督代码；不重发明平台。
-5. 授权：实现、CPU核验、自审明确批准；真实模型与资源尚未批准。
-6. 减少不确定性：实现是否忠实、失败是否被误作负结果、成本与完整性是否可审计。
-7. 更低成本：先用固定数值与TEST_DOUBLE故障验证，再审查真实调用。
-
-## 7. 本轮后审
-
-已交付[推理/分析程序](scripts/feedback_mechanism_run.py)、[配置](configs/feedback-mechanism-v1.json)、[CPU定向检查](tests/test_feedback_mechanism_run.py)、[运行交接](docs/proposals/DRSI-feedback-mechanism-v1-operations.md)、[正式执行范围](evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_scope.json)、[检查证据](evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_checks.json)、[官方技术来源](evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_sources.json)和[实现者自审](docs/reviews/DRSI-feedback-mechanism-v1-review.json)。后审见DEC-IMPL-002。
-
-- 工程结果：自审PASS_FOR_RESEARCHER_REVIEW；Windows共24项，21通过/3项Linux专属跳过；已有本地Linux共24项全通过。包含数值数组取分、完整9288样本/1162批TEST_DOUBLE链、两检查点分别资格失败、错误批预记账、伪/坏/不完整记录拒绝、词汇块反向趋势及真实CPU超时/父进程死亡。不是预训练模型推理。
-- 实际修正：gzip头OS字节跨系统差异已消除，任务prompt/target未改；旧缓冲区白名单改为严格匹配，NaN诊断和错账拒绝；首次Linux1项失败及中间核验记录保留。最终固定材料、scope及自审绑定一致。
-- 已知限制：真实Torch/Transformers加载、GPU推理、峰值及完成时间未测试。Linux CPU检查Python3.10.12与目标Python3.11/CUDA分列，不能记为目标环境端到端通过。
-- 资源澄清：12GiB约束是Torch分配器，不冒称总进程硬隔离；停止Python不停止计费。真实执行须研究者接受前者并确认平台停机、费率及实例，字段缺失则拒绝。9288样本/2小时/30元提议仍未分配。
-- 科学结果：没有检验或支持/证伪任何真实模型认知假设；补齐了忠实执行/失败解释条件。假输出只用于程序验收，不能计作学习发展或RSI证据。
-- 权限/保护：实际模型调用、GPU、SSH、训练、权重下载及新付费资源全0，无新依赖安装。宪法/AGENTS、原方案与原设计证据、EXP-001/评分/独立审核PENDING、249调用开发、旧STOP与旧整体CI状态保留，不重跑/伪改全套CI。
-- Phase C/D：实现与关键CPU里程碑后顺序复查核心文件。工作仍是已批准的单实验实现与自审，未扩大研究对象/平台，未观察到目标漂移或未经批准范围扩展。旧设计证据的治理哈希仍对应77698ee历史版本，不迁就当前任务重写。
-- 停止：Git交付核验后停止，等待研究者审核；当前真实执行批准NOT_CREATED，不自动启动资格模型调用或下一任务。
+工程验收为本轮限定 CPU 范围通过；真实模型/GPU及预算落实仍待完成。没有科学假设得到支持或证伪，未获规则改善学习的证据。实际新增模型/API、训练、权重下载及新资源采购为 0；已有实例费用未获报价，不冒称全部工作免费。原目录源码、宪法、AGENTS、EXP-001 和旧 STOP 不改。阶段检查未发现把经验记忆改立为长期目标或自动启动正式实验的范围变化。决策与局限见 DEC-PB-001～002。完成 Git 交付即停止，不自动等待 GPU 或衍生下一任务。

@@ -1,0 +1,213 @@
+{
+  "task_id": "DRSI-PLAYBOOK-PREP-v1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "origin": "CPU_TEST_DOUBLE_ONLY",
+  "host": "jupyter-058qk44v8p67saq3",
+  "ssh_port": 30176,
+  "real_model_calls": 0,
+  "training_runs": 0,
+  "new_weights_downloaded": 0,
+  "gpu_visible": false,
+  "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+  "torch": "2.8.0+cu128",
+  "final_code_sha256": {
+    "src/experience_playbook/__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+    "src/experience_playbook/backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+    "src/experience_playbook/dataset.py": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+    "src/experience_playbook/experiment.py": "bee5d8060884f1303a375950075d703e1c78ba84846a28761f96c7dd78c501f7",
+    "src/experience_playbook/playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+    "src/experience_playbook/sandbox.py": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+    "tests/test_experience_playbook.py": "7c595dd4fb3895d26c53fc654d3be4cdc3ded166a23b3a805c99a2aec1b747a8"
+  },
+  "initial_checks": {
+    "origin": "CPU_TEST_DOUBLE_ONLY",
+    "host": "jupyter-058qk44v8p67saq3",
+    "elapsed_seconds": 25.422294382937253,
+    "exit_code": 0,
+    "stdout": "........                                                                 [100%]\n-------- generated xml file: /root/rivermind-data/playbook-prep-cpu.xml --------\n8 passed in 25.08s\n",
+    "stderr": "",
+    "junit": "<?xml version=\"1.0\" encoding=\"utf-8\"?><testsuites name=\"pytest tests\"><testsuite name=\"pytest\" errors=\"0\" failures=\"0\" skipped=\"0\" tests=\"8\" time=\"24.948\" timestamp=\"2026-12-06T09:54:58.165763+00:00\" hostname=\"jupyter-058qk44v8p67saq3\"><testcase classname=\"tests.test_experience_playbook\" name=\"test_extract_code_strips_prints_and_adds_imports\" time=\"0.001\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_grade_solution_detects_pass_and_fail\" time=\"0.104\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_sanitize_rule_blocks_leakage_and_matches_length\" time=\"0.000\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_prepare_tasks_disjoint\" time=\"9.722\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_end_to_end_mock_dry_run\" time=\"14.741\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_large_integer_counterexample_and_float_boundary\" time=\"0.001\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_cache_binds_inputs_and_excludes_special_oracle\" time=\"0.319\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_unpaired_or_duplicate_tasks_rejected\" time=\"0.001\" /></testsuite></testsuites>",
+    "copied_sha256": {
+      "src/experience_playbook/__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+      "tests/test_experience_playbook.py": "36343f41f4e43fcd90ecbdb29c3b941fe22627abbeeb40f8856eda4cef89fb46",
+      "src/experience_playbook/playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+      "src/experience_playbook/dataset.py": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+      "src/experience_playbook/sandbox.py": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+      "src/experience_playbook/experiment.py": "cd1fb15f37ce5f298e900e1bf221d689d1181f28b4eb4f00ebb3b6e8b27c6011",
+      "src/experience_playbook/backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd"
+    },
+    "original_sha256": {
+      "src/__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+      "src/backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+      "src/dataset.py": "a2e51b36df8a430a729a4c9050026f0db60554ed5c45208c5bc0d9d7259441a4",
+      "src/experiment.py": "85b1627d7e86cb697bd2123a095cbec1ad6ca6e76c2899dfe88853e0b2107178",
+      "src/playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+      "src/sandbox.py": "f5fa2b75b2857465bf12ed4f6c6e2f93268eb1c6d2ba92715015294757ecdc7a",
+      "tests/test_playbook_exp.py": "2f80020901704ad7bda552dedd7a378b55c3cb0f77873944725e9c9bf4895e57"
+    },
+    "visible_gpu_devices": [],
+    "original_unchanged": true,
+    "original_large_integer_false_positive": true
+  },
+  "final_checks": {
+    "origin": "CPU_TEST_DOUBLE_ONLY",
+    "exit_code": 0,
+    "elapsed_seconds": 26.508430083282292,
+    "stdout": ".........                                                                [100%]\n------- generated xml file: /root/rivermind-data/playbook-prep-final.xml -------\n9 passed in 26.18s\n",
+    "stderr": "",
+    "junit": "<?xml version=\"1.0\" encoding=\"utf-8\"?><testsuites name=\"pytest tests\"><testsuite name=\"pytest\" errors=\"0\" failures=\"0\" skipped=\"0\" tests=\"9\" time=\"26.066\" timestamp=\"2026-12-06T09:58:34.239398+00:00\" hostname=\"jupyter-058qk44v8p67saq3\"><testcase classname=\"tests.test_experience_playbook\" name=\"test_extract_code_strips_prints_and_adds_imports\" time=\"0.001\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_grade_solution_detects_pass_and_fail\" time=\"0.105\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_sanitize_rule_blocks_leakage_and_matches_length\" time=\"0.000\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_prepare_tasks_disjoint\" time=\"0.482\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_end_to_end_mock_dry_run\" time=\"14.811\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_large_integer_counterexample_and_float_boundary\" time=\"0.000\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_cache_binds_inputs_and_excludes_special_oracle\" time=\"0.312\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_unpaired_or_duplicate_tasks_rejected\" time=\"0.000\" /><testcase classname=\"tests.test_experience_playbook\" name=\"test_failed_request_is_preserved_without_retry\" time=\"10.300\" /></testsuite></testsuites>"
+  },
+  "prepared_candidate_materials": {
+    "data_identity": {
+      "version": "playbook-preparation-v1",
+      "archive_sha256": "91486741f1627101021fbe50523df08eebb5b0bf5e804b633dcd5ca3c14dbd2f",
+      "grader_sha256": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+      "preparer_sha256": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+      "seed": 20261206,
+      "stage1_size": 10,
+      "stage2_size": 15,
+      "max_plus_cases": 15
+    },
+    "total_prepared": 160,
+    "skipped": [
+      [
+        "HumanEval/32",
+        "unsupported non-unique-output oracle"
+      ],
+      [
+        "HumanEval/83",
+        "canonical execution failed: OK"
+      ],
+      [
+        "HumanEval/139",
+        "canonical execution failed: OK"
+      ],
+      [
+        "HumanEval/160",
+        "canonical execution failed: REJECTED"
+      ]
+    ],
+    "splits": {
+      "stage1": [
+        "HumanEval/127",
+        "HumanEval/19",
+        "HumanEval/130",
+        "HumanEval/48",
+        "HumanEval/78",
+        "HumanEval/101",
+        "HumanEval/62",
+        "HumanEval/116",
+        "HumanEval/137",
+        "HumanEval/25"
+      ],
+      "stage2": [
+        "HumanEval/82",
+        "HumanEval/140",
+        "HumanEval/87",
+        "HumanEval/76",
+        "HumanEval/147",
+        "HumanEval/44",
+        "HumanEval/121",
+        "HumanEval/17",
+        "HumanEval/51",
+        "HumanEval/96",
+        "HumanEval/42",
+        "HumanEval/107",
+        "HumanEval/157",
+        "HumanEval/150",
+        "HumanEval/88"
+      ]
+    },
+    "weak_case_counts": {
+      "stage1": [
+        8,
+        5,
+        10,
+        7,
+        13,
+        6,
+        5,
+        8,
+        8,
+        8
+      ],
+      "stage2": [
+        16,
+        5,
+        6,
+        10,
+        4,
+        12,
+        7,
+        5,
+        7,
+        10,
+        3,
+        8,
+        11,
+        10,
+        7
+      ]
+    },
+    "strong_case_counts": {
+      "stage1": [
+        17,
+        9,
+        13,
+        16,
+        14,
+        9,
+        9,
+        10,
+        14,
+        15
+      ],
+      "stage2": [
+        26,
+        10,
+        13,
+        24,
+        9,
+        17,
+        11,
+        9,
+        12,
+        15,
+        7,
+        11,
+        19,
+        19,
+        12
+      ]
+    },
+    "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+    "cuda_available": false,
+    "torch": "2.8.0+cu128"
+  },
+  "scientific_result": "NOT_MEASURED",
+  "independent_review": "NOT_DONE",
+  "limitations": [
+    "Mock advantages are programmed, not cognitive evidence",
+    "Reduced differential evaluator, not official EvalPlus",
+    "No GPU compatibility, memory or throughput measured",
+    "No effect estimate from a real model",
+    "Existing CPU instance rental price unknown"
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2308.10144",
+      "depth": "abstract and method overview, not full reproduction"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.07952",
+      "depth": "abstract only"
+    },
+    {
+      "url": "https://github.com/evalplus/evalplus/blob/master/evalplus/eval/__init__.py",
+      "depth": "targeted oracle/equality functions",
+      "observed": "find_zero polynomial-residual oracle",
+      "ref": "unversioned master viewed 2026-12-06; not a pinned full upstream reproduction"
+    }
+  ]
+}

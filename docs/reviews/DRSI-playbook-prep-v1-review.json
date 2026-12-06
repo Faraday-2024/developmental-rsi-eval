@@ -1,0 +1,13 @@
+{
+  "task_id": "DRSI-PLAYBOOK-PREP-v1",
+  "status": "PASS_CPU_PREPARATION_ONLY",
+  "formal_model_run": "NOT_REVIEWED_OR_APPROVED",
+  "evidence": "../../evidence/DRSI-PLAYBOOK-PREP-v1/cpu_checks.json",
+  "scope": "../proposals/DRSI-playbook-pilot-v1.md",
+  "reviewer_role": "implementer self-review, not independent",
+  "remaining": [
+    "GPU not exposed; actual loading untested",
+    "Real-run cumulative wall/money budget and execution scope not finalized",
+    "Generic-checklist and information-quality explanations not eliminated; pilot is engineering exploration"
+  ]
+}

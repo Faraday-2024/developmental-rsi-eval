@@ -6,7 +6,7 @@
 
 研究 AI 学习能力的形成、变化、依赖关系及边界，服务 Developmental RSI 长期目标；不预设固定阶梯或元认知优先。
 
-当前阶段：证据收束、测量有效性确认和受控评估准备。阶段目标是把“实际观察”“测量缺陷”“候选解释”和“可执行方案”分开，选择具有明确决策价值的最小工作。GOV-001、DRSI-FEEDBACK-ADMISSION-v1及DRSI-MECHANISM-DESIGN-v1已交付关闭，旧STOP保留。研究者随后批准DRSI-MECHANISM-IMPLEMENT-v1；[固定设计](docs/proposals/DRSI-feedback-mechanism-v1.md)的实现、配置、材料、CPU检查与[运行自审](docs/reviews/DRSI-feedback-mechanism-v1-review.json)现已交付，等待研究者审核实际运行。没有新增模型结果或认知发现。见DEC-IMPL-001～002及[当前任务书](CURRENT_TASK.md)。
+当前阶段：受控评估与已有技术适用性准备。原 Pythia 固定设计/实现已在 0bac8d3 交付，正式运行仍未批准，不因代码存在继续扩展。研究者提供新 SSH 和 Gemini 经验提炼原型并要求加快执行；本轮 DRSI-PLAYBOOK-PREP-v1 独立复用原型、修正测量/运行隔离问题并做 CPU 检查。当前实例无可见 GPU，没有新增真实模型结果或认知发现。见[当前任务](CURRENT_TASK.md)、[简明方案兼自审](docs/proposals/DRSI-playbook-pilot-v1.md)、DEC-PB-001～002。旧结论、STOP、EXP-001 独立审核 PENDING 保留。
 
 ## 2. 已证实的记录事实与有限结论
 
@@ -42,6 +42,7 @@
 | 候选质量与受限产物/反馈接口 | 开发报告和限定兼容性复审 | 影响后续能力测量的可解释性；不据此无限扩展改进器或平台 |
 | 全表精确重建失败 | [Windows 核验记录](evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[精确 Linux CI 记录](evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json) | Windows 两个 B1 斜率差异最大 1.11×10⁻¹⁶，B0/主比较一致。5c20f73 的 Linux 工程测试 242 通过/1 跳过，但整体 CI 失败于旧冻结基线校验；Linux 差异未量化，原因未定位，不改旧 guard 冒称解决 |
 | 等信息反馈下的阶段差距及其可补偿环节 | [设计](docs/proposals/DRSI-feedback-mechanism-v1.md)、[固定实现](scripts/feedback_mechanism_run.py)、[CPU检查](evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_checks.json) | 仍是未测的候选问题，不是已证实的全局瓶颈；实现者自审PASS_FOR_RESEARCHER_REVIEW，实际模型/GPU兼容性、实例/价格/停机及执行批准待确认 |
+| 本轮原型测量与真实执行条件 | [CPU 收据](evidence/DRSI-PLAYBOOK-PREP-v1/cpu_checks.json)、[准备自审](docs/reviews/DRSI-playbook-prep-v1-review.json) | 原整数误判已复现修正，旧缓存/运行隔离问题已处理；实际模型收益仍未测。30176 无可见 GPU 是执行阻碍，不是认知能力瓶颈；不为等卡扩建平台 |
 
 ## 5. 已有研究可直接采用的答案与资源
 
@@ -58,6 +59,7 @@
 | 候选 B；未立项 | 明确学习载体后研究干扰下的知识保持 | 与累积学习有关；先采用 TRACE/LongMemEval，未确定载体/干扰/预算，不建设记忆平台 |
 | 候选 C；未立项 | 新规则的跨任务迁移与少样本适应 | 与学习方法适用范围有关；先排除基础能力地板与格式熟悉，复用已有资源，不自动换题库续跑 |
 | 候选 D；设计/实现交付，正式实验未批准/未执行 | DRSI-FEEDBACK-MECHANISM-v1：同一Pythia预训练轨迹上，等逻辑信息的NEG/LABEL/MAP哪种教学支架补偿阶段差距 | 研究外部教育代做哪些计算、依赖是否随训练变化；不重证通用反馈有效，不唯一定位内部机制。384固定episode、两个检查点；9288样本/2小时/30元仅提议。配置/材料/版本已绑定，实际GPU/实例/计费/平台停机仍待绑定；12GiB限额明确为PyTorch分配器而非总进程硬隔离，须研究者接受。[运行说明](docs/proposals/DRSI-feedback-mechanism-v1-operations.md)、[自审](docs/reviews/DRSI-feedback-mechanism-v1-review.json) |
+| 候选 E；工程 pilot 准备，真实比较未执行 | 固定模型能否提炼并在后续任务利用经验规则 | 直接复用 Gemini / ExpeL 类路线，减少本地适用性不确定性；不是新的科学机制主张。CPU 检查不证明真实收益；公开题库污染、通用提醒及信息质量等竞争解释保留。[方案](docs/proposals/DRSI-playbook-pilot-v1.md) |
 
 A 的旧自审绑定了迁移前章程，继续原样保留。STOP是当前必要性/优先级裁定，不宣称探针无用或该领域问题已全部解决；以后有具体工程用途可另提，不要求论文创新性，也不自动重启。历史绑定迁移见 DEC-GOV-002，证据见[立项核查清单](evidence/DRSI-FEEDBACK-ADMISSION-v1/source_review.json)。D不是A的更名：它增加了阶段×等信息表示交互、明确规则控制与竞争解释，但仍需研究者判断这一有限子问题是否值得投资；未获科学新颖性认证或运行权限。
 
@@ -75,6 +77,6 @@ A 的旧自审绑定了迁移前章程，继续原样保留。STOP是当前必�
 
 ## 8. 进入下一阶段所需证据
 
-研究者审核候选D的实现、固定scope与自审，再决定真实运行。实际实例、GPU UUID/名称、费率/计费粒度/起租与平台停机确认须准确绑定，显存测量边界须明确接受；不得用CPU成功替代GPU资格检查。获准的真实运行才可执行72资格查询，通过后执行剩余固定比较；未批准不加载/下载权重。若选择证据维护，独立评分保留逐题原裁定、分歧和覆盖限制，不重生成EXP-001。
+候选 D 若获研究者选择，仍按原 scope / 预算与资格门控单独审核；本轮不替它取得运行权限。候选 E 先交付现有原型的 CPU 修正与小规模探索提议；有 GPU 后落实真实版本、累计时间/费用和执行范围，再进行真实比较。不得用 CPU/Mock 成功替代模型观测。若选择证据维护，独立评分保留逐题原裁定、分歧和覆盖限制，不重生成 EXP-001。
 
-新实验不以完成全部候选能力或独立评分作为普遍发育前置；D不依赖EXP-001标签。每项工作的必要性由实际主张和用途决定。当前没有获准可启动的新正式实验或资源预算；本轮实现任务已关闭，仅余Git交付核验，完成后停止，等待研究者审核。
+新实验不以完成全部候选能力或独立评分作为普遍发育前置；D/E 不依赖 EXP-001 标签。工程复用不要求科学新颖性，但不冒充机制发现。当前 CPU 准备完成即停止，不等待 GPU 或自动追加真实模型实验。
