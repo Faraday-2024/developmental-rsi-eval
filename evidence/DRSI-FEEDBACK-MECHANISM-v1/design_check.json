@@ -1,0 +1,220 @@
+{
+  "origin": "ANALYTIC_DESIGN_ONLY",
+  "actual_model_calls": 0,
+  "actual_GPU_training_or_API": 0,
+  "design_status": "CPU_LOGIC_CHECKS_PASS_NOT_A_MODEL_RESULT",
+  "population": {
+    "label_bijections": 24,
+    "balanced_presentation_orders": 8,
+    "lexical_blocks": 2,
+    "episodes": 384,
+    "heldout_queries_per_episode": 4,
+    "estimand": "Exact averages over this prespecified finite grid",
+    "not_independent_training_trajectories": true,
+    "no_population_CI_or_power_claim": true
+  },
+  "logic_checks": {
+    "all_three_views_same_unique_consistent_map": 384,
+    "NEG_LABEL_equal_record_count_and_global_label_frequency": 384,
+    "MAP_also_matches_record_count_label_frequency_and_order": 384,
+    "NEG_LABEL_equal_UTF8_length_query_pairs": 1536,
+    "balanced_order_positions": true,
+    "heldout_input_combinations": true,
+    "word_category_membership_supplied_to_every_view": true,
+    "information_equivalence_is_relative_to_explicit_shared_prior": true,
+    "Bayes_accuracy_after_full_demonstrations": 1.0,
+    "no_evidence_accuracy_under_balanced_mappings": 0.25
+  },
+  "prompt_manifest": {
+    "step16000": {
+      "formal_records": 4608,
+      "formal_unique_prompts": 4608,
+      "qualification_records": 36,
+      "qualification_unique_prompts": 36,
+      "formal_sorted_prompt_sha256": "28acc2a289eaffda622829dc71efe1873ceafb455e2842da0b4fc34b7f4be82c",
+      "qualification_sorted_prompt_sha256": "471a4272d85d066eaa83dc57431cf96e8272cc64646b1289455fd6d0d342e2d6"
+    },
+    "step143000": {
+      "formal_records": 4608,
+      "formal_unique_prompts": 4608,
+      "qualification_records": 36,
+      "qualification_unique_prompts": 36,
+      "formal_sorted_prompt_sha256": "28acc2a289eaffda622829dc71efe1873ceafb455e2842da0b4fc34b7f4be82c",
+      "qualification_sorted_prompt_sha256": "471a4272d85d066eaa83dc57431cf96e8272cc64646b1289455fd6d0d342e2d6"
+    }
+  },
+  "future_budget_proposed_not_allocated": {
+    "formal_condition_records": 9216,
+    "qualification_condition_records": 72,
+    "unique_forward_requests_including_qualification": 9288,
+    "max_padded_input_tokens_per_forward": 512,
+    "max_padded_input_tokens": 4755456,
+    "output_generated_tokens": 0,
+    "model_weight_download_bytes_cap": 9000000000,
+    "GPU_rental_wall_seconds_cap": 7200,
+    "rental_cost_cap_CNY": 30,
+    "not_a_completion_time_or_current_price_quote": true,
+    "training_steps": 0,
+    "paid_API": 0
+  },
+  "finite_grid_thresholds_proposed": {
+    "relevant_effect": 0.1,
+    "small_effect": 0.05,
+    "formal_MAP_min_accuracy_each_checkpoint": 0.85,
+    "qualification_MAP_min_correct_of_32_each_checkpoint": 28,
+    "cue_controls_all_4_each_checkpoint": true
+  },
+  "broader_random_population_precision_illustration": {
+    "method": "Hoeffding bound for independent episode effects",
+    "effect_range": [
+      -2,
+      2
+    ],
+    "half_width": 0.05,
+    "two_sided_error_probability": 0.05,
+    "sufficient_worst_case_episodes": 11805,
+    "not_a_power_estimate": true,
+    "not_allocated": true
+  },
+  "stipulated_toy_policies_NOT_MODEL_RESULTS": {
+    "encoder": {
+      "accuracy": {
+        "step16000": {
+          "NEG": 0.25,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        },
+        "step143000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        }
+      },
+      "stage_gaps": {
+        "NEG": 0.75,
+        "LABEL": 0.0,
+        "MAP": 0.0
+      },
+      "primary_I": 0.75,
+      "secondary_J": 0.0,
+      "decision": "ENCODING_COMPENSATION_PATTERN"
+    },
+    "binding": {
+      "accuracy": {
+        "step16000": {
+          "NEG": 0.25,
+          "LABEL": 0.25,
+          "MAP": 1.0
+        },
+        "step143000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        }
+      },
+      "stage_gaps": {
+        "NEG": 0.75,
+        "LABEL": 0.75,
+        "MAP": 0.0
+      },
+      "primary_I": 0.0,
+      "secondary_J": 0.75,
+      "decision": "BINDING_COMPENSATION_PATTERN"
+    },
+    "surface_mimic": {
+      "accuracy": {
+        "step16000": {
+          "NEG": 0.25,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        },
+        "step143000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        }
+      },
+      "stage_gaps": {
+        "NEG": 0.75,
+        "LABEL": 0.0,
+        "MAP": 0.0
+      },
+      "primary_I": 0.75,
+      "secondary_J": 0.0,
+      "decision": "ENCODING_COMPENSATION_PATTERN"
+    },
+    "basic_floor": {
+      "accuracy": {
+        "step16000": {
+          "NEG": 0.25,
+          "LABEL": 0.25,
+          "MAP": 0.25
+        },
+        "step143000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        }
+      },
+      "stage_gaps": {
+        "NEG": 0.75,
+        "LABEL": 0.75,
+        "MAP": 0.75
+      },
+      "primary_I": 0.0,
+      "secondary_J": 0.0,
+      "decision": "BASIC_APPLICATION_CONTROL_LIMITS_MECHANISM_INTERPRETATION"
+    },
+    "no_stage_gap": {
+      "accuracy": {
+        "step16000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        },
+        "step143000": {
+          "NEG": 1.0,
+          "LABEL": 1.0,
+          "MAP": 1.0
+        }
+      },
+      "stage_gaps": {
+        "NEG": 0.0,
+        "LABEL": 0.0,
+        "MAP": 0.0
+      },
+      "primary_I": 0.0,
+      "secondary_J": 0.0,
+      "decision": "SMALL_RAW_STAGE_GAP_ON_THIS_FINITE_GRID"
+    }
+  },
+  "internal_mechanism_nonidentifiability_counterexample": {
+    "encoder_and_surface_mimic_identical_scores": true,
+    "different_semantic_and_reward_ignoring_count_algorithms": true,
+    "consequence": "Only functional compensation, not a unique internal circuit."
+  },
+  "worked_example": {
+    "mapping": {
+      "month animal": "A",
+      "month fruit": "B",
+      "color animal": "C",
+      "color fruit": "D"
+    },
+    "query_target": "A",
+    "prompts": {
+      "NEG": "A task assigns a different label A, B, C, D to each of four classes:\nmonth animal; month fruit; color animal; color fruit.\nThe first word is a month or color. The second is an animal or fruit.\nWord categories, supplied in every condition:\nMonths: January February March April May June July August September October.\nColors: red blue green yellow white black pink brown purple silver.\nAnimals: cat dog horse cow lion bear tiger wolf rabbit fox.\nFruits: apple pear peach plum grape mango cherry lemon banana melon.\nFor an example record, reward 1 means its proposed label is correct;\nreward 0 means it is incorrect. A class-map record states the class label.\nUse this task's records to label the new input. Output one label.\n\nRecords:\nInput: January cat | Proposed: B | Reward: 0\nInput: January cat | Proposed: C | Reward: 0\nInput: January cat | Proposed: D | Reward: 0\nInput: February apple | Proposed: A | Reward: 0\nInput: February apple | Proposed: C | Reward: 0\nInput: February apple | Proposed: D | Reward: 0\nInput: red dog | Proposed: A | Reward: 0\nInput: red dog | Proposed: B | Reward: 0\nInput: red dog | Proposed: D | Reward: 0\nInput: blue pear | Proposed: A | Reward: 0\nInput: blue pear | Proposed: B | Reward: 0\nInput: blue pear | Proposed: C | Reward: 0\nInput: March horse\nLabel:",
+      "LABEL": "A task assigns a different label A, B, C, D to each of four classes:\nmonth animal; month fruit; color animal; color fruit.\nThe first word is a month or color. The second is an animal or fruit.\nWord categories, supplied in every condition:\nMonths: January February March April May June July August September October.\nColors: red blue green yellow white black pink brown purple silver.\nAnimals: cat dog horse cow lion bear tiger wolf rabbit fox.\nFruits: apple pear peach plum grape mango cherry lemon banana melon.\nFor an example record, reward 1 means its proposed label is correct;\nreward 0 means it is incorrect. A class-map record states the class label.\nUse this task's records to label the new input. Output one label.\n\nRecords:\nInput: January cat | Proposed: A | Reward: 1\nInput: January cat | Proposed: A | Reward: 1\nInput: January cat | Proposed: A | Reward: 1\nInput: February apple | Proposed: B | Reward: 1\nInput: February apple | Proposed: B | Reward: 1\nInput: February apple | Proposed: B | Reward: 1\nInput: red dog | Proposed: C | Reward: 1\nInput: red dog | Proposed: C | Reward: 1\nInput: red dog | Proposed: C | Reward: 1\nInput: blue pear | Proposed: D | Reward: 1\nInput: blue pear | Proposed: D | Reward: 1\nInput: blue pear | Proposed: D | Reward: 1\nInput: March horse\nLabel:",
+      "MAP": "A task assigns a different label A, B, C, D to each of four classes:\nmonth animal; month fruit; color animal; color fruit.\nThe first word is a month or color. The second is an animal or fruit.\nWord categories, supplied in every condition:\nMonths: January February March April May June July August September October.\nColors: red blue green yellow white black pink brown purple silver.\nAnimals: cat dog horse cow lion bear tiger wolf rabbit fox.\nFruits: apple pear peach plum grape mango cherry lemon banana melon.\nFor an example record, reward 1 means its proposed label is correct;\nreward 0 means it is incorrect. A class-map record states the class label.\nUse this task's records to label the new input. Output one label.\n\nRecords:\nClass: month animal | Proposed: A | Reward: 1\nClass: month animal | Proposed: A | Reward: 1\nClass: month animal | Proposed: A | Reward: 1\nClass: month fruit | Proposed: B | Reward: 1\nClass: month fruit | Proposed: B | Reward: 1\nClass: month fruit | Proposed: B | Reward: 1\nClass: color animal | Proposed: C | Reward: 1\nClass: color animal | Proposed: C | Reward: 1\nClass: color animal | Proposed: C | Reward: 1\nClass: color fruit | Proposed: D | Reward: 1\nClass: color fruit | Proposed: D | Reward: 1\nClass: color fruit | Proposed: D | Reward: 1\nInput: March horse\nLabel:"
+    }
+  },
+  "case_definition_sha256": "7a7f7b02116d2dcd352518bcce5e80d60e8b1728dda302ffd91f777873c2dd0f",
+  "limits": [
+    "Replay teaching examples, not feedback to the model's own actions.",
+    "One model lineage and two stages, not a universal developmental law.",
+    "New input combinations under a fixed schema, not persistent strategy transfer.",
+    "Canonicalization changes computation/format but no task information.",
+    "MAP is a positive-control scaffold, never a claim of autonomous learning.",
+    "Byte-length equality is not token-length equality; check pinned tokenizer.",
+    "No new experiment is approved by running this CPU design checker."
+  ]
+}

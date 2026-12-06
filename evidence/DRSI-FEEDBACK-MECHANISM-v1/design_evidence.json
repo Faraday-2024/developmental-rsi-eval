@@ -1,0 +1,666 @@
+{
+  "schema": "developmental-rsi.design-evidence.v1",
+  "task_id": "DRSI-MECHANISM-DESIGN-v1",
+  "design_id": "DRSI-FEEDBACK-MECHANISM-v1",
+  "recorded_at": "2026-12-06T14:24:01+08:00",
+  "evidence_class": "ANALYTIC_DESIGN_AND_STATIC_PRIMARY_SOURCE_REVIEW_NOT_MODEL_RESULTS",
+  "baseline_commit": "ec8890024c56ec04370468ff022238e6914c3327",
+  "scope": "Construct a falsifiable argument and inference-free design only; no new formal model experiment.",
+  "binding_policy": "SHA256 after CRLF-to-LF normalization for repository text; HTTP asset receipts hash original response bytes. Evidence file does not hash itself.",
+  "repository_bindings": {
+    "scripts/check_feedback_mechanism_design.py": "596fa2d3a4264fe7ff247dfd7d6735d71c363352ea0052cfeb3603862c275d97",
+    "docs/proposals/DRSI-feedback-mechanism-v1.md": "1be5c55eaf87bdf27ac144f249c98ea00db862f1592d912e87b011e64653335d",
+    "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json": "b6ab3c6bae3d041b321aceffd225781668882320577a4bbbde1dbffcb7dbb485",
+    "CURRENT_TASK.md": "515f386af7902f05478372c12449ad10c43dedf84ceaba9a42e630c65f768ebe",
+    "ROADMAP.md": "ff416cdefec5f7ad7a240707f250acc17178fde0143dd7327054a89b832ce919",
+    "DECISION_LOG.md": "6e50e7d4791d9fb5ea95c96bc685d8d82de8c8b8833b623c732a97cb5ac03ac1"
+  },
+  "immutable_governance_bindings": {
+    "RESEARCH_CONSTITUTION.md": "b3e63d40bf9a1f8547227af185fabe770cda5dff935dbd393aba8e66f565faf2",
+    "AGENTS.md": "92e575b2b8bbb2ea72f377261bea263c2bd503d85a5fe00a0d2a7008a077bbb5"
+  },
+  "case_definition_sha256": "7a7f7b02116d2dcd352518bcce5e80d60e8b1728dda302ffd91f777873c2dd0f",
+  "targeted_primary_search": {
+    "date": "2026-12-06",
+    "query_count": 20,
+    "batches": [
+      {
+        "date": "2026-12-06",
+        "queries": [
+          {
+            "q": "\"language models\" \"negative feedback\" \"in-context\" learning",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"negative examples\" \"positive examples\" \"in-context learning\" negation",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"Pythia\" \"negative\" \"feedback\"",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"LLMs Are In-Context Bandit Reinforcement Learners\" negative rewards",
+            "domains": [
+              "arxiv.org",
+              "openreview.net"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "queries": [
+          {
+            "q": "\"language models\" \"negative feedback\" \"binary\"",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"negative feedback\" \"checkpoints\" language models",
+            "domains": [
+              "arxiv.org",
+              "openreview.net"
+            ]
+          },
+          {
+            "q": "\"Pythia\" \"in-context learning\" training negation",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"in-context\" \"negative\" \"information\" \"reward\" feedback learning",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "queries": [
+          {
+            "q": "\"negative feedback\" \"information\" \"binary classification\" language models",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"in-context learning\" \"negative examples\" \"negation\" checkpoints",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"Which Attention Heads Matter for In-Context Learning?\"",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "github.com"
+            ]
+          },
+          {
+            "q": "\"feedback\" \"positive and negative\" \"Pythia\" learning",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "queries": [
+          {
+            "q": "\"language model\" \"negative feedback\" \"information-equivalent\"",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"language models\" \"correct\" \"incorrect\" \"binary feedback\" learning",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"negative feedback\" \"learn\" \"label\" \"in-context\" -classroom -B2B",
+            "domains": [
+              "arxiv.org",
+              "openreview.net",
+              "aclanthology.org"
+            ]
+          },
+          {
+            "q": "\"Pythia\" \"abstract clf\" \"2502.14010\"",
+            "domains": [
+              "arxiv.org",
+              "github.com"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "queries": [
+          {
+            "q": "\"large language models\" \"learn from negative examples\" feedback"
+          },
+          {
+            "q": "\"in-context\" \"negative feedback\" \"negation\""
+          },
+          {
+            "q": "\"Pythia\" \"negation\" \"training\" checkpoints",
+            "domains": [
+              "arxiv.org",
+              "aclanthology.org",
+              "openreview.net"
+            ]
+          },
+          {
+            "q": "\"language models\" \"positive feedback\" \"negative feedback\" \"same information\"",
+            "domains": [
+              "arxiv.org",
+              "aclanthology.org",
+              "openreview.net"
+            ]
+          }
+        ]
+      }
+    ],
+    "not_systematic_review_or_novelty_certification": true,
+    "result": "No fully matching joint protocol identified in these targeted checks; existing results are adopted, not declared superseded."
+  },
+  "source_review": [
+    {
+      "id": "ICRL",
+      "title": "LLMs Are In-Context Bandit Reinforcement Learners",
+      "url": "https://arxiv.org/html/2410.05362v4",
+      "version": "arXiv v4 / COLM 2025",
+      "read_depth": "Abstract and selected sections 2.1–2.2, 3 and 4 including reward ablations; author project page inspected; no full model reproduction.",
+      "adopted": "Models can use contextual rewards, with important feedback retention and reward-value effects under the paper's setup.",
+      "boundary": "Published online bandit results and size comparisons do not identify the proposed same-lineage, logically equivalent replay scaffold interaction.",
+      "analysis_not_authors_claim": "For a K-label item, one incorrect label normally excludes only one candidate while a positive label identifies the target. The new design removes this logical information inequality; it does not claim the paper already used or endorsed this control."
+    },
+    {
+      "id": "ICL_HEADS",
+      "title": "Which Attention Heads Matter for In-Context Learning?",
+      "url": "https://arxiv.org/html/2502.14010",
+      "version": "arXiv v1, journal metadata ICML 2025",
+      "read_depth": "Sections 4–6, training-checkpoint and metric passages; selected official evaluation functions and abstract_clf validation schema.",
+      "adopted": "Existing longitudinal Pythia evidence and metric/ablation results make generic ICL-emergence demonstration unnecessary.",
+      "boundary": "Induction-to-FV developmental necessity is conjecture, not an experimentally established ability prerequisite. This proposal does not identify/ablate neural circuits.",
+      "reuse": "Use existing task schema and public checkpoint resource; generate new word-pair materials and evaluator logic. No upstream code or dataset rows copied."
+    },
+    {
+      "id": "LABEL_MAPPING",
+      "title": "Larger language models do in-context learning differently",
+      "url": "https://arxiv.org/abs/2303.03846v2",
+      "version": "v2 (2023)",
+      "read_depth": "Primary arXiv abstract/metadata only; no claimed table-level verification.",
+      "adopted": "Semantic-prior and input-label-mapping behavior already differ across tested models and instruction tuning.",
+      "boundary": "Cross-scale and tuning comparisons are not a within-lineage longitudinal developmental study."
+    },
+    {
+      "id": "NEGATIVE_TRAINING",
+      "title": "How much do LLMs learn from negative examples?",
+      "url": "https://arxiv.org/abs/2503.14391",
+      "version": "Primary arXiv abstract as accessed 2026-12-06",
+      "read_depth": "Abstract/metadata only; exclude the Hugging Face AI-generated summary from evidence.",
+      "adopted": "Negative-example utility in parameter training is existing evidence against a blanket claim that LLMs cannot learn from negative examples.",
+      "boundary": "Likra parameter training does not directly answer fixed-weight, replayed reward-to-rule conversion."
+    },
+    {
+      "id": "HOEFFDING",
+      "title": "Probability Inequalities for Sums of Bounded Random Variables",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1963.10500830",
+      "version": "Hoeffding (1963), DOI 10.1080/01621459.1963.10500830",
+      "read_depth": "Primary bibliographic/abstract record; text extraction of a public PDF failed. No full-text reading claim.",
+      "adopted": "Standard bounded-independent-variable inequality used for a transparent analytic precision illustration.",
+      "our_calculation": "For independent episode effects in [-2,2], sufficient N=ceil(8*log(2/0.05)/0.05^2)=11805 for error <=0.05 at 95%; not power, not an allocated experiment, and not applied as a CI to this finite census."
+    }
+  ],
+  "other_adopted_sources": "SCoRe/RISE/feedback resources remain in the unchanged prior ledger evidence/DRSI-FEEDBACK-ADMISSION-v1/source_review.json; not a new reproduction or re-read of every reference.",
+  "asset_read_scope": {
+    "upstream_repo": "kayoyin/icl-heads",
+    "commit": "c0ba06ec275a62abb2d8f97ae6091c591899b150",
+    "read": [
+      "README",
+      "LICENSE",
+      "one abstract_clf validation file (754 rows)",
+      "selected functions in src/evaluate_icl_score.py and src/utils/eval_utils.py",
+      "full tree path inventory only"
+    ],
+    "code_license": "Apache-2.0 LICENSE text read; no upstream code copied or executed",
+    "dataset_license_limit": "No separate dataset-license determination or redistribution; schema inspected, new commonplace word-pair materials generated independently.",
+    "model_license": "Apache-2.0 per official pinned main model card, not an independently downloaded license at every historical revision.",
+    "whole_benchmark_or_weights_downloaded": false
+  },
+  "asset_receipts": [
+    {
+      "label": "meta_icl_heads",
+      "url": "https://api.github.com/repos/kayoyin/icl-heads",
+      "bytes": 5122,
+      "sha256": "1aff89de6fcd259d95e6e4c3395bc998ac1625dab5f9d9a9d4b17b5390eb4785"
+    },
+    {
+      "label": "commit_icl_heads",
+      "url": "https://api.github.com/repos/kayoyin/icl-heads/commits/main",
+      "bytes": 4472,
+      "sha256": "7a95833d1567af44240ce32e7d5e903d0cd7c9ceae142435b251bbb7e83a8392"
+    },
+    {
+      "label": "README_icl_heads",
+      "url": "https://raw.githubusercontent.com/kayoyin/icl-heads/c0ba06ec275a62abb2d8f97ae6091c591899b150/README.md",
+      "bytes": 5859,
+      "sha256": "24d02f6aef47c2566fa08178f393d5da86cae547a96f8751bb1ba7f06652217e"
+    },
+    {
+      "label": "tree_icl_heads",
+      "url": "https://api.github.com/repos/kayoyin/icl-heads/git/trees/c0ba06ec275a62abb2d8f97ae6091c591899b150?recursive=1",
+      "bytes": 59210,
+      "sha256": "a4373bf4ee3af90ba53f060c8006209dfa89bba90ff21c0f38883d5254b62bfb"
+    },
+    {
+      "repo": "kayoyin/icl-heads",
+      "pin": "c0ba06ec275a62abb2d8f97ae6091c591899b150",
+      "tree_truncated": false
+    },
+    {
+      "label": "Pythia_1b_refs",
+      "url": "https://huggingface.co/api/models/EleutherAI/pythia-1b/refs",
+      "bytes": 16768,
+      "sha256": "31bd088b47de49712310e16693f6dea66b2da1d5cbead944ce600802075ca605"
+    },
+    {
+      "label": "LICENSE",
+      "url": "https://raw.githubusercontent.com/kayoyin/icl-heads/c0ba06ec275a62abb2d8f97ae6091c591899b150/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "label": "dataset_files_new_tasks_abstract_clf_val_json",
+      "url": "https://raw.githubusercontent.com/kayoyin/icl-heads/c0ba06ec275a62abb2d8f97ae6091c591899b150/dataset_files/new_tasks/abstract_clf_val.json",
+      "bytes": 62968,
+      "sha256": "5f2d0e528dcf438b8b45585a2d989b0fe48e76d874cd385734191c9abe3d1eb4"
+    },
+    {
+      "label": "src_evaluate_icl_score_py",
+      "url": "https://raw.githubusercontent.com/kayoyin/icl-heads/c0ba06ec275a62abb2d8f97ae6091c591899b150/src/evaluate_icl_score.py",
+      "bytes": 5155,
+      "sha256": "bd3f32a3c2845f5627c7402d75b0a36877f00d8bd126543408a913917e0e3b63"
+    },
+    {
+      "label": "src_utils_eval_utils_py",
+      "url": "https://raw.githubusercontent.com/kayoyin/icl-heads/c0ba06ec275a62abb2d8f97ae6091c591899b150/src/utils/eval_utils.py",
+      "bytes": 26590,
+      "sha256": "34fcf7ce066e3e0db29458505af2953a62173f11dc071178b2f837d2d68f1b58"
+    },
+    {
+      "label": "model_step143000",
+      "url": "https://huggingface.co/api/models/EleutherAI/pythia-1b/revision/c0fea4b917615c60370c0aeb76877f18fef30ab3?blobs=true",
+      "bytes": 7955,
+      "sha256": "a5df312716ff76d50f2996ea8f77ac986a9411f18c06cb6dcfd61abf97e6bb9e"
+    },
+    {
+      "label": "config_step143000",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/raw/c0fea4b917615c60370c0aeb76877f18fef30ab3/config.json",
+      "bytes": 569,
+      "sha256": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0"
+    },
+    {
+      "label": "model_step16000",
+      "url": "https://huggingface.co/api/models/EleutherAI/pythia-1b/revision/87fbbd142e6bd4e145490c5ed17e9a57756abb89?blobs=true",
+      "bytes": 7955,
+      "sha256": "8c6817d9c99afabfa27998d93e7617021c97d293e31afeb5be8ac0415f69b2c2"
+    },
+    {
+      "label": "config_step16000",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/raw/87fbbd142e6bd4e145490c5ed17e9a57756abb89/config.json",
+      "bytes": 569,
+      "sha256": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0"
+    },
+    {
+      "label": "tokenizer_tokenizer_json",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/resolve/c0fea4b917615c60370c0aeb76877f18fef30ab3/tokenizer.json",
+      "bytes": 2113710,
+      "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+    },
+    {
+      "label": "tokenizer_tokenizer_config_json",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/resolve/c0fea4b917615c60370c0aeb76877f18fef30ab3/tokenizer_config.json",
+      "bytes": 396,
+      "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+    },
+    {
+      "label": "tokenizer_special_tokens_map_json",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/resolve/c0fea4b917615c60370c0aeb76877f18fef30ab3/special_tokens_map.json",
+      "bytes": 99,
+      "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+    },
+    {
+      "label": "README_Pythia_main",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/raw/f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2/README.md",
+      "bytes": 13568,
+      "sha256": "eb4025893f212f2baf2fe92be87d26c028593e86b0e3572b7ac5114080bbb6dc"
+    },
+    {
+      "label": "checkpoint_README_absent",
+      "url": "https://huggingface.co/EleutherAI/pythia-1b/raw/87fbbd142e6bd4e145490c5ed17e9a57756abb89/README.md",
+      "status": "HTTP_404",
+      "scope": "Model card read from pinned main instead; checkpoint weights/config/tokenizer remain pinned separately."
+    }
+  ],
+  "tokenizer_check": {
+    "origin": "TOKENIZER_METADATA_ONLY_NOT_MODEL_INFERENCE",
+    "tokenizer_library_version": "0.22.1",
+    "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "case_definition_sha256": "7a7f7b02116d2dcd352518bcce5e80d60e8b1728dda302ffd91f777873c2dd0f",
+    "unique_prompt_strings_one_checkpoint": 4644,
+    "max_visible_tokens": 368,
+    "min_visible_tokens": 12,
+    "padded_token_cap": 512,
+    "option_ids": {
+      "A": [
+        329
+      ],
+      "B": [
+        378
+      ],
+      "C": [
+        330
+      ],
+      "D": [
+        399
+      ]
+    },
+    "continuation_boundaries_verified": 18576,
+    "NEG_LABEL_token_count_differences": [
+      0
+    ],
+    "same_tokenizer_metadata_both_checkpoints": true,
+    "same_architecture_config_both_checkpoints": true,
+    "selected_weight_download_bytes_total": 8094299152,
+    "model_metadata": {
+      "step16000": {
+        "sha": "87fbbd142e6bd4e145490c5ed17e9a57756abb89",
+        "config": {
+          "architectures": [
+            "GPTNeoXForCausalLM"
+          ],
+          "bos_token_id": 0,
+          "eos_token_id": 0,
+          "hidden_act": "gelu",
+          "hidden_size": 2048,
+          "initializer_range": 0.02,
+          "intermediate_size": 8192,
+          "layer_norm_eps": 1e-05,
+          "max_position_embeddings": 2048,
+          "model_type": "gpt_neox",
+          "num_attention_heads": 8,
+          "num_hidden_layers": 16,
+          "rotary_emb_base": 10000,
+          "rotary_pct": 0.25,
+          "tie_word_embeddings": false,
+          "torch_dtype": "float16",
+          "transformers_version": "4.24.0",
+          "use_cache": true,
+          "use_parallel_residual": true,
+          "vocab_size": 50304
+        },
+        "weight": {
+          "rfilename": "model.safetensors",
+          "blobId": "f289c529cfe91bb0feee90ed6d25f80f6174071d",
+          "size": 4047149576,
+          "lfs": {
+            "sha256": "6cb5bd58f129c614ef1f8d7e4c4fa73b0384e53c56bf1035de2e581bec763166",
+            "size": 4047149576,
+            "pointerSize": 135
+          }
+        },
+        "tokenizer_files": {
+          "tokenizer.json": {
+            "rfilename": "tokenizer.json",
+            "blobId": "f74dfbfab8f97770a87769c739fb080c21c8bacc",
+            "size": 2113710
+          },
+          "tokenizer_config.json": {
+            "rfilename": "tokenizer_config.json",
+            "blobId": "f1860edb10f80bcaf7b023fce47c68a23b724c23",
+            "size": 396
+          },
+          "special_tokens_map.json": {
+            "rfilename": "special_tokens_map.json",
+            "blobId": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+            "size": 99
+          }
+        }
+      },
+      "step143000": {
+        "sha": "c0fea4b917615c60370c0aeb76877f18fef30ab3",
+        "config": {
+          "architectures": [
+            "GPTNeoXForCausalLM"
+          ],
+          "bos_token_id": 0,
+          "eos_token_id": 0,
+          "hidden_act": "gelu",
+          "hidden_size": 2048,
+          "initializer_range": 0.02,
+          "intermediate_size": 8192,
+          "layer_norm_eps": 1e-05,
+          "max_position_embeddings": 2048,
+          "model_type": "gpt_neox",
+          "num_attention_heads": 8,
+          "num_hidden_layers": 16,
+          "rotary_emb_base": 10000,
+          "rotary_pct": 0.25,
+          "tie_word_embeddings": false,
+          "torch_dtype": "float16",
+          "transformers_version": "4.24.0",
+          "use_cache": true,
+          "use_parallel_residual": true,
+          "vocab_size": 50304
+        },
+        "weight": {
+          "rfilename": "model.safetensors",
+          "blobId": "7502047095a737f93419102bf865ac2a1862ddf2",
+          "size": 4047149576,
+          "lfs": {
+            "sha256": "53edd414f39552e632e37f2b8e8c29baf59e36a7a6cf8d8aafd2e13c22989cd7",
+            "size": 4047149576,
+            "pointerSize": 135
+          }
+        },
+        "tokenizer_files": {
+          "tokenizer.json": {
+            "rfilename": "tokenizer.json",
+            "blobId": "f74dfbfab8f97770a87769c739fb080c21c8bacc",
+            "size": 2113710
+          },
+          "tokenizer_config.json": {
+            "rfilename": "tokenizer_config.json",
+            "blobId": "f1860edb10f80bcaf7b023fce47c68a23b724c23",
+            "size": 396
+          },
+          "special_tokens_map.json": {
+            "rfilename": "special_tokens_map.json",
+            "blobId": "0204ed10c186a4c7c68f55dff8f26087a45898d6",
+            "size": 99
+          }
+        }
+      }
+    },
+    "scope": "Tokenization and remote metadata only; no model weights downloaded/loaded, no model calls."
+  },
+  "analytic_checks": {
+    "result_path": "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json",
+    "same_information_unique_map_episodes": 384,
+    "all_views_same_record_count_frequency_order_episodes": 384,
+    "raw_NEG_encoder_equals_binding": true,
+    "encoder_I": 0.75,
+    "binding_I": 0.0,
+    "binding_J": 0.75,
+    "reward_ignoring_mimic_matches_encoder": true,
+    "not_LLM_results": true,
+    "not_independent_external_review": true
+  },
+  "review_findings": [
+    {
+      "id": "F1",
+      "issue": "Single negative and positive labels convey unequal task information in a multiclass comparison.",
+      "resolution": "Three exclusions per class versus three copies of the positive label; enumerate all compatible bijections.",
+      "evidence": "design_check.logic_checks.all_three_views_same_unique_consistent_map=384"
+    },
+    {
+      "id": "F2",
+      "issue": "An explicit class map could supply new primitive word-category knowledge.",
+      "resolution": "Every condition receives the same complete word-category inventory and class definition.",
+      "evidence": "HEADER and design_check.logic_checks.word_category_membership_supplied_to_every_view"
+    },
+    {
+      "id": "F3",
+      "issue": "A compact or sorted MAP arm could change record count, label frequency and order.",
+      "resolution": "MAP now has 12 records with matching global frequency and class presentation order; fixed 512-token tensor budget.",
+      "evidence": "design_check.logic_checks.MAP_also_matches_record_count_label_frequency_and_order=384; MAP is not claimed to be token-identical."
+    },
+    {
+      "id": "F4",
+      "issue": "Requiring LABEL qualification success would select against the rule-binding hypothesis.",
+      "resolution": "Qualification checks interface cues and MAP only; formal LABEL behavior remains an outcome.",
+      "evidence": "32 MAP and 4 cue checks per checkpoint; proposed formal MAP >=0.85."
+    },
+    {
+      "id": "F5",
+      "issue": "Behavioral compensation could be mistaken for a unique internal mechanism.",
+      "resolution": "Supply an explicit reward-ignoring count-policy counterexample with identical outcome scores.",
+      "evidence": "design_check.internal_mechanism_nonidentifiability_counterexample; proposal limits claims to functional compensation."
+    },
+    {
+      "id": "F6",
+      "issue": "384 paired episodes could be mistaken for independent developmental trajectories or a powered universal null test.",
+      "resolution": "Define the exact finite-grid estimand, report all scores and no population CI; provide the broader-population bound only as an unallocated illustration.",
+      "evidence": "design_check.population and broader_random_population_precision_illustration"
+    },
+    {
+      "id": "F7",
+      "issue": "Byte equality does not ensure token equality or valid single-token continuation.",
+      "resolution": "Check the pinned tokenizer locally for all 4644 unique prompt strings and 18576 continuations; NEG/LABEL token deltas are [0].",
+      "evidence": "tokenizer_check"
+    },
+    {
+      "id": "F8",
+      "issue": "A nominal 1B model size understates the selected safetensors download; execution time is unmeasured.",
+      "resolution": "Bind actual two-file metadata: 8094299152 bytes total, propose 9GB download and 7200s/CNY30 hard caps, no completion-time guarantee.",
+      "evidence": "tokenizer_check.model_metadata and selected_weight_download_bytes_total"
+    },
+    {
+      "id": "F9",
+      "issue": "An analytic checker is not a model inference runner or approved experiment.",
+      "resolution": "Explicitly mark model runtime, environment review, lease quote and execution authorization NOT_CREATED.",
+      "evidence": "readiness"
+    }
+  ],
+  "readiness": {
+    "scientific_design": "READY_FOR_RESEARCHER_REVIEW_WITH_EXPLICIT_LIMITS",
+    "CPU_design_checks": "PASS_WITHIN_ANALYTIC_SCOPE",
+    "real_model_runner": "NOT_IMPLEMENTED",
+    "exact_environment_runtime_review": "NOT_CREATED",
+    "lease_quote_and_GPU_binding": "NOT_CREATED",
+    "formal_execution_self_review": "NOT_CREATED",
+    "researcher_model_execution_approval": "NOT_CREATED",
+    "future_budget": "PROPOSED_NOT_ALLOCATED",
+    "old_feedback_evidence_probe_STOP": "UNCHANGED",
+    "next_action": "Deliver this construction and stop for researcher review; no inference follows automatically."
+  },
+  "future_budget_proposed_not_allocated": {
+    "formal_condition_records": 9216,
+    "qualification_condition_records": 72,
+    "unique_forward_requests_including_qualification": 9288,
+    "max_padded_input_tokens_per_forward": 512,
+    "max_padded_input_tokens": 4755456,
+    "output_generated_tokens": 0,
+    "model_weight_download_bytes_cap": 9000000000,
+    "GPU_rental_wall_seconds_cap": 7200,
+    "rental_cost_cap_CNY": 30,
+    "not_a_completion_time_or_current_price_quote": true,
+    "training_steps": 0,
+    "paid_API": 0
+  },
+  "actual_this_task": {
+    "model_prompt_evaluations": 0,
+    "training_steps": 0,
+    "GPU_or_SSH": 0,
+    "paid_API_or_new_paid_resource": 0,
+    "model_weight_download_bytes": 0,
+    "recorded_small_asset_download_bytes": 2342322,
+    "small_asset_HTTP_receipts_hash_verified": 17,
+    "CPU_only": [
+      "standard-library finite design enumeration and stipulated policy counterexamples",
+      "existing local tokenizers 0.22.1; no model/backend imported for inference"
+    ],
+    "independent_EXP001_scoring": "NOT_PERFORMED_REMAINS_PENDING"
+  },
+  "claim_limits": [
+    "One public pretraining lineage, two stages and a fixed finite classification grid.",
+    "Scaffold changes information representation and required computation; logical information parity is relative to the explicit shared task prior.",
+    "Functional compensation does not identify a unique neural mechanism or a necessary cognitive prerequisite.",
+    "No evidence here of persistent learning, retention, broad transfer, independent research ability or recursive improvement.",
+    "A small or absent finite-grid stage gap is not a universal absence claim; floor/ceiling/invalid controls and incomplete runs have separate outcomes."
+  ],
+  "rendered_prompt_verification": {
+    "independent_rendered_prompt_constraint_checks": 4608,
+    "all_visible_prompts_induce_the_intended_unique_mapping": true,
+    "query_categories_correct": true,
+    "model_inference": 0,
+    "verification_harness_correction": "Initial inline query regex crossed newline; fixed to exclude CR/LF. No design, prompts, hypotheses or model outcomes changed.",
+    "analytic_artifact_reproduced_exactly_as_JSON": true
+  },
+  "closing_integrity_verification": {
+    "internal_links_checked": 92,
+    "old_decision_log_prefix_preserved": true,
+    "all_existing_tracked_research_files_outside_the_three_governance_updates_unchanged": true,
+    "protected_asset_LF_SHA256": {
+      "RESEARCH_CONSTITUTION.md": "b3e63d40bf9a1f8547227af185fabe770cda5dff935dbd393aba8e66f565faf2",
+      "AGENTS.md": "92e575b2b8bbb2ea72f377261bea263c2bd503d85a5fe00a0d2a7008a077bbb5",
+      "EXPERIMENTS.md": "8276cc45d574ae5cfb4d296cacf098ec4420cb449fa62d1ee5971c1c306144f3",
+      "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
+      "configs/feedback-evidence-v1.json": "e791674aa72af2433b826e92ffe56d0a3d51f9376f3e121fca14742f84f2a73d",
+      "docs/proposals/DRSI-feedback-evidence-v1.md": "d9d84bc8eedeb2d200ec70601e93e6e2c2644f46334def9c62c949617d7027ea",
+      "docs/reviews/DRSI-feedback-evidence-v1-review.json": "f5395837b7b64596b6744272e60eea1eec3fed8ab3b78811a41e4bea2ed5fb74",
+      "evidence/EXP-001/full-v4/summary.json": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03",
+      "evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json": "732887477847b38072f1284fcda3449f924232e4f8624316524f695d14c84f99"
+    },
+    "important_limit": "No new independent EXP-001 scoring or full legacy CI reproduction; existing pending/failed statuses retained.",
+    "staged_diff_check": "PASS after removing extra proposal EOF blank line; no scientific content changed."
+  }
+}
