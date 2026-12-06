@@ -1,0 +1,375 @@
+{
+  "CPU_only_packages": "tokenizers 0.22.1, jinja2 3.1.6 and MarkupSafe 3.0.3 installed to an external audit directory; no project inference environment installed",
+  "GPU_execution": 0,
+  "SSH_connections": 0,
+  "candidate_search_coverage": {
+    "A_feedback_evidence": "Feedback Friction/LLF/ICRL/history-summary and exact OLMo checkpoint searches",
+    "B_retention": "TRACE/LongMemEval primary results and pinned reuse assets; no training or data payload fetch",
+    "C_transfer": "CL-bench/MAML/Pythia primary resources and fixed code READMEs; no benchmark data/judge calls"
+  },
+  "core_queries": [
+    "OLMo 2 7B SFT DPO RLVR checkpoints allenai Hugging Face open models post training",
+    "CL-bench context learning benchmark rules knowledge acquisition evaluation github",
+    "LLM learning from feedback benchmark transfer feedback utilization evaluation code checkpoints",
+    "site.arxiv.org FeedbackBench feedback utilization benchmark learning transfer LLM feedback controlled",
+    "site.arxiv.org ProcessBench first error identification process reward models 2024 2025",
+    "site.arxiv.org LongMemEval TRACE continual learning benchmark large language models code",
+    "LLM multi armed bandit sufficient statistics summary history feedback learning benchmark",
+    "\"OLMo\" \"bandit\" \"DPO\"",
+    "\"OLMo-2-0425-1B\" \"feedback\" learning benchmark",
+    "language models bandit in context learning post training checkpoint comparison"
+  ],
+  "current_LLF_source_review": {
+    "archived": true,
+    "files": [
+      {
+        "bytes": 1071,
+        "path": "LICENSE",
+        "sha256": "71c43c853ea5e13e72869099fd7d1695f8efb3c8bfe59f0ea616ad06b1b1d71f"
+      },
+      {
+        "bytes": 12385,
+        "path": "README.md",
+        "sha256": "73eae01117a3c49d7b843f69777dd6d0904cf4893456aaa635cceb55db4b514a"
+      },
+      {
+        "bytes": 1457,
+        "path": "llfbench/envs/bandits/__init__.py",
+        "sha256": "3c851d333bef7818e7dc83625d6f3ca6ab0dd6c71d0c183f8ec431ce6a91f66f"
+      },
+      {
+        "bytes": 11239,
+        "path": "llfbench/envs/bandits/prompts.py",
+        "sha256": "17cadb40f40dec86556d3d44a29e8cd820c0e9bf3cffdd2b542ff9a5051e9df0"
+      },
+      {
+        "bytes": 4354,
+        "path": "llfbench/envs/bandits/wrapper.py",
+        "sha256": "455a091dfc09378a27ad97aebe29054882b3ff43678e1cf9f36241de68bc951c"
+      },
+      {
+        "bytes": 1117,
+        "path": "setup.py",
+        "sha256": "a135539966d483516349faf6e3c0e3152037f0146318f84be8be573a6b470200"
+      }
+    ],
+    "license": "MIT",
+    "pin": "fce2e11d8ceac33ae81265d09cb3e12a1d9e9030",
+    "repo": "microsoft/LLF-Bench",
+    "tree_truncated": false
+  },
+  "current_pinned_repository_metadata_and_readmes": [
+    {
+      "archived": false,
+      "pin": "462e39f616134f4f819efeb3baea8638c03c7db4",
+      "read_scope": "Repository metadata and primary README only, not package execution or complete model/data license clearance",
+      "readme_bytes": 4280,
+      "readme_path": "README.md",
+      "readme_sha256": "8492df4242ec186120e2271e3db171921e70668b44339260a54df8549f109516",
+      "repo": "BeyonderXX/TRACE",
+      "repository_license_metadata": "Apache-2.0"
+    },
+    {
+      "archived": false,
+      "pin": "f7764d281614a052a35255fb0f2abe8d636d5b3c",
+      "read_scope": "Repository metadata and primary README only, not package execution or complete model/data license clearance",
+      "readme_bytes": 8133,
+      "readme_path": "README.md",
+      "readme_sha256": "4b4fc8de977f88c3fc27d68713b249dc90e958c1e0a1e78c1a8e201064f460a7",
+      "repo": "Tencent-Hunyuan/CL-bench",
+      "repository_license_metadata": "NOASSERTION"
+    },
+    {
+      "archived": false,
+      "pin": "a7f45f1bcd7457fe97b227a21e89b8a82cc5fa49",
+      "read_scope": "Repository metadata and primary README only, not package execution or complete model/data license clearance",
+      "readme_bytes": 961,
+      "readme_path": "README.md",
+      "readme_sha256": "b25a4124885f9d00ff57af71beba38a505b6cd76f7c59de95194e3b8817f4161",
+      "repo": "cbfinn/maml",
+      "repository_license_metadata": "MIT"
+    },
+    {
+      "archived": false,
+      "pin": "a19eecb807ec2c79a39ebf18108816e6ffffc1d5",
+      "read_scope": "Repository metadata and primary README only, not package execution or complete model/data license clearance",
+      "readme_bytes": 33112,
+      "readme_path": "README.md",
+      "readme_sha256": "04a0ab8f9ee82a4a0f03f98ac8c08645759a406d2662c1d535b31272c897206d",
+      "repo": "EleutherAI/pythia",
+      "repository_license_metadata": "Apache-2.0"
+    }
+  ],
+  "date": "2026-12-06",
+  "independent_scoring": "Researcher volunteered; re-keyed packet ready, no independent scores yet",
+  "known_local_evidence": [
+    "reports/EXP-001.md",
+    "reports/EXP001-CPU-AUDIT-v1.md",
+    "reports/RSI-DEVELOPMENT-v2.md",
+    "docs/reviews/DRSI-reuse-compat-v1-review.json"
+  ],
+  "new_model_calls": 0,
+  "paid_inference_spending": 0,
+  "previous_assets_audited_on": "2026-12-05; frozen revisions, not asserted current HEADs",
+  "previous_pinned_assets_reused": [
+    {
+      "github_detected_license": null,
+      "head": "e8024636bcabdf8bd514440551b531d3f90dd18b",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "5c2dbd2264c1a73270929b888f2f45d671f4a771557db2ce4909b08daed97e67",
+      "repo": "QwenLM/ProcessBench",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "MIT",
+      "head": "245f785ca65176cb53a70c623d41080232ff7763",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "25d3ac94fa9b8df51ed21f339b297f20f4054924c53951e5840b9fb152f07841",
+      "repo": "CriticBench/CriticBench",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "Apache-2.0",
+      "head": "ce55306e9df5ab2d4d41a2943ae949575f5fd336",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "d71b98cbae704350e8fe31530fc5df4156c66e6dbffefea5344d2bbdbafc404a",
+      "repo": "open-compass/CriticEval",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "MIT",
+      "head": "5cf70eb41cdaa1d8faa3e1265d95ee5792d49a53",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "CRITIC/README.md",
+      "readme_sha256": "3b46fe57ddcd2b8e405f194b65df9167dd8c6f6db0c205fbac9a781016eb7e97",
+      "repo": "microsoft/ProphetNet",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "MIT",
+      "head": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "c4ff45676683d9e2f7cf7d9099d26426f14635ec110dbb1da818d1019a142573",
+      "repo": "xiaowu0162/LongMemEval",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "Apache-2.0",
+      "head": "2cc8c540bdb87fe6761629b585e727e1c4704520",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "399cc61c9540e587017fccdde28b29b62ed66326425f16f08b5fe0457a593abd",
+      "repo": "xiaowu0162/LongMemEval-V2",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "MIT",
+      "head": "5db6fb3c5170f2afcd54cc669a1a1127da6d2edd",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "a0f121ec29f2e87bb16a3388662de7960b27d576e5098e1ffb215db1552229d6",
+      "repo": "safety-research/self-modeling-eval",
+      "status": "metadata_and_readme_read_not_run"
+    },
+    {
+      "github_detected_license": "Apache-2.0",
+      "head": "ba3d3aaff23b3f4cac7a14672b4f6e293d97c98b",
+      "license_scope": "GitHub repository metadata only; not a data/model license clearance",
+      "readme_path": "README.md",
+      "readme_sha256": "c801a0fb11466e5d02fd3b5d1b673058244ae8286377d108915b5e1e3a615225",
+      "repo": "huggingface/Math-Verify",
+      "status": "metadata_and_readme_read_not_run"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S01",
+      "interpretation_limit": "First-error localization with expert labels; not full root-cause inference",
+      "read_scope": "Current primary abstract/version; previous pinned official README review reused",
+      "reproduced": false,
+      "title": "ProcessBench",
+      "url": "https://arxiv.org/abs/2412.06559v4"
+    },
+    {
+      "id": "S02",
+      "interpretation_limit": "Sequential fine-tuning retention/forgetting; no local training reproduction",
+      "read_scope": "Primary abstract and repository/data links; current pinned README data/training/evaluation passages",
+      "reproduced": false,
+      "title": "TRACE",
+      "url": "https://arxiv.org/html/2310.06762v1"
+    },
+    {
+      "id": "S03",
+      "interpretation_limit": "External conversational memory evaluation, not parameter retention",
+      "read_scope": "Primary abstract, paper outline/code link; prior pinned README review, including V2 follow-up, reused",
+      "reproduced": false,
+      "title": "LongMemEval",
+      "url": "https://arxiv.org/abs/2410.10813"
+    },
+    {
+      "id": "S04",
+      "interpretation_limit": "Few-shot adaptation in original image/regression settings; not proof of LLM transfer",
+      "read_scope": "PMLR primary abstract and pinned code README",
+      "reproduced": false,
+      "title": "MAML",
+      "url": "https://proceedings.mlr.press/v70/finn17a.html"
+    },
+    {
+      "id": "S05",
+      "interpretation_limit": "Context-learning resource; full benchmark uses rubric judging, not an immediately cheap exact scorer",
+      "read_scope": "Primary abstract, targeted paper context taxonomy/metric headings, current pinned README data and judge/eval commands",
+      "reproduced": false,
+      "title": "CL-bench",
+      "url": "https://arxiv.org/abs/2602.03587"
+    },
+    {
+      "id": "S06",
+      "interpretation_limit": "Language feedback randomization and bandit interface; current repository archived and declares legacy dependencies",
+      "read_scope": "Sections 1,3,4.1 and task table; pinned bandit wrapper/prompts/setup source read without execution",
+      "reproduced": false,
+      "title": "LLF-Bench",
+      "url": "https://arxiv.org/html/2312.06853v1"
+    },
+    {
+      "id": "S07",
+      "interpretation_limit": "Existing summaries and exploration findings; this passive probe does not reproduce online exploration",
+      "read_scope": "Primary abstract and Section 3 prompt/history design, including raw versus summarized histories",
+      "reproduced": false,
+      "title": "Can Large Language Models Explore In-Context?",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/d951f73c521d069fefbb73396df01424-Paper-Conference.pdf"
+    },
+    {
+      "id": "S08",
+      "interpretation_limit": "Existing evidence for ICRL with limitations; not novelty clearance for a new general bandit claim",
+      "read_scope": "Current primary abstract/version history",
+      "reproduced": false,
+      "title": "LLMs Are In-Context Bandit Reinforcement Learners",
+      "url": "https://arxiv.org/abs/2410.05362v4"
+    },
+    {
+      "id": "S09",
+      "interpretation_limit": "Requires retry/self-feedback controls; student/teacher observations not transferred to our checkpoints",
+      "read_scope": "Primary abstract, study outline, author project setup/results/code link",
+      "reproduced": false,
+      "title": "What Drives Interactive Improvement from Feedback?",
+      "url": "https://arxiv.org/html/2606.30774v1"
+    },
+    {
+      "id": "S10",
+      "interpretation_limit": "Existing evidence of incomplete feedback uptake; not a local-model finding",
+      "read_scope": "Primary abstract, feedback-type outline and limitations",
+      "reproduced": false,
+      "title": "Feedback Friction",
+      "url": "https://arxiv.org/html/2506.11930v1"
+    },
+    {
+      "id": "S11",
+      "interpretation_limit": "Textual reward decisions already studied; published rankings not imported as expected results here",
+      "read_scope": "Primary workshop abstract/metadata only",
+      "reproduced": false,
+      "title": "TextBandit",
+      "url": "https://aclanthology.org/2025.ethicalllms-1.1/"
+    }
+  ],
+  "prior_primary_synthesis_reused": "docs/related_work/cognitive_development_evidence_2026-12-06.json; P(True), SCoRe, CRITIC, monitoring/control and human-development evidence retain their recorded read limits",
+  "repository_license_limit": "GitHub metadata does not clear every dataset/model dependency; MAML uses legacy TensorFlow, CL-bench license metadata NOASSERTION, ProcessBench license unconfirmed. No such package installed as a dependency of the selected probe.",
+  "reuse_boundary": "Reuse published controlled-feedback design, released model snapshots, paired-bootstrap principles adapted to fixed permutation strata, and the unchanged parent-death helper. This is a single passive qualification adapter, not a full LLF reproduction or generic platform.",
+  "scope": "Eight-dimensional capability and reuse audit plus targeted per-candidate searches; not a systematic review, upstream reproduction or publication-novelty clearance",
+  "selected_code": "scripts/feedback_evidence_probe.py",
+  "selected_model_assets": [
+    {
+      "gated": false,
+      "id": "allenai/OLMo-2-0425-1B-SFT",
+      "label": "SFT",
+      "license": "Apache-2.0 (model card)",
+      "private": false,
+      "read_scope": "Pinned primary model card, config, tokenizer configuration and file/LFS metadata; CPU tokenizer file inspection only",
+      "required_files": [
+        {
+          "git_blob_sha1": "1a1912454d18177b4ae27da690b63691ae230f19",
+          "path": "config.json",
+          "size": 624
+        },
+        {
+          "git_blob_sha1": "bfdadfedab612dd93776ee6547bcdbc11d0c78ab",
+          "path": "generation_config.json",
+          "size": 121
+        },
+        {
+          "path": "pytorch_model.bin",
+          "sha256": "338aeb8b3049cc9b19ba1f3e6df4b5280f3e002b5ae9e38328a353d8f072d534",
+          "size": 2969891414
+        },
+        {
+          "git_blob_sha1": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+          "path": "special_tokens_map.json",
+          "size": 581
+        },
+        {
+          "git_blob_sha1": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+          "path": "tokenizer.json",
+          "size": 7137177
+        },
+        {
+          "git_blob_sha1": "6a68ef73052b644e4a32208ae0114236db221028",
+          "path": "tokenizer_config.json",
+          "size": 4884
+        }
+      ],
+      "revision": "0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+      "weight_format": "pytorch_model.bin; metadata only, no weights downloaded"
+    },
+    {
+      "gated": false,
+      "id": "allenai/OLMo-2-0425-1B-DPO",
+      "label": "DPO",
+      "license": "Apache-2.0 (model card)",
+      "private": false,
+      "read_scope": "Pinned primary model card, config, tokenizer configuration and file/LFS metadata; CPU tokenizer file inspection only",
+      "required_files": [
+        {
+          "git_blob_sha1": "1a1912454d18177b4ae27da690b63691ae230f19",
+          "path": "config.json",
+          "size": 624
+        },
+        {
+          "git_blob_sha1": "bfdadfedab612dd93776ee6547bcdbc11d0c78ab",
+          "path": "generation_config.json",
+          "size": 121
+        },
+        {
+          "path": "pytorch_model.bin",
+          "sha256": "2262a62b6caa094aeea3996b054a080370d59f349436d5e9788792063d6acda1",
+          "size": 2969891414
+        },
+        {
+          "git_blob_sha1": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+          "path": "special_tokens_map.json",
+          "size": 581
+        },
+        {
+          "git_blob_sha1": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+          "path": "tokenizer.json",
+          "size": 7137177
+        },
+        {
+          "git_blob_sha1": "6a68ef73052b644e4a32208ae0114236db221028",
+          "path": "tokenizer_config.json",
+          "size": 4884
+        }
+      ],
+      "revision": "c4b0485961ab24c2433b090f3b922f0913a9290f",
+      "weight_format": "pytorch_model.bin; metadata only, no weights downloaded"
+    }
+  ],
+  "timezone": "Asia/Shanghai",
+  "tokenizer_BOS_note": "Primary model-card prose differs from pinned template/special-token assets. The actual files include the BOS variable/endoftext; they are used unchanged. CPU helper rendered the pinned files, not a full Transformers stack.",
+  "tokenizer_check": "evidence/DRSI-FEEDBACK-EVIDENCE-v1/tokenizer_check.json",
+  "training_steps": 0,
+  "upstream_training_or_environment_code_executed": false,
+  "weights_downloaded": false
+}

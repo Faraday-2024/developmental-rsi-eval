@@ -1,0 +1,33 @@
+{
+  "base_commit": "d5575c04bbb99f805bce6f3ea2a02a4c82424e3b",
+  "budget": {
+    "max_peak_vram_bytes": 21474836480,
+    "max_weight_download_bytes": 6200000000,
+    "minimum_free_disk_bytes": 21474836480,
+    "paid_api": 0,
+    "rental_cost_cap_cny": 15,
+    "rental_wall_seconds": 3600,
+    "training_steps": 0
+  },
+  "config_path": "configs/feedback-evidence-v1.json",
+  "files_sha256": {
+    "configs/feedback-evidence-v1.json": "e791674aa72af2433b826e92ffe56d0a3d51f9376f3e121fca14742f84f2a73d",
+    "evidence/DRSI-FEEDBACK-EVIDENCE-v1/public_cases.jsonl.gz": "ceac7d17b6427a471614f62636175d15dca8a6934f059ff557a95aae8e5e37f0",
+    "evidence/DRSI-FEEDBACK-EVIDENCE-v1/reference_summary.json": "2afd7ed1f60526d4f919c09b882630e1d289a3281861df5e2df758a98801ea95",
+    "evidence/DRSI-FEEDBACK-EVIDENCE-v1/targets.jsonl.gz": "e157d320e36800e5aba7186a5e62688f1c536c6962f825edc572d2d3fa757953",
+    "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
+    "src/dev_eval/supervision.py": "68099cc15928fbef1a5abc9ab2aa32667dc57c516cb7a1729cb404736e56b193"
+  },
+  "formal_per_model": 504,
+  "generated_output_tokens": 0,
+  "hash_rule": "Python/JSON text normalized to LF; gzip artifacts hashed as raw bytes",
+  "max_input_tokens": 1097728,
+  "max_model_forward_requests": 536,
+  "origin": "TASK_MATERIALS_NO_MODEL_OUTPUTS",
+  "protocol": "DRSI-FEEDBACK-EVIDENCE-v1",
+  "public_cases": 528,
+  "unique_requests_per_model_by_phase": {
+    "formal": 250,
+    "smoke": 18
+  }
+}

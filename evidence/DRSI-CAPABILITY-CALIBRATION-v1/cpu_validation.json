@@ -1,0 +1,61 @@
+{
+  "data_regeneration_matches": true,
+  "date": "2026-12-06",
+  "full_GPU_model_stack": "NOT_EXECUTED",
+  "generated_tokens": 0,
+  "historical_integrity": "Existing verify_formal_result and reproduce_cpu_audit --integrity-only passed; no old results or labels changed",
+  "independent_scoring": "PENDING researcher annotations",
+  "legacy_Windows_full_summary": "Previous B1 precision failure remains recorded; not repaired or called PASS in this task",
+  "max_forward_requests": 536,
+  "max_input_tokens": 1097728,
+  "model_import_or_inference": false,
+  "origin": "CPU_STATIC_AND_TEST_DOUBLE_ONLY",
+  "scope_sha256": "2389af23b0f2b782a921a5890dac0fb36bbdda125726c043ef5a462c26a979a2",
+  "tests_command": "python -m unittest discover -s tests -p test_feedback_evidence_probe.py",
+  "tests_include": [
+    "Independent analytic posterior value",
+    "Label-permutation equivariance and sufficient-statistic order invariance",
+    "Balanced/disjoint task material and byte reproduction",
+    "No-approval and synthetic-origin rejection",
+    "Complete TEST_DOUBLE ledger/cache/analysis fixture",
+    "Bootstrap preserves fixed permutation quotas",
+    "Cross-checkout text hash behavior"
+  ],
+  "tests_passed": 13,
+  "tokenizer_check": {
+    "cases_checked": 528,
+    "choice_token_ids": [
+      [
+        362
+      ],
+      [
+        426
+      ],
+      [
+        356
+      ]
+    ],
+    "jinja2": "3.1.6",
+    "max_observed_prompt_tokens": 177,
+    "min_observed_prompt_tokens": 92,
+    "model_revision": "0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+    "model_weights_loaded": false,
+    "scope": "CPU fast-tokenizer and pinned-template rendering only; no Transformers model stack or weights loaded",
+    "single_token_contract": "PASS",
+    "special_tokens": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "pad_token": "<|pad|>",
+      "unk_token": "<|endoftext|>"
+    },
+    "template_sha256": "fe689ffbd6a4e2d0532d7480696b065b10e0e1eff3f9b9fc4bea415761e4bf4a",
+    "tokenizer_json_bytes": 7137177,
+    "tokenizer_json_sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+    "tokenizers": "0.22.1",
+    "within_context_cap": "PASS"
+  },
+  "unique_inference_limits": {
+    "formal": 250,
+    "smoke": 18
+  }
+}

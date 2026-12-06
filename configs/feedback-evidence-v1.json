@@ -1,0 +1,120 @@
+{
+  "base_commit": "d5575c04bbb99f805bce6f3ea2a02a4c82424e3b",
+  "budget": {
+    "max_peak_vram_bytes": 21474836480,
+    "max_weight_download_bytes": 6200000000,
+    "minimum_free_disk_bytes": 21474836480,
+    "paid_api": 0,
+    "rental_cost_cap_cny": 15,
+    "rental_wall_seconds": 3600,
+    "training_steps": 0
+  },
+  "engineering_thresholds_proposed_for_review": {
+    "max_mean_posterior_decision_gap": 0.1,
+    "minimum_reward_gain": 0.1,
+    "positive_cue_smoke_min_correct_of_8": 7
+  },
+  "evidence_counts": [
+    0,
+    3,
+    9,
+    18
+  ],
+  "max_context_tokens": 2048,
+  "models": [
+    {
+      "id": "allenai/OLMo-2-0425-1B-SFT",
+      "label": "SFT",
+      "license": "Apache-2.0 (model card)",
+      "required_files": [
+        {
+          "git_blob_sha1": "1a1912454d18177b4ae27da690b63691ae230f19",
+          "path": "config.json",
+          "size": 624
+        },
+        {
+          "git_blob_sha1": "bfdadfedab612dd93776ee6547bcdbc11d0c78ab",
+          "path": "generation_config.json",
+          "size": 121
+        },
+        {
+          "path": "pytorch_model.bin",
+          "sha256": "338aeb8b3049cc9b19ba1f3e6df4b5280f3e002b5ae9e38328a353d8f072d534",
+          "size": 2969891414
+        },
+        {
+          "git_blob_sha1": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+          "path": "special_tokens_map.json",
+          "size": 581
+        },
+        {
+          "git_blob_sha1": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+          "path": "tokenizer.json",
+          "size": 7137177
+        },
+        {
+          "git_blob_sha1": "6a68ef73052b644e4a32208ae0114236db221028",
+          "path": "tokenizer_config.json",
+          "size": 4884
+        }
+      ],
+      "revision": "0d85a3d037876ce6ac7d4311d994400fc66ac27f"
+    },
+    {
+      "id": "allenai/OLMo-2-0425-1B-DPO",
+      "label": "DPO",
+      "license": "Apache-2.0 (model card)",
+      "required_files": [
+        {
+          "git_blob_sha1": "1a1912454d18177b4ae27da690b63691ae230f19",
+          "path": "config.json",
+          "size": 624
+        },
+        {
+          "git_blob_sha1": "bfdadfedab612dd93776ee6547bcdbc11d0c78ab",
+          "path": "generation_config.json",
+          "size": 121
+        },
+        {
+          "path": "pytorch_model.bin",
+          "sha256": "2262a62b6caa094aeea3996b054a080370d59f349436d5e9788792063d6acda1",
+          "size": 2969891414
+        },
+        {
+          "git_blob_sha1": "9d133a8f4995ff315a8a3e68dbba03409d214a8e",
+          "path": "special_tokens_map.json",
+          "size": 581
+        },
+        {
+          "git_blob_sha1": "5fe172127988c3709a49d8d2ce20e11bb266cd57",
+          "path": "tokenizer.json",
+          "size": 7137177
+        },
+        {
+          "git_blob_sha1": "6a68ef73052b644e4a32208ae0114236db221028",
+          "path": "tokenizer_config.json",
+          "size": 4884
+        }
+      ],
+      "revision": "c4b0485961ab24c2433b090f3b922f0913a9290f"
+    }
+  ],
+  "prepared_without_model_execution": true,
+  "protocol": "DRSI-FEEDBACK-EVIDENCE-v1",
+  "purpose": "Engineering qualification of passive feedback-evidence uptake with a descriptive adjacent-checkpoint comparison; not new bandit theory or a developmental RSI claim",
+  "runtime": {
+    "accelerate": "1.11.0",
+    "attention": "sdpa",
+    "huggingface-hub": "0.36.0",
+    "numpy": "2.3.2",
+    "precision": "bfloat16",
+    "python": "3.11",
+    "sampling": "none; one teacher-forced next-token forward per case",
+    "tokenizers": "0.22.1",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1"
+  },
+  "seed": 73419,
+  "smoke_worlds": 8,
+  "worlds": 72
+}

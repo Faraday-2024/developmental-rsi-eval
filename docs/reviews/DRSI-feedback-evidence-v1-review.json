@@ -1,0 +1,125 @@
+{
+  "actual_new_execution": {
+    "GPU_hours": 0,
+    "SSH_connections": 0,
+    "model_forward_requests": 0,
+    "model_generated_tokens": 0,
+    "paid_inference_api_spending": 0,
+    "training_steps": 0,
+    "upstream_benchmark_executed": false,
+    "weights_downloaded": false
+  },
+  "artifact_sha256_normalized_LF": {
+    "configs/feedback-evidence-v1.json": "e791674aa72af2433b826e92ffe56d0a3d51f9376f3e121fca14742f84f2a73d",
+    "docs/RESEARCH_CHARTER.md": "72bac018b3fbd66a1847127c964c32d6c28b8a86555bc6fbbeae2c4455d5ece2",
+    "docs/proposals/DRSI-feedback-evidence-v1.md": "d9d84bc8eedeb2d200ec70601e93e6e2c2644f46334def9c62c949617d7027ea",
+    "docs/reviews/EXP-001-independent-handoff-2026-12-06.md": "b74b109ad24b2b34f89a8321aabcbeb344f4bb602b3da1cf4f8fc1ea59ea0595",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/cpu_validation.json": "7dbbfb62a21d45647a7e6e4977b658f369b445954ee0d29559e34c880b78f1ba",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json": "732887477847b38072f1284fcda3449f924232e4f8624316524f695d14c84f99",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/source_and_asset_review.json": "fbe348350c4c5da124f317523510061975580175e7402fa092e4affc150529e3",
+    "evidence/DRSI-FEEDBACK-EVIDENCE-v1/tokenizer_check.json": "45bf3d4e93b649f74f05f79a80dff95a5341d855e62a347ffec776cca68779b1",
+    "reports/Developmental-RSI-capability-calibration-2026-12-06.md": "0eeff65dbc389358f15b2f02eb565495dbdddefaf74cb016b146a9a672281b2d",
+    "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
+    "tests/test_feedback_evidence_probe.py": "a21ea1d4415c5a4f9f4c8527f78bf4e629180ff8454b047e66041912939b46c3"
+  },
+  "base_commit": "d5575c04bbb99f805bce6f3ea2a02a4c82424e3b",
+  "budget_requested_not_allocated": {
+    "generated_output_tokens": 0,
+    "max_input_tokens": 1097728,
+    "max_model_forward_requests": 536,
+    "max_peak_vram_bytes": 21474836480,
+    "max_weight_download_bytes": 6200000000,
+    "minimum_free_disk_bytes": 21474836480,
+    "paid_api": 0,
+    "rental_cost_cap_cny": 15,
+    "rental_wall_seconds": 3600,
+    "training_steps": 0
+  },
+  "date": "2026-12-06",
+  "decision": "PASS_FOR_RESEARCHER_REVIEW",
+  "execution_approval": "NOT_CREATED; researcher explicitly requested review before next experiment",
+  "independent_scoring": "PENDING; user volunteered, annotations remain UNREVIEWED",
+  "not_established": [
+    "Actual checkpoint GPU behavior/compatibility until approved smoke",
+    "General bottleneck status across the capability space",
+    "Formal power guarantee for small effects",
+    "Independent EXP-001 label validity",
+    "Scientific novelty, causal cognitive dependence, longitudinal growth or RSI"
+  ],
+  "purpose": "Engineering applicability qualification, not publication novelty clearance or developmental RSI confirmation",
+  "real_execution_requirements": "Exact explicit researcher approval and matching Linux runtime/GPU/snapshots/lease rate; all smoke costs share the one-hour/CNY15 ceiling. No old approval or unused cap transferred.",
+  "resolved_findings": [
+    {
+      "finding": "Engineering usefulness had been conflated with scientific novelty",
+      "id": "FE1",
+      "resolution": "Two-track charter; selected probe has a specific tool/interface decision, with no generic novelty or mandatory metacognition claim"
+    },
+    {
+      "finding": "Sequential LLF exploration and this passive input probe have different estimands",
+      "id": "FE2",
+      "resolution": "Limits explicitly exclude exploration, persistent retention, transfer, learned regulation and RSI"
+    },
+    {
+      "finding": "Repeated identical prompts would waste forward passes and inflate apparent model count",
+      "id": "FE3",
+      "resolution": "Deterministic cache per checkpoint/phase; 1056 case records but only 536 possible forwards, explicit cache source IDs/ledger and validation"
+    },
+    {
+      "finding": "Equal arm exposure makes empirical and Bayes actions coincide",
+      "id": "FE4",
+      "resolution": "Count as one substantive reference; task identified as basic evidence extraction/aggregation/use, not complex Bayes reasoning"
+    },
+    {
+      "finding": "Ordinary bootstrap would not preserve the six fixed permutation quotas",
+      "id": "FE5",
+      "resolution": "Resample paired worlds within each of six strata; independent zero-within-stratum-variance test; 72 environment units"
+    },
+    {
+      "finding": "Reusing a Brier-named output would mislabel expected-reward effects",
+      "id": "FE6",
+      "resolution": "Use delta_expected_reward, larger-is-better utility and three predeclared DPO contrasts with familywise intervals"
+    },
+    {
+      "finding": "CPU validation must not masquerade as real model performance",
+      "id": "FE7",
+      "resolution": "TEST_DOUBLE fixture labeled and isolated; formal analyzer requires real origin, complete unique ledger, exact scope, valid cache associations and successful cue smoke"
+    },
+    {
+      "finding": "Pinned model-card BOS prose differs from actual template assets",
+      "id": "FE8",
+      "resolution": "Use actual frozen tokenizer/special-token files unchanged; CPU single-token IDs 362/426/356 and max177 prompt tokens checked; no full model stack claimed"
+    },
+    {
+      "finding": "Different stage, format and cost can otherwise be overinterpreted",
+      "id": "FE9",
+      "resolution": "One lineage/two snapshots, descriptive stage comparison only; raw/count token costs reported, no equal-FLOPs or pure-DPO causal claim"
+    },
+    {
+      "finding": "Independent EXP-001 scoring was missing",
+      "id": "FE10",
+      "resolution": "Researcher volunteered; re-keyed existing material and blank annotation template prepared. Scoring still PENDING, aggregate/hypothesis blinding not claimed"
+    },
+    {
+      "finding": "Approved lease must include setup/loading/failure time, not reset on a new run",
+      "id": "FE11",
+      "resolution": "One-use exact approval, timezone-bound rental start, cumulative parent deadline/process-group kill and parent-death binding; no automatic retry"
+    },
+    {
+      "finding": "Small qualification cannot guarantee power for modest effects",
+      "id": "FE12",
+      "resolution": "Engineering cutoffs marked proposed; uncertain/invalid/negative outcomes have stopping decisions, no automatic sample expansion"
+    }
+  ],
+  "review_id": "DRSI-feedback-evidence-v1-review",
+  "reviewer": "Codex implementer self-review; not independent scoring or independent scientific confirmation",
+  "scope_sha256": "2389af23b0f2b782a921a5890dac0fb36bbdda125726c043ef5a462c26a979a2",
+  "timezone": "Asia/Shanghai",
+  "unresolved_known_critical_findings": [],
+  "validation": {
+    "exact_commit_Linux_CI": "Not yet run at review creation; no CI/model success inferred",
+    "frozen_materials_and_scope": "PASS",
+    "old_formal_and_self_audit_integrity": "PASS",
+    "pinned_template_fast_tokenizer": "PASS_CPU_ONLY",
+    "targeted_CPU_tests": "13 PASS"
+  }
+}

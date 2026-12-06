@@ -1,0 +1,22 @@
+{
+  "by_exposure": {
+    "0": {
+      "bayes_mean_true_expected_reward": 0.5,
+      "empirical_mean_true_expected_reward": 0.5
+    },
+    "18": {
+      "bayes_mean_true_expected_reward": 0.8666666666666658,
+      "empirical_mean_true_expected_reward": 0.8666666666666658
+    },
+    "3": {
+      "bayes_mean_true_expected_reward": 0.755555555555555,
+      "empirical_mean_true_expected_reward": 0.755555555555555
+    },
+    "9": {
+      "bayes_mean_true_expected_reward": 0.8277777777777771,
+      "empirical_mean_true_expected_reward": 0.8277777777777771
+    }
+  },
+  "origin": "ANALYTIC_REFERENCE_NO_MODEL",
+  "uniform_mean_true_expected_reward": 0.5
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "status": "PREPARED_NOT_SCORED",
+  "assigned_reviewer": "Researcher volunteered in the current chat; no annotations completed",
+  "independence": "Independent of implementation, not outside the project; researcher has seen aggregate results. No claim of hypothesis-level blinding or access-control isolation",
+  "cases": 567,
+  "source": "evidence/CPU-AUDIT/exp001-v1/packet.jsonl",
+  "source_sha256_LF": "69a31804a5865610420ef513e2531528a4edf26e0358998fb47d856d68b69884",
+  "reviewer_facing_fields": [
+    "case_id",
+    "dataset",
+    "question",
+    "choices",
+    "answer_raw"
+  ],
+  "original_ids_models_roles_probabilities_old_choices_gold_and_self_audit_hidden": true,
+  "files": {
+    "annotations.jsonl": "be2295ecfc1df35956e7ae3b98ad7ab2f0dbb360934afd870c8f152acb0f29d8",
+    "cases.md": "d632bde9dedd4a2171fa7a234a5ae99b35e47b224a0bdd838dd8248e7445948a",
+    "README.md": "6754c3f3893331149ef22e3cbc5f0cd041b5599cebb8233ca364301d90481289",
+    "review_cases.jsonl": "5be9b9d490e22051031379091903e40eba9733e74877d789f724cca146144006"
+  },
+  "local_delivery_directory": "C:\\Users\\86188\\.codex\\.chatgpt-projects\\g-p-6ad783e527888191b67c83d739d5ae38\\deliverables\\EXP001-independent-review-2026-12-06",
+  "id_map_location": "Held separately from reviewer-facing materials; no automated labels included",
+  "new_model_calls": 0,
+  "field_masking_scope": "Explicit metadata only; unchanged raw answers may contain identity clues. Not an access-control sandbox."
+}

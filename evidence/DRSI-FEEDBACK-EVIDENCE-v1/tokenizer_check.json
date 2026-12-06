@@ -1,0 +1,32 @@
+{
+  "scope": "CPU fast-tokenizer and pinned-template rendering only; no Transformers model stack or weights loaded",
+  "tokenizers": "0.22.1",
+  "jinja2": "3.1.6",
+  "model_revision": "0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+  "choice_token_ids": [
+    [
+      362
+    ],
+    [
+      426
+    ],
+    [
+      356
+    ]
+  ],
+  "special_tokens": {
+    "bos_token": "<|endoftext|>",
+    "eos_token": "<|endoftext|>",
+    "pad_token": "<|pad|>",
+    "unk_token": "<|endoftext|>"
+  },
+  "cases_checked": 528,
+  "max_observed_prompt_tokens": 177,
+  "min_observed_prompt_tokens": 92,
+  "single_token_contract": "PASS",
+  "within_context_cap": "PASS",
+  "template_sha256": "fe689ffbd6a4e2d0532d7480696b065b10e0e1eff3f9b9fc4bea415761e4bf4a",
+  "tokenizer_json_bytes": 7137177,
+  "tokenizer_json_sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+  "model_weights_loaded": false
+}

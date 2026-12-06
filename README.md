@@ -2,6 +2,8 @@
 
 本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
+2026-12-06方向校准：[八维技术能力矩阵、真实进度和三个候选取舍](reports/Developmental-RSI-capability-calibration-2026-12-06.md)已完成。项目覆盖整个学习能力空间，科学线与工程线分别验收，工程复用不要求论文创新性。推荐审核[反馈证据吸收与表示适用性方案](docs/proposals/DRSI-feedback-evidence-v1.md)：公开同源SFT/DPO小模型、精确参照、最多536次去重前向，拟议租赁1小时/15元、训练/API0。CPU材料与接口核查通过不代表真实能力；**尚未运行或批准新模型实验**。EXP-001原始结果和全部旧STOP保留，研究者承担的独立评分材料已备好，结果仍PENDING。
+
 2026-12-06研究收束完成：[简洁研究状态报告](reports/Developmental-RSI-research-status-2026-12-06.md)分别回答已知、未知、已有答案与有价值的剩余问题。EXP-001原评分与规则辅助自审保留分列，独立评分仍PENDING；主比较CPU复算一致，全表精确重建的B1数值差异如实登记。[核验记录](evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[原始文献阅读范围](docs/related_work/cognitive_development_evidence_2026-12-06.json)可核查。重点恢复为任务能力、监控、反馈利用与学习调节的发展关系，不默认扩展改进器。已有结果优先采用；未形成可靠的发展型RSI科学结论。无新增模型调用、训练或平台功能，下一项正式实验由研究者审核决定。以下为历史阶段记录。
 
 2026-12-06准入核查完成：**关闭当前“自更新后经验复评”独立提案（STOP）**，覆盖下文较早的HOLD排期。[资产、判别价值及成本审查](docs/reviews/DRSI-revaluation-admission-v1.md)确认：本次范围内尚未绑定合格的完整状态/经验/旧估值组合，现方案相对已有探索、在线更新和重启方法的新增主张也不足。补造缺失历史将成为另一项未定精度与全成本的实验，因此不进入实现。已纠正失效链接与仓库不存在的混淆，并记录新近邻的实际阅读边界；未断言精确协议已被完成或RSI不可行。[自审](docs/reviews/DRSI-revaluation-admission-v1-review.json)及[静态核算](evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json)已保存。新增模型调用/SSH/GPU/训练/付费推理为0；当前没有获准可运行的新实验，历史资产和总目标保留。以下为各阶段当时记录。
