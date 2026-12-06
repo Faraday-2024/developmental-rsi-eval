@@ -1,0 +1,75 @@
+{
+  "protocol": "DRSI-FEEDBACK-MECHANISM-v1",
+  "origin": "PREPARED_TASKS_NOT_MODEL_RESULTS",
+  "base_design_commit": "77698ee47a900365667dba96d0bef8d06ca87497",
+  "files_sha256": {
+    "RESEARCH_CONSTITUTION.md": "b3e63d40bf9a1f8547227af185fabe770cda5dff935dbd393aba8e66f565faf2",
+    "AGENTS.md": "92e575b2b8bbb2ea72f377261bea263c2bd503d85a5fe00a0d2a7008a077bbb5",
+    "scripts/feedback_mechanism_run.py": "25c15ec78da05b348b8b9f0d05295360d3fea4c265fefcd24fb2dd479923f155",
+    "scripts/check_feedback_mechanism_design.py": "596fa2d3a4264fe7ff247dfd7d6735d71c363352ea0052cfeb3603862c275d97",
+    "src/dev_eval/supervision.py": "68099cc15928fbef1a5abc9ab2aa32667dc57c516cb7a1729cb404736e56b193",
+    "src/dev_eval/common.py": "29c8249b2b95d56ebcb041924705bd4300f3dfedeef5a93b58ae059d20d8f8b2",
+    "src/dev_eval/store.py": "342d594c3dbb123a321de1aa21227323b858a827a348f697708cbf8e87e602b8",
+    "configs/feedback-mechanism-v1.json": "d1d1adaaa7ecf6db97c3a4e9723e6f68b7ed0eda3c05f97b366eaca28eb16c80",
+    "tests/test_feedback_mechanism_run.py": "522cc76463f2c74ba8ec981859f58d6ff4c559fe782bb88a032d38a700a71750",
+    "docs/proposals/DRSI-feedback-mechanism-v1.md": "1be5c55eaf87bdf27ac144f249c98ea00db862f1592d912e87b011e64653335d",
+    "docs/proposals/DRSI-feedback-mechanism-v1-operations.md": "3e7e34df20253f80c3460ae5d9fed2d9920f87cd71efaaed6b927ecb1e45bbe2",
+    "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json": "b6ab3c6bae3d041b321aceffd225781668882320577a4bbbde1dbffcb7dbb485",
+    "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_evidence.json": "f199173bec9abdb5d5f1b8125ae9072e58b3c5382a006b6b66e4fe80601949ea",
+    "evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_sources.json": "c309c4ba11dbaa6aa773459debf2e789a8b2b3cc44e450ec82447f17c20bca59"
+  },
+  "cases_sha256": "cb01e3179f77ff69f1c765a4dadd1e6ad919c546d9cb7d327bf999340e350010",
+  "cases_file": "runtime_cases.jsonl.gz",
+  "unique_prompts_per_checkpoint": 4644,
+  "records_per_checkpoint": {
+    "qualification": 36,
+    "formal": 4608
+  },
+  "max_sample_forwards": 9288,
+  "max_padded_input_tokens": 4755456,
+  "generated_tokens": 0,
+  "training_steps": 0,
+  "execution_order": [
+    [
+      "qualification",
+      "step16000"
+    ],
+    [
+      "qualification",
+      "step143000"
+    ],
+    [
+      "formal",
+      "step143000"
+    ],
+    [
+      "formal",
+      "step16000"
+    ]
+  ],
+  "runtime": {
+    "python_major_minor": "3.11",
+    "OS": "Linux x86_64",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.11.0",
+      "huggingface-hub": "0.36.0",
+      "safetensors": "0.6.2",
+      "numpy": "2.3.2"
+    }
+  },
+  "budget": {
+    "rental_wall_seconds": 7200,
+    "rental_cost_cap_cny": 30,
+    "max_asset_download_bytes": 9000000000,
+    "minimum_free_disk_bytes": 17179869184,
+    "max_allocator_reserved_bytes": 12884901888,
+    "memory_limit_scope": "PyTorch caching allocator only; not a whole-process instantaneous VRAM isolation guarantee",
+    "paid_API": 0,
+    "training_steps": 0,
+    "generated_tokens": 0
+  },
+  "hash_rule": "Repository text: SHA256 with CRLF normalized to LF; gzip: raw bytes"
+}

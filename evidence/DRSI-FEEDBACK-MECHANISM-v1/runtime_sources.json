@@ -1,0 +1,68 @@
+{
+  "task_id": "DRSI-MECHANISM-IMPLEMENT-v1",
+  "protocol": "DRSI-FEEDBACK-MECHANISM-v1",
+  "date": "2026-12-06",
+  "scope": "Implementation review of the unchanged scientific design; no new model experiment, model-stack installation or upstream reproduction.",
+  "research_basis": {
+    "design_commit": "77698ee47a900365667dba96d0bef8d06ca87497",
+    "proposal": "docs/proposals/DRSI-feedback-mechanism-v1.md",
+    "evidence": "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_evidence.json",
+    "reuse": "Adopt the previous targeted primary-literature review, fixed task generator and models; this engineering task does not claim a new scientific result or repeat the literature screening."
+  },
+  "technical_primary_sources": [
+    {
+      "url": "https://huggingface.co/docs/transformers/v4.57.1/en/model_doc/gpt_neox",
+      "version": "4.57.1",
+      "read_depth": "Forward signature, attention-mask and position-id contracts, output-logits and logits_to_keep passages, plus selected pinned implementation.",
+      "use": "Right-padding mask and explicit positions; gather last effective token per row; no generate(), labels, attention or hidden-state outputs."
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/v4.57.1/en/main_classes/model",
+      "version": "4.57.1",
+      "read_depth": "Selected from_pretrained API/loading flags and pinned modeling_utils implementation; not the entire file.",
+      "use": "Offline local safetensors, trust_remote_code=False, explicit BF16/eager, output_loading_info checked before inference."
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.8/generated/torch.cuda.memory.set_per_process_memory_fraction.html",
+      "version": "2.8",
+      "read_depth": "Function behavior, allocation limit and note.",
+      "use": "12GiB limit applies to the PyTorch caching allocator; it is not an instantaneous whole-process VRAM isolation guarantee.",
+      "design_clarification": "Original nominal VRAM cap is explicitly qualified in operations/config/review; future approval must explicitly accept this boundary."
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.8/generated/torch.autograd.grad_mode.inference_mode.html",
+      "version": "2.8",
+      "read_depth": "API behavior and inference/eval distinction.",
+      "use": "Use inference_mode plus model.eval() and requires_grad_(False); no learning or dropout-driven repeated inference."
+    }
+  ],
+  "pinned_source_receipts": [
+    {
+      "name": "transformers_gpt_neox_4_57_1",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.57.1/src/transformers/models/gpt_neox/modeling_gpt_neox.py",
+      "bytes": 34514,
+      "sha256": "df40f550f72f657e88ac443033dce0cf14403197745e49a9468bb9cd41bf2748"
+    },
+    {
+      "name": "transformers_loading_4_57_1",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.57.1/src/transformers/modeling_utils.py",
+      "bytes": 308964,
+      "sha256": "bf1c6b2a43cf7c36fb79f37c981424dd6ae78eb863fcaa5d2a37e76c9828611d"
+    }
+  ],
+  "local_reuse": {
+    "files": [
+      "src/dev_eval/supervision.py",
+      "src/dev_eval/common.py",
+      "src/dev_eval/store.py",
+      "scripts/check_feedback_mechanism_design.py"
+    ],
+    "modification": "NONE",
+    "license_note": "Existing project code reused; Hugging Face source inspected, not copied. Model card Apache-2.0 evidence remains in prior ledger."
+  },
+  "access_limits": [
+    "Initial short inference_mode URL failed; the documented autograd.grad_mode path above was read instead.",
+    "No weights downloaded, models instantiated, GPU/SSH accessed or paid resources used.",
+    "Local WSL is an existing CPU environment, not a new cloud platform. Its Python 3.10 CPU process checks do not certify the target Python 3.11/CUDA runtime."
+  ]
+}

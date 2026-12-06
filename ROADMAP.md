@@ -6,7 +6,7 @@
 
 研究 AI 学习能力的形成、变化、依赖关系及边界，服务 Developmental RSI 长期目标；不预设固定阶梯或元认知优先。
 
-当前阶段：证据收束、测量有效性确认和现有技术适用性选择。阶段目标是把“实际观察”“测量缺陷”“候选解释”和“可执行方案”分开，选择具有明确决策价值的最小工作。GOV-001与DRSI-FEEDBACK-ADMISSION-v1已交付关闭，原被动探针STOP保留。DRSI-MECHANISM-DESIGN-v1已补齐“已有答案→竞争解释→关键对照→结果决策”的[具体设计](docs/proposals/DRSI-feedback-mechanism-v1.md)，关闭等待研究者审阅；本轮只有无模型CPU/分词与来源证据，不新增能力发现。见DEC-MECH-001～002及[当前任务书](CURRENT_TASK.md)。
+当前阶段：证据收束、测量有效性确认和受控评估准备。阶段目标是把“实际观察”“测量缺陷”“候选解释”和“可执行方案”分开，选择具有明确决策价值的最小工作。GOV-001、DRSI-FEEDBACK-ADMISSION-v1及DRSI-MECHANISM-DESIGN-v1已交付关闭，旧STOP保留。研究者随后批准DRSI-MECHANISM-IMPLEMENT-v1；[固定设计](docs/proposals/DRSI-feedback-mechanism-v1.md)的实现、配置、材料、CPU检查与[运行自审](docs/reviews/DRSI-feedback-mechanism-v1-review.json)现已交付，等待研究者审核实际运行。没有新增模型结果或认知发现。见DEC-IMPL-001～002及[当前任务书](CURRENT_TASK.md)。
 
 ## 2. 已证实的记录事实与有限结论
 
@@ -41,7 +41,7 @@
 | 测量有效性与独立裁定缺口 | [原评分缺陷](evidence/EXP-001/full-v4/label-validity-review.json)、独立交接仍待评分 | 防止将格式/提取失败解释为认知能力不足；这是证据瓶颈，不是“元认知是必要条件”的证据 |
 | 候选质量与受限产物/反馈接口 | 开发报告和限定兼容性复审 | 影响后续能力测量的可解释性；不据此无限扩展改进器或平台 |
 | 全表精确重建失败 | [Windows 核验记录](evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[精确 Linux CI 记录](evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json) | Windows 两个 B1 斜率差异最大 1.11×10⁻¹⁶，B0/主比较一致。5c20f73 的 Linux 工程测试 242 通过/1 跳过，但整体 CI 失败于旧冻结基线校验；Linux 差异未量化，原因未定位，不改旧 guard 冒称解决 |
-| 等信息反馈下的阶段差距及其可补偿环节 | [新设计](docs/proposals/DRSI-feedback-mechanism-v1.md)、[解析枚举](evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json)、[原始来源/固定资产](evidence/DRSI-FEEDBACK-MECHANISM-v1/design_evidence.json) | 仍是未测的候选问题，不是已证实的全局瓶颈；CPU/分词通过不证明模型能力，模型runner与正式执行批准尚未建立 |
+| 等信息反馈下的阶段差距及其可补偿环节 | [设计](docs/proposals/DRSI-feedback-mechanism-v1.md)、[固定实现](scripts/feedback_mechanism_run.py)、[CPU检查](evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_checks.json) | 仍是未测的候选问题，不是已证实的全局瓶颈；实现者自审PASS_FOR_RESEARCHER_REVIEW，实际模型/GPU兼容性、实例/价格/停机及执行批准待确认 |
 
 ## 5. 已有研究可直接采用的答案与资源
 
@@ -57,7 +57,7 @@
 | 候选 A；本轮准入STOP，未执行/未批准 | DRSI-FEEDBACK-EVIDENCE-v1：同源 SFT/DPO 检查点的被动反馈证据/表示适用性 | 原可支持局部接口选择，但本轮未绑定该接口的具体后续用途，主要比较也不回答发展问题，故不进入排期；不是工程创新性否决。旧自审仅 PASS_FOR_RESEARCHER_REVIEW；536 前向、1 小时/15 元未分配。[方案](docs/proposals/DRSI-feedback-evidence-v1.md)、[旧自审](docs/reviews/DRSI-feedback-evidence-v1-review.json) |
 | 候选 B；未立项 | 明确学习载体后研究干扰下的知识保持 | 与累积学习有关；先采用 TRACE/LongMemEval，未确定载体/干扰/预算，不建设记忆平台 |
 | 候选 C；未立项 | 新规则的跨任务迁移与少样本适应 | 与学习方法适用范围有关；先排除基础能力地板与格式熟悉，复用已有资源，不自动换题库续跑 |
-| 候选 D；设计交付，未批准/未执行 | DRSI-FEEDBACK-MECHANISM-v1：同一Pythia预训练轨迹上，等逻辑信息的NEG/LABEL/MAP哪种教学支架补偿阶段差距 | 研究外部教育代做哪些计算、依赖是否随训练变化。采用既有ICL/奖励结果，不重证通用反馈有效；两个功能解释有不同预测但不能唯一定位内部机制。384固定episode、两个检查点；9288样本前向/2小时/30元仅提议，runner/环境/正式执行审查未建立。[方案](docs/proposals/DRSI-feedback-mechanism-v1.md) |
+| 候选 D；设计/实现交付，正式实验未批准/未执行 | DRSI-FEEDBACK-MECHANISM-v1：同一Pythia预训练轨迹上，等逻辑信息的NEG/LABEL/MAP哪种教学支架补偿阶段差距 | 研究外部教育代做哪些计算、依赖是否随训练变化；不重证通用反馈有效，不唯一定位内部机制。384固定episode、两个检查点；9288样本/2小时/30元仅提议。配置/材料/版本已绑定，实际GPU/实例/计费/平台停机仍待绑定；12GiB限额明确为PyTorch分配器而非总进程硬隔离，须研究者接受。[运行说明](docs/proposals/DRSI-feedback-mechanism-v1-operations.md)、[自审](docs/reviews/DRSI-feedback-mechanism-v1-review.json) |
 
 A 的旧自审绑定了迁移前章程，继续原样保留。STOP是当前必要性/优先级裁定，不宣称探针无用或该领域问题已全部解决；以后有具体工程用途可另提，不要求论文创新性，也不自动重启。历史绑定迁移见 DEC-GOV-002，证据见[立项核查清单](evidence/DRSI-FEEDBACK-ADMISSION-v1/source_review.json)。D不是A的更名：它增加了阶段×等信息表示交互、明确规则控制与竞争解释，但仍需研究者判断这一有限子问题是否值得投资；未获科学新颖性认证或运行权限。
 
@@ -75,6 +75,6 @@ A 的旧自审绑定了迁移前章程，继续原样保留。STOP是当前必�
 
 ## 8. 进入下一阶段所需证据
 
-研究者先审核候选D的具体问题、控制、阈值、范围和投资价值。若认可设计，后续实现/环境绑定仍须另有具体任务；真实运行前完成精确代码/配置/数据/模型/预算的自审和批准。若选择证据维护，独立评分保留逐题原裁定、分歧和覆盖限制，不重生成EXP-001。
+研究者审核候选D的实现、固定scope与自审，再决定真实运行。实际实例、GPU UUID/名称、费率/计费粒度/起租与平台停机确认须准确绑定，显存测量边界须明确接受；不得用CPU成功替代GPU资格检查。获准的真实运行才可执行72资格查询，通过后执行剩余固定比较；未批准不加载/下载权重。若选择证据维护，独立评分保留逐题原裁定、分歧和覆盖限制，不重生成EXP-001。
 
-新实验不以完成全部候选能力或独立评分作为普遍发育前置；D不依赖EXP-001标签。每项工作的必要性由实际主张和用途决定。当前没有获准可启动的新正式实验或资源预算；本轮设计任务已关闭，仅余Git交付核验，完成后停止，等待研究者审核。
+新实验不以完成全部候选能力或独立评分作为普遍发育前置；D不依赖EXP-001标签。每项工作的必要性由实际主张和用途决定。当前没有获准可启动的新正式实验或资源预算；本轮实现任务已关闭，仅余Git交付核验，完成后停止，等待研究者审核。

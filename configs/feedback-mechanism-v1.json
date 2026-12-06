@@ -1,0 +1,112 @@
+{
+  "protocol": "DRSI-FEEDBACK-MECHANISM-v1",
+  "seed": 73419,
+  "batch_size": 8,
+  "max_context_tokens": 512,
+  "padding_side": "right",
+  "pad_token_id": 0,
+  "add_special_tokens": false,
+  "model_dtype": "bfloat16",
+  "attention_implementation": "eager",
+  "models": {
+    "step16000": {
+      "model_id": "EleutherAI/pythia-1b",
+      "revision": "87fbbd142e6bd4e145490c5ed17e9a57756abb89",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 569,
+          "sha256": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2113710,
+          "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 396,
+          "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 99,
+          "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 4047149576,
+          "sha256": "6cb5bd58f129c614ef1f8d7e4c4fa73b0384e53c56bf1035de2e581bec763166"
+        }
+      ]
+    },
+    "step143000": {
+      "model_id": "EleutherAI/pythia-1b",
+      "revision": "c0fea4b917615c60370c0aeb76877f18fef30ab3",
+      "files": [
+        {
+          "path": "config.json",
+          "size": 569,
+          "sha256": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2113710,
+          "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 396,
+          "sha256": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 99,
+          "sha256": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 4047149576,
+          "sha256": "53edd414f39552e632e37f2b8e8c29baf59e36a7a6cf8d8aafd2e13c22989cd7"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "python_major_minor": "3.11",
+    "OS": "Linux x86_64",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "tokenizers": "0.22.1",
+      "accelerate": "1.11.0",
+      "huggingface-hub": "0.36.0",
+      "safetensors": "0.6.2",
+      "numpy": "2.3.2"
+    }
+  },
+  "budget": {
+    "rental_wall_seconds": 7200,
+    "rental_cost_cap_cny": 30,
+    "max_asset_download_bytes": 9000000000,
+    "minimum_free_disk_bytes": 17179869184,
+    "max_allocator_reserved_bytes": 12884901888,
+    "memory_limit_scope": "PyTorch caching allocator only; not a whole-process instantaneous VRAM isolation guarantee",
+    "paid_API": 0,
+    "training_steps": 0,
+    "generated_tokens": 0
+  },
+  "qualification": {
+    "cue_correct_of_4": 4,
+    "MAP_min_correct_of_32": 28,
+    "both_checkpoints_before_formal": true
+  },
+  "thresholds": {
+    "relevant_effect": 0.1,
+    "small_effect": 0.05,
+    "formal_MAP_min_accuracy": 0.85,
+    "LABEL_accuracy_for_encoding_pattern": 0.75
+  },
+  "no_retry_or_resume": true,
+  "resource_status": "PROPOSED_NOT_ALLOCATED"
+}

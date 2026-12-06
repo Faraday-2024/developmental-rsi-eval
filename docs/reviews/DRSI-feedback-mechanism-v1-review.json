@@ -1,0 +1,98 @@
+{
+  "task_id": "DRSI-MECHANISM-IMPLEMENT-v1",
+  "experiment_candidate": "DRSI-FEEDBACK-MECHANISM-v1",
+  "decision": "PASS_FOR_RESEARCHER_REVIEW",
+  "reviewer_role": "IMPLEMENTER_SELF_REVIEW_NOT_INDEPENDENT",
+  "scope_sha256": "f391fca8a960a36ae684fb2dee3b9749d8848a041ca91f56368c825c8725ffc6",
+  "checks_file": "evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_checks.json",
+  "checks_sha256": "da7a0675ebe126b27b5f3573da5f3bf9f294a245a61e98242dd296e9bea9d479",
+  "scientific_design": "UNCHANGED_FROM_77698ee_WITH_EXPLICIT_OPERATIONAL_RESOURCE_CLARIFICATIONS",
+  "engineering_acceptance": "PASS_FOR_IMPLEMENTATION_AND_CPU_PROTOCOL_CHECKS",
+  "scientific_acceptance": "NO_REAL_MODEL_HYPOTHESIS_TESTED",
+  "execution_state": "AWAITING_RESEARCHER_APPROVAL_AND_EXACT_SITE_PRICE_SHUTDOWN_BINDING",
+  "researcher_execution_approval": "NOT_CREATED",
+  "GPU_runtime_qualification": "NOT_PERFORMED",
+  "source_review": "evidence/DRSI-FEEDBACK-MECHANISM-v1/runtime_sources.json",
+  "findings": [
+    {
+      "id": "R1",
+      "risk": "Scoring padding instead of the last real token.",
+      "resolution": "Explicit mask/positions and per-row effective index; real NumPy counterexample passes on both hosts.",
+      "status": "RESOLVED_WITHIN_CPU_SCOPE"
+    },
+    {
+      "id": "R2",
+      "risk": "Formal evaluation after only one checkpoint qualifies.",
+      "resolution": "Early and late failure injected separately; neither permits formal dispatch.",
+      "status": "RESOLVED_WITHIN_CPU_SCOPE"
+    },
+    {
+      "id": "R3",
+      "risk": "Failed batches or new run_id reset apparent cost.",
+      "resolution": "Fsync reservation before dispatch, no retry/resume, exclusive fixed directory; complete double trace exactly9288 samples/1162 batches.",
+      "status": "RESOLVED_WITHIN_CPU_SCOPE"
+    },
+    {
+      "id": "R4",
+      "risk": "Synthetic, partial, misassociated or inconsistently scored records enter formal analysis.",
+      "resolution": "Exact cases, origin, digests, dispatch/gate chains and re-derived logit choices checked; complete TEST_DOUBLE archive rejected by formal entry.",
+      "status": "RESOLVED_WITHIN_CPU_SCOPE"
+    },
+    {
+      "id": "R5",
+      "risk": "Hang or parent crash leaves computation alive.",
+      "resolution": "Existing supervisor unchanged; real Linux CPU timeout, parent-death and conservative lease checks pass.",
+      "status": "RESOLVED_WITHIN_LINUX_CPU_SCOPE"
+    },
+    {
+      "id": "R6",
+      "risk": "Missing weights silently leave random parameters.",
+      "resolution": "All asset sizes/hashes pinned, loading info strictly checked and postload BF16/CUDA parameters required. Real checkpoint load untested.",
+      "status": "STATIC_AND_PURE_GUARD_CHECKED"
+    },
+    {
+      "id": "R7",
+      "risk": "Platform compression breaks material binding.",
+      "resolution": "Neutral gzip OS header, fixed mtime; both hosts reproduce bytes and old prompt manifests.",
+      "status": "RESOLVED_WITHIN_CPU_SCOPE"
+    },
+    {
+      "id": "R8",
+      "risk": "Program timeout mistaken for stopping provider billing.",
+      "resolution": "Bind actual fees/rounding/lease and owner-confirmed provider shutdown before caps. External shutdown not independently verified.",
+      "status": "EXPLICIT_EXTERNAL_RUN_PREREQUISITE"
+    },
+    {
+      "id": "R9",
+      "risk": "12GiB mistaken for total instantaneous GPU-process isolation.",
+      "resolution": "Precisely specify allocator cap/peak; approval must accept this boundary. Original nominal total-process peak not demonstrated.",
+      "status": "RESOURCE_CLARIFICATION_REQUIRES_RESEARCHER_ACCEPTANCE"
+    },
+    {
+      "id": "R10",
+      "risk": "CPU checks mistaken for model evidence.",
+      "resolution": "TEST_DOUBLE origin retained; real GPU/model qualification and cognitive hypotheses untested.",
+      "status": "CLAIM_LIMIT_ENFORCED"
+    }
+  ],
+  "proposed_not_allocated": {
+    "max_sample_forwards": 9288,
+    "max_batch_forwards": 1162,
+    "max_padded_input_tokens": 4755456,
+    "max_rental_seconds": 7200,
+    "max_cost_CNY": 30,
+    "max_all_asset_download_bytes": 9000000000,
+    "allocator_reserved_limit_bytes": 12884901888,
+    "generation": 0,
+    "training": 0
+  },
+  "must_bind_before_real_run": [
+    "Exact scope/review approval by researcher",
+    "Actual hostname, single RTX4090 UUID/name and target dependency runtime",
+    "Actual price, fixed charge, billing quantum, lease start and provider auto-stop confirmation",
+    "Explicit allocator-only memory-limit acceptance"
+  ],
+  "protected_state": "Original EXP001 outputs/label defects/self-audit/independent-review PENDING, 249-call development, old probes/STOPs and failed legacy CI retained.",
+  "actual_model_calls_this_task": 0,
+  "automatic_next_experiment": false
+}

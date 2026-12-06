@@ -1,0 +1,327 @@
+{
+  "task_id": "DRSI-MECHANISM-IMPLEMENT-v1",
+  "protocol": "DRSI-FEEDBACK-MECHANISM-v1",
+  "origin": "CPU_TEST_DOUBLE_AND_STATIC_REVIEW_ONLY",
+  "scope_sha256": "f391fca8a960a36ae684fb2dee3b9749d8848a041ca91f56368c825c8725ffc6",
+  "recorded_at": "2026-12-06T16:23:05+08:00",
+  "final_platform_reports": [
+    {
+      "platform": "windows",
+      "environment": "Windows / Python 3.11.6 / existing CPU venv / NumPy 2.3.2",
+      "scope_sha256": "f391fca8a960a36ae684fb2dee3b9749d8848a041ca91f56368c825c8725ffc6",
+      "test_script_LF_SHA256": "522cc76463f2c74ba8ec981859f58d6ff4c559fe782bb88a032d38a700a71750",
+      "runner_LF_SHA256": "25c15ec78da05b348b8b9f0d05295360d3fea4c265fefcd24fb2dd479923f155",
+      "exit_code": 0,
+      "tests_run": 24,
+      "seconds": 37.138,
+      "skipped": 3,
+      "status": "PASS",
+      "actual_model_calls": 0,
+      "GPU_or_SSH": 0,
+      "model_weight_download_bytes": 0,
+      "real_approved_true_documents_created": 0,
+      "raw_subprocess_output_sha256": "e3b5369201afe87d9be36679135e7f0ee05c847c20b3a3d3ad30ae140eb81e57",
+      "human_readable_log_sha256": "e3b5369201afe87d9be36679135e7f0ee05c847c20b3a3d3ad30ae140eb81e57",
+      "per_test_status": [
+        [
+          "test_actual_array_gather_uses_last_real_position_instead_of_padding (__main__.ContractTests.test_actual_array_gather_uses_last_real_position_instead_of_padding)",
+          "ok\r"
+        ],
+        [
+          "test_asset_validation_checks_bytes_not_only_filename_or_length (__main__.ContractTests.test_asset_validation_checks_bytes_not_only_filename_or_length)",
+          "ok\r"
+        ],
+        [
+          "test_billing_rounding_fees_and_provider_stop_are_inside_caps (__main__.ContractTests.test_billing_rounding_fees_and_provider_stop_are_inside_caps)",
+          "ok\r"
+        ],
+        [
+          "test_checkpoint_load_does_not_accept_random_missing_or_unknown_weights (__main__.ContractTests.test_checkpoint_load_does_not_accept_random_missing_or_unknown_weights)",
+          "ok\r"
+        ],
+        [
+          "test_claimed_study_cannot_regenerate_scope_to_reset_it (__main__.ContractTests.test_claimed_study_cannot_regenerate_scope_to_reset_it)",
+          "ok\r"
+        ],
+        [
+          "test_exact_scope_and_review_approval_binding_pure_fixture (__main__.ContractTests.test_exact_scope_and_review_approval_binding_pure_fixture)",
+          "ok\r"
+        ],
+        [
+          "test_frozen_materials_match_previous_design_exactly (__main__.ContractTests.test_frozen_materials_match_previous_design_exactly)",
+          "ok\r"
+        ],
+        [
+          "test_future_expired_or_nonfinite_rental_input_rejected (__main__.ContractTests.test_future_expired_or_nonfinite_rental_input_rejected)",
+          "ok\r"
+        ],
+        [
+          "test_rejects_before_backend_or_network_without_approval (__main__.ContractTests.test_rejects_before_backend_or_network_without_approval)",
+          "ok\r"
+        ],
+        [
+          "test_right_padding_masks_and_empty_or_overlong_rejection (__main__.ContractTests.test_right_padding_masks_and_empty_or_overlong_rejection)",
+          "ok\r"
+        ],
+        [
+          "test_tie_rule_underflow_and_invalid_logits (__main__.ContractTests.test_tie_rule_underflow_and_invalid_logits)",
+          "ok\r"
+        ],
+        [
+          "test_budget_and_origin_mismatch_stop_before_backend_call (__main__.EngineTests.test_budget_and_origin_mismatch_stop_before_backend_call)",
+          "ok\r"
+        ],
+        [
+          "test_complete_test_double_chain_counts_no_hidden_reuse_or_extra_calls (__main__.EngineTests.test_complete_test_double_chain_counts_no_hidden_reuse_or_extra_calls)",
+          "ok\r"
+        ],
+        [
+          "test_either_checkpoint_failing_gate_prevents_all_formal_dispatch (__main__.EngineTests.test_either_checkpoint_failing_gate_prevents_all_formal_dispatch)",
+          "ok\r"
+        ],
+        [
+          "test_failed_batch_is_reserved_once_with_no_retry (__main__.EngineTests.test_failed_batch_is_reserved_once_with_no_retry)",
+          "ok\r"
+        ],
+        [
+          "test_formal_analyzer_rejects_complete_test_double_archive (__main__.EngineTests.test_formal_analyzer_rejects_complete_test_double_archive)",
+          "ok\r"
+        ],
+        [
+          "test_known_functional_pattern_and_breakdowns_recover_exactly (__main__.EngineTests.test_known_functional_pattern_and_breakdowns_recover_exactly)",
+          "ok\r"
+        ],
+        [
+          "test_missing_duplicate_wrong_prompt_and_selected_label_are_rejected (__main__.EngineTests.test_missing_duplicate_wrong_prompt_and_selected_label_are_rejected)",
+          "ok\r"
+        ],
+        [
+          "test_opposite_lexical_block_trends_reject_a_pure_aggregate_story (__main__.EngineTests.test_opposite_lexical_block_trends_reject_a_pure_aggregate_story)",
+          "ok\r"
+        ],
+        [
+          "test_sample_budget_cannot_overrun_by_batch (__main__.EngineTests.test_sample_budget_cannot_overrun_by_batch)",
+          "ok\r"
+        ],
+        [
+          "test_unfinished_or_missing_dispatch_completion_cannot_be_analyzed (__main__.EngineTests.test_unfinished_or_missing_dispatch_completion_cannot_be_analyzed)",
+          "ok\r"
+        ],
+        [
+          "test_normal_cpu_child_and_conservative_budget_on_crash (__main__.LinuxSupervisorTests.test_normal_cpu_child_and_conservative_budget_on_crash)",
+          "skipped 'Actual process supervision requires Linux'\r"
+        ],
+        [
+          "test_supervisor_death_kills_actual_cpu_runner_without_refunding (__main__.LinuxSupervisorTests.test_supervisor_death_kills_actual_cpu_runner_without_refunding)",
+          "skipped 'Actual process supervision requires Linux'\r"
+        ],
+        [
+          "test_timeout_kills_actual_cpu_runner (__main__.LinuxSupervisorTests.test_timeout_kills_actual_cpu_runner)",
+          "skipped 'Actual process supervision requires Linux'\r"
+        ]
+      ],
+      "not_a_pretrained_model_or_CUDA_end_to_end_test": true,
+      "exact_console_text_archive": "windows_cpu_final_exact_text.log"
+    },
+    {
+      "platform": "linux",
+      "environment": "Existing local Ubuntu-22.04 WSL / Python 3.10.12 / CPU only",
+      "scope_sha256": "f391fca8a960a36ae684fb2dee3b9749d8848a041ca91f56368c825c8725ffc6",
+      "test_script_LF_SHA256": "522cc76463f2c74ba8ec981859f58d6ff4c559fe782bb88a032d38a700a71750",
+      "runner_LF_SHA256": "25c15ec78da05b348b8b9f0d05295360d3fea4c265fefcd24fb2dd479923f155",
+      "exit_code": 0,
+      "tests_run": 24,
+      "seconds": 56.159,
+      "skipped": 0,
+      "status": "PASS",
+      "actual_model_calls": 0,
+      "GPU_or_SSH": 0,
+      "model_weight_download_bytes": 0,
+      "real_approved_true_documents_created": 0,
+      "raw_subprocess_output_sha256": "dee89d6306215e03004fdc977735c83e8be235e61b14ab083cefdd7ae73d4309",
+      "human_readable_log_sha256": "e83672f52a5ca2ab0287e85ac895a958db6fc7edf5ddfa9baafea962ccf26007",
+      "per_test_status": [
+        [
+          "test_actual_array_gather_uses_last_real_position_instead_of_padding (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_asset_validation_checks_bytes_not_only_filename_or_length (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_billing_rounding_fees_and_provider_stop_are_inside_caps (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_checkpoint_load_does_not_accept_random_missing_or_unknown_weights (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_claimed_study_cannot_regenerate_scope_to_reset_it (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_exact_scope_and_review_approval_binding_pure_fixture (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_frozen_materials_match_previous_design_exactly (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_future_expired_or_nonfinite_rental_input_rejected (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_rejects_before_backend_or_network_without_approval (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_right_padding_masks_and_empty_or_overlong_rejection (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_tie_rule_underflow_and_invalid_logits (__main__.ContractTests)",
+          "ok"
+        ],
+        [
+          "test_budget_and_origin_mismatch_stop_before_backend_call (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_complete_test_double_chain_counts_no_hidden_reuse_or_extra_calls (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_either_checkpoint_failing_gate_prevents_all_formal_dispatch (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_failed_batch_is_reserved_once_with_no_retry (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_formal_analyzer_rejects_complete_test_double_archive (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_known_functional_pattern_and_breakdowns_recover_exactly (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_missing_duplicate_wrong_prompt_and_selected_label_are_rejected (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_opposite_lexical_block_trends_reject_a_pure_aggregate_story (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_sample_budget_cannot_overrun_by_batch (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_unfinished_or_missing_dispatch_completion_cannot_be_analyzed (__main__.EngineTests)",
+          "ok"
+        ],
+        [
+          "test_normal_cpu_child_and_conservative_budget_on_crash (__main__.LinuxSupervisorTests)",
+          "ok"
+        ],
+        [
+          "test_supervisor_death_kills_actual_cpu_runner_without_refunding (__main__.LinuxSupervisorTests)",
+          "ok"
+        ],
+        [
+          "test_timeout_kills_actual_cpu_runner (__main__.LinuxSupervisorTests)",
+          "ok"
+        ]
+      ],
+      "not_a_pretrained_model_or_CUDA_end_to_end_test": true,
+      "exact_console_text_archive": "linux_cpu_final_exact_text.log"
+    }
+  ],
+  "checked_engine_scenario": {
+    "origin": "TEST_DOUBLE",
+    "sample_dispatches": 9288,
+    "batch_dispatches": 1162,
+    "padded_input_tokens": 4755456,
+    "pretrained_model_calls": 0,
+    "loads_are_stubs": 3,
+    "known_synthetic_pattern_I": 0.75,
+    "known_synthetic_pattern_J": 0.0,
+    "not_empirical_model_findings": true
+  },
+  "failure_results_retained": [
+    {
+      "stage": "First Linux CPU check",
+      "tests_run": 21,
+      "failures": 1,
+      "reason": "gzip.compress(mtime=0) had a platform-dependent OS header byte; decompressed prompts/targets were unchanged.",
+      "original_local_log_file_sha256": "3b09f17867243f9e56e119289e69ca4bf12ca81ff7e03b0b4458382f0c5b002a",
+      "resolution": "gzip.GzipFile with empty filename and mtime=0; both hosts reproduce the frozen bytes.",
+      "scientific_conditions_changed": false
+    },
+    {
+      "stage": "Static self-review",
+      "reason": "Unexpected-weight whitelist used unescaped dots.",
+      "resolution": "Exact legacy-buffer key regex plus missing/unknown-key counterexamples; passes both CPU hosts.",
+      "scientific_conditions_changed": false
+    },
+    {
+      "stage": "Fault coverage",
+      "reason": "Need both early and late qualification failure coverage.",
+      "resolution": "Either failure forbids all formal dispatch; consumed samples retained as36 or72.",
+      "scientific_conditions_changed": false
+    },
+    {
+      "stage": "Evidence archival",
+      "reason": "Windows text writing translated line endings in saved console logs.",
+      "resolution": "Preserved original logs; exact captured text recovered into separate verified byte archives matching recorded hashes. No test re-run or result change needed.",
+      "scientific_conditions_changed": false
+    }
+  ],
+  "integrity": {
+    "baseline_commit": "77698ee47a900365667dba96d0bef8d06ca87497",
+    "protected_LF_SHA256": {
+      "RESEARCH_CONSTITUTION.md": "b3e63d40bf9a1f8547227af185fabe770cda5dff935dbd393aba8e66f565faf2",
+      "AGENTS.md": "92e575b2b8bbb2ea72f377261bea263c2bd503d85a5fe00a0d2a7008a077bbb5",
+      "scripts/check_feedback_mechanism_design.py": "596fa2d3a4264fe7ff247dfd7d6735d71c363352ea0052cfeb3603862c275d97",
+      "docs/proposals/DRSI-feedback-mechanism-v1.md": "1be5c55eaf87bdf27ac144f249c98ea00db862f1592d912e87b011e64653335d",
+      "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_check.json": "b6ab3c6bae3d041b321aceffd225781668882320577a4bbbde1dbffcb7dbb485",
+      "evidence/DRSI-FEEDBACK-MECHANISM-v1/design_evidence.json": "f199173bec9abdb5d5f1b8125ae9072e58b3c5382a006b6b66e4fe80601949ea",
+      "EXPERIMENTS.md": "8276cc45d574ae5cfb4d296cacf098ec4420cb449fa62d1ee5971c1c306144f3",
+      "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
+      "configs/feedback-evidence-v1.json": "e791674aa72af2433b826e92ffe56d0a3d51f9376f3e121fca14742f84f2a73d",
+      "docs/reviews/DRSI-feedback-evidence-v1-review.json": "f5395837b7b64596b6744272e60eea1eec3fed8ab3b78811a41e4bea2ed5fb74",
+      "evidence/EXP-001/full-v4/summary.json": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03",
+      "evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json": "732887477847b38072f1284fcda3449f924232e4f8624316524f695d14c84f99"
+    },
+    "original_research_files_unchanged": true,
+    "original_model_evidence_not_overwritten": true,
+    "EXP001_independent_review": "PENDING_UNCHANGED",
+    "historical_CI": "UNCHANGED_NOT_RERUN_OR_RECLASSIFIED"
+  },
+  "actual_this_task": {
+    "pretrained_model_calls": 0,
+    "GPU_calls": 0,
+    "SSH_connections": 0,
+    "weight_download_bytes": 0,
+    "training_steps": 0,
+    "new_paid_resources": 0,
+    "real_approved_true_files_created": 0,
+    "new_dependency_installation": false,
+    "technical_source_file_download_bytes": 343478,
+    "CPU_environments": "Existing Windows venv and local Ubuntu WSL only",
+    "real_run_directory_exists": false,
+    "real_weight_cache_exists": false
+  },
+  "limits": [
+    "No pretrained model was instantiated; no real PyTorch/CUDA language-model forward was tested.",
+    "Local Linux tests use Python3.10.12; target real runtime is Python3.11 and pinned CUDA packages.",
+    "NumPy array checks validate gathering logic, not the real GPU backend.",
+    "Provider shutdown is an external attestation; allocator limit is not whole-process VRAM isolation.",
+    "No new empirical cognitive or developmental RSI conclusion."
+  ]
+}
