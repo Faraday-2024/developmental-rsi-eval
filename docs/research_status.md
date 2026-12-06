@@ -1,55 +1,7 @@
-# Developmental RSI 研究状态
+# 研究状态兼容入口
 
-2026-12-06最新方向校准：[能力矩阵、三个候选及取舍](../reports/Developmental-RSI-capability-calibration-2026-12-06.md)从基础任务、监控、错误归因、反馈、调节、保持、迁移、效率整体评估；科学与工程采用不同验收，可靠组件可直接复用。当前建议提交[反馈证据适用性验证](proposals/DRSI-feedback-evidence-v1.md)，不是将元认知或改进器定为必经路线。两公开相邻阶段、72环境、精确参照和专用脚本/冻结材料已CPU核查；真实模型栈尚未运行，最大536次前向、1小时/15元仅为待审核上限。原4800/249分账与失败不变；研究者已愿意独立评分，重新编号的567例材料待裁定，不计为独立确认。无本轮新增模型/SSH/GPU/训练/付费推理，无执行批准；以下保留历史阶段记录。
+现行研究状态统一见[ROADMAP.md](../ROADMAP.md)，当前执行范围仅见[CURRENT_TASK.md](../CURRENT_TASK.md)；本页不保留另一份“当前排期”。
 
-2026-12-06研究者要求研究收束，已完成[四问状态报告](../reports/Developmental-RSI-research-status-2026-12-06.md)。EXP-001原始评分、567例规则辅助自审与尚未完成的独立评分严格分列；原包完整性、原主比较及既有条件敏感性已CPU核验，Windows全表精确重建的两个B1斜率差异保留为失败，不覆盖旧结果。[证据及命令](../evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[原始文献与实际阅读边界](related_work/cognitive_development_evidence_2026-12-06.json)已登记。成熟研究已有纵向、干预和同源训练阶段比较；一般能力同步/反馈有效性不重新立项。剩余关注同一学习轨迹中监控对反馈利用与调节的独立作用及保持，尚未确认创新性或形成正式实验。当前没有可靠的发展型RSI结论，无新增调用、训练、平台或真实预算；原STOP全部保持，下一实验由研究者审核。下文为历史记录。
+既有[EXP-001 原报告](../reports/EXP-001.md)、[规则辅助自审](../reports/EXP001-CPU-AUDIT-v1.md)、[独立评分交接状态](../evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json)和[能力矩阵](../reports/Developmental-RSI-capability-calibration-2026-12-06.md)原样保留。独立评分仍 PENDING，没有可靠的发展型 RSI 科学结论。
 
-2026-12-06最新准入决定：**STOP当前经验复评独立提案**。上轮仅分配的一次静态资产/决策价值核查已完成，HOLD关闭。现有资产未确认形成合格的同源改进器前后状态、固定经验、旧估值/访问历史与独立目标；现方案也尚未提出区别于已有探索、持续更新及重启的实质新增方法或机制预测。[决定与范围](reviews/DRSI-revaluation-admission-v1.md)、[自审](reviews/DRSI-revaluation-admission-v1-review.json)、[资产及条件性算术](../evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json)已归档。没有证明全网无资产、协议完全重复或成本不可承受；不延长为补历史、搭执行器或等卡项目。新增实验调用/SSH/GPU/训练/付费推理及真实分配均为0。当前真实实验队列为空；旧249/4800、待独立评分确认和各项STOP保持。以下保留各阶段历史判断，不构成新的运行授权。
-
-2026-12-06新增方向筛选完成：淘汰一般使用率诊断、诊断后直接修补及普通经验价值漂移；仅将[自更新后的额外复评是否划算](proposals/developmental_rsi_revaluation_candidate_2026-12-06.md)保留为HOLD决策问题，未确认创新性或运行准备。已核查原始近邻及MemRL固定源码，保留正常探索/持续更新，不能通过弱化参照制造损失。[自审](reviews/DRSI-revaluation-candidate-v1-review.json)仍为真实REVISE：完整改进器前后状态、经验与旧评分、独立目标、精度和全成本未绑定；下一步仅一次静态资产/具体决策的GO/STOP核查，不扩平台。真实实验队列仍为空，本轮新增模型/SSH/GPU/训练/付费推理为0，旧STOP和历史证据保留。
-
-2026-12-06选择信号候选筛选完成，**STOP当前独立立项**。已核对STOP、HGM、Waiting for Gödel和AIDE²的具体元效用、后代潜力、编辑优势选择及共同起点外层比较；官方源码仅静态阅读。简单改变选择目标或提高一层递归测量尚不足以形成新增预测，但也未证明所有精确二阶选择对照均已完成。[问题卡及成本边界](proposals/developmental_rsi_selection_signal_screen_2026-12-06.md)、[原始来源记录](related_work/selection_signal_sources_2026-12-06.json)、[自审](reviews/DRSI-selection-signal-screen-v1-review.json)已保存。本轮不写执行器、不占GPU、不连接SSH，新增实验推理及真实预算均为0；旧实验与此前STOP决定继续保留。缺少有价值的新增机制假设是当前研究准入问题，不以修接口或拿到卡解决。
-
-2026-12-06最终科学准入：**STOP当前独立前瞻谱系匹配主实验**。已逐项核对近邻、用固定规则反例说明主终点的解释边界、推导最小配对设计和完整请求/token成本，并区分假设精度与实测数据。[决定及理由](reviews/DRSI-prospective-admission-v1.md)、[机器可读复审](reviews/DRSI-prospective-admission-v1-review.json)和[离线核算](../evidence/DRSI-PROSPECTIVE-ADMISSION-v1/design_audit.json)已保存。不宣称其参数不可测、完全重复或RSI一般失败；当前投资价值不足，因此不保持为等卡/等接口的REVISE排期。新真实预算/调用/SSH/训练/GPU为0。已有资产与总目标保留，不自动改名续做。以下段落记载各阶段当时的判断。
-
-2026-12-06更新：[一次共同反馈/派发上限修订](protocol_rsi_reuse_compat_v1.md)已完成，6组最终TEST_DOUBLE投影场景和16项新单测通过；没有改动归档策略或历史结果。它排除了当前接口下的反馈目录误读和格式重试漏计风险，不能证明真实改进能力。当前与历史共同视图已补齐，初始有信息缺口的临时报告单独排除保留。阶段关闭，后续兼容修订和平台扩张不继续分配；下一项必须是具体主比较的科学GO/STOP与总成本决定。真实实验仍REVISE；本轮新增模型、SSH、GPU、训练和API支出均为0。以下保留前一阶段记录。
-
-更新：2026-12-05。当前总体问题与进入标准见[研究章程](RESEARCH_CHARTER.md)，本轮[相关工作综合](related_work/developmental_rsi_synthesis_2026-12-05.md)和[逐步实验审查](reviews/developmental_rsi_experiment_audit_2026-12-05.md)分别回答研究者的两项要求。
-
-## 当前证据与处置
-
-最新有界实现已完成[源码复建及外部接口核验](protocol_rsi_source_reuse_v1.md)：13份固定小材料、两份归档元程序及帮助文件、知情参考策略、官方公开基线的合成编辑/反馈/结束和超时负控制，9项新单测通过。其直接收益是提供可复建的已有材料、发现信息/调用上限差异并避免把退出码当有效产物。真实模型调用和基准成绩均为0；有两次成功的只读SSH登录，现有实例无可见GPU。当前[自审](reviews/DRSI-source-reuse-v1-review.json)仅工程准备通过；科学贡献、完整依赖、共享反馈和统一实际预算尚未绑定。下一项只做一次有界的无模型兼容性修订，不追加档案搜索或演化预算。下述旧记录中的“SSH0”指其各自历史阶段。
-
-研究者最新澄清：Developmental RSI主线保持，目标是经得起外部检验而非只优化RSI Bench；其他或混合基准可用。已完成[验证策略修订](proposals/developmental_rsi_validation_strategy_2026-12-05.md)及[自审](reviews/DRSI-validation-strategy-v1-review.json)，只读核查三个候选基准和8份Scale资源声明。下一步按具体主张选择一套主评测与最小必要对照，先绑定真实任务/模型/执行接口和全成本；不直接开跑旧372调用方案。旧代码、配置、协议、自审与证据保持原样，以下表格记载历史完成情况。
-
-| 分支 | 已完成 | 科学边界与下一步 |
-|---|---|---|
-| EXP-001静态自身正确性预测 | 1600份固定答案、4800调用；冻结汇总和CPU自审 | 标签有效性待独立确认；作为基线，不能推出发展或RSI |
-| RSI v1/v1b | 148次有界调用，接口/封存验证 | 干预退化，不能定位生成/选择效应 |
-| RSI v2/v2b | 101调用，开发反馈、异常分类、候选/选择诊断 | 六题开发、单次候选、任务特化与产物接口限制；不是编辑优势/继承证据 |
-| CPU产物反事实 | 36条开发输出、四条示例移除、函数AST不变 | c2主指标追平原目标，次指标顺序改变；仅诊断，不替换旧标签 |
-| 本轮综合审查 | 55项来源目录、15项关键来源复核、每步目的审查 | 新增模型调用0、SSH0、训练0；正式研究REVISE |
-| N1近邻排重与立项复审 | 核对五项近邻具体比较及三仓库固定版本；TRACE原文未获核实，排除于决定依据 | 原候选STOP；无执行协议、新预算或真实运行，当前队列为空 |
-| 核心问题卡与汇报说明 | 八项论文条件对照、来源×目标预测、交叉识别与手算示例、师兄汇报稿 | 问题卡完成；新颖性/实现/预算待落实，真实实验准入REVISE；新增调用0 |
-| 前瞻谱系比较原型 | 有限JSON控制图、自身流程提出元候选、先冻结再构造、九格封存、372次假派发复算 | CPU原型通过；REAL入口关闭；真实数据与模型/监督绑定未完成，拟议372调用/7200秒尚未获批 |
-| 已有源码复用与外部接口核验 | 精确复建两份元程序源码，固定外部开发基线，2种离线控制和9项单测通过 | 两个版本未证明更强，未复现完整运行；真实实验REVISE，新增模型0，服务器只读登录2次 |
-
-RSI开发分支累计仍249调用、22768输出token、466.346535秒；EXP-001正式4800调用另账，历史smoke也另计。没有后台实验。
-
-## 研究推进决定
-
-旧七项的泛化能力排行榜与通用工程修补不继续扩展。生成—选择交叉保留为诊断工具，不代表项目全部目标。
-
-此前落实的[最小CPU实现](../src/rsi_lineage/engine.py)和[拟议预算](protocol_rsi_lineage_pilot_v1.md)保留为工程资产，不再默认是下一步真实实验。补查的cross-play与MGM说明一般来源失配与跨谱系迁移已有解释；前瞻条件预测仍是待论证的候选。跨谱系适用性不是所有递归改进的必要条件，不能将它当作RSI成败判据。旧[实现自审](reviews/DRSI-lineage-pilot-v1-review.json)区分CPU通过与真实运行REVISE；当前仍无获准的新模型运行。
-
-机制问题的一个候选是[核心问题卡](proposals/developmental_rsi_core_question_2026-12-05.md)：改进器来源与目标谱系匹配是否限制编辑收益的可复用性。已有竞争预测及最小识别要求，但不是已确认新颖的机制或可执行实验；必须和外部检验及投入价值一起筛选，不因已有CPU实现保留排期。背景见[条件对照](related_work/developmental_rsi_conditions_2026-12-05.md)，给师兄的[汇报说明](briefings/developmental_rsi_progress_for_senior_2026-12-05.md)区分已有工程资产、待独立确认评分与当前设计。
-
-原候选N1“获得/继承的诊断策略是否提高新目标上的后续改进能力”已完成排重，决定**STOP**。已有工作覆盖其主要链条；尚未单独归因诊断模块，不等于本方案已找到值得新做的问题。三臂回退方案还存在重复条件或缺少交互识别的问题。见[最近邻实验/实现核查](related_work/n1_neighbour_experiment_audit_2026-12-05.md)和[准入复审](reviews/N1-admission-review-2026-12-05.json)。没有冻结执行协议或追加预算，不以改名保留排期；Developmental RSI总目标继续保留。
-
-后续步骤必须说明主目标关系、已有答案、竞争预测、步骤必要性、学习载体、独立评价、统计成本及停止规则。有效负结果允许完成研究，不强求分数提高或选择改变。保持收益、再次提高改进能力和长期递归增益分别报告。
-
-## 历史EXP-001判据与复现
-
-原v4主结果是GSM独立测试M1-B0与M2-B0的配对Brier差，保留原主要比较、区间及评分；B1为弱题长代理，B2校准只用开发集。详见[原协议](protocol_exp001_v4.md)、[正式报告](../reports/EXP-001.md)和[CPU自审](../reports/EXP001-CPU-AUDIT-v1.md)。独立确认按研究者此前安排待后续，不由更多实现者自审替代。
-
-脚本的复算/哈希PASS证明工程一致性，不验证所有任务真值、不授予新实验权限，也不构成内省、发展或RSI证明。真实权重、私有答案和实际批准文件不随Git上传；来源版本及许可继续以历史来源审计为准。
+迁移前全文见[801ba8c 固定历史](https://github.com/Faraday-2024/developmental-rsi-eval/blob/801ba8cfa8aaa4cf00ec60ec7efc4e12a9274c05/docs/research_status.md)；旧提案、旧“下一步”与旧批准不构成当前授权。迁移依据见[DEC-GOV-002](../DECISION_LOG.md)。

@@ -1,0 +1,79 @@
+# Developmental RSI 科研路线图
+
+更新：2026-12-06（Asia/Shanghai）。目标来源仅为[科研宪法](RESEARCH_CONSTITUTION.md)；执行范围仅为[当前任务书](CURRENT_TASK.md)。本文件中的候选、优先建议和阶段门槛均不授予执行权限。
+
+## 1. 长期目标与当前阶段
+
+研究 AI 学习能力的形成、变化、依赖关系及边界，服务 Developmental RSI 长期目标；不预设固定阶梯或元认知优先。
+
+当前阶段：证据收束、测量有效性确认和现有技术适用性选择。阶段目标是把“实际观察”“测量缺陷”“候选解释”和“可执行方案”分开，选择具有明确决策价值的最小工作。本轮只实施 GOV-001 治理整合，不推进模型实验。
+
+## 2. 已证实的记录事实与有限结论
+
+以下数字是已有记录的整理，不是本轮新增运行。历史实验账本继续保留在[EXPERIMENTS.md](EXPERIMENTS.md)，本页不替代它。
+
+| 类型 | 已有工作及真实结论 | 证据与边界 |
+|---|---|---|
+| 记录事实 | EXP-001 v4：两个固定 Qwen2.5 模型，1600 份固定答案、4800 次调用，5680.31 秒，无训练 | [协议](docs/protocol_exp001_v4.md)、[原始包索引](evidence/EXP-001/full-v4/index.json)、[报告](reports/EXP-001.md)。静态横截面，不是发展轨迹 |
+| 有限条件结论 | 原评分下合并 GSM 的 M1−B0 为 +0.079460，M2−B0 为 +0.012584；两主比较均未支持自评优势 | [冻结摘要](evidence/EXP-001/full-v4/summary.json)、[结论边界](reports/Developmental-RSI-research-status-2026-12-06.md)。Brier 差越低越好；97.5% 区间分别 [0.044736,0.110531]、[−0.004933,0.030112]。标签提取包含格式影响，不等于普遍缺乏元认知 |
+| 记录事实/有限结论 | 规则辅助自审 567 例，559 可提取、8 未决，情景标签 47 例 0→1（15 开发、32 测试） | [自审报告](reports/EXP001-CPU-AUDIT-v1.md)、[来源索引](evidence/CPU-AUDIT/exp001-v1/release_index.json)。实现者事后自审，不是独立评分 |
+| 有限条件结论 | 自审局部替换并重拟合开发基线后，两主比较仍未支持优势（+0.099373、+0.020030） | [敏感性](evidence/CPU-AUDIT/exp001-v1/sensitivity.json)。1033 份未审测试答案及 8 条未决保留原标签；区间不覆盖全部标签与开发不确定性，不是全量更正成绩 |
+| 记录事实/局部工程结论 | RSI 四个开发 run 累计 249 次调用；v2b 可见开发池没有候选超过 KEEP | [可行性](reports/RSI-MECH-FEAS-v1.md)、[整改](reports/RSI-DEVELOPMENT-v2.md)、[范围审计](docs/reviews/developmental_rsi_scope_review_2026-12-05.md)。退化干预和产物接口限制解释；四个工程版本不是四代发展 |
+| 有限工程结论 | 源码复用/共同反馈兼容的限定 CPU 检查关闭，6 组最终 TEST_DOUBLE 控制通过 | [限定复审](docs/reviews/DRSI-reuse-compat-v1-review.json)。18 stub 调用/完整检查，两次合计 36；早期不含历史的临时 PASS 已排除。不是上游完整复现或能力证据 |
+
+**目前没有可靠的发展型 RSI 科学结论。** 上述静态及工程结果没有建立学习能力形成、能力因果依赖、保持、迁移或持续递归增益。
+
+## 3. 已解决与尚未解决的问题
+
+已解决到明确范围：正式运行与原始产物已封存；原评分和规则自审口径已区分；部分评分/接口缺陷已定位；若干缺乏额外判别价值的独立科学提案已经停止。
+
+尚未解决：
+
+- EXP-001 独立逐题评分仍为 **PENDING**。研究者愿意承担，现有 567 例重编码交接包是 PREPARED_NOT_SCORED；不因外部工程审查而记为完成。[交接说明](docs/reviews/EXP-001-independent-handoff-2026-12-06.md)、[交接状态](evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json)。
+- 本项目尚未测得同一系统的纵向能力发展、监控对调节的因果作用、获得方法的保持/迁移或学习效率改善。未知不是已确认瓶颈。
+- 自审不能提供评分独立性；即使现有审计样本审核完，也不自动确认全部测试标签。扩查或重新评分须另批，不重生成答案追求正结果。
+- 旧 EXP-001 全表精确重建仍有工程限制，不能写成全部复现通过（见下表）。
+
+## 4. 当前瓶颈及证据
+
+| 瓶颈/不确定性 | 已有证据 | 与长期目标的关系及边界 |
+|---|---|---|
+| 测量有效性与独立裁定缺口 | [原评分缺陷](evidence/EXP-001/full-v4/label-validity-review.json)、独立交接仍待评分 | 防止将格式/提取失败解释为认知能力不足；这是证据瓶颈，不是“元认知是必要条件”的证据 |
+| 候选质量与受限产物/反馈接口 | 开发报告和限定兼容性复审 | 影响后续能力测量的可解释性；不据此无限扩展改进器或平台 |
+| 全表精确重建失败 | [Windows 核验记录](evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[精确 Linux CI 记录](evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json) | Windows 两个 B1 斜率差异最大 1.11×10⁻¹⁶，B0/主比较一致。5c20f73 的 Linux 工程测试 242 通过/1 跳过，但整体 CI 失败于旧冻结基线校验；Linux 差异未量化，原因未定位，不改旧 guard 冒称解决 |
+| 候选小模型能否在选定接口利用反馈证据 | [能力矩阵](reports/Developmental-RSI-capability-calibration-2026-12-06.md)、[待审探针](docs/proposals/DRSI-feedback-evidence-v1.md) | 本地未测的适用性问题，不是已证实的全局关键瓶颈；CPU/tokenizer 通过不是模型能力证据 |
+
+## 5. 已有研究可直接采用的答案与资源
+
+已有[八维能力矩阵](reports/Developmental-RSI-capability-calibration-2026-12-06.md)及其[主源/资产阅读范围](evidence/DRSI-CAPABILITY-CALIBRATION-v1/source_and_asset_review.json)继续复用，不重建一份能力账本。
+
+人类成分/纵向研究、模型监控与训练阶段比较、CRITIC/SCoRe 的反馈结果、TRACE/LongMemEval 的保持与记忆评测、MAML/CL-bench 的适应与迁移、Pythia 检查点均有可采用的条件性答案或资源。具体原文、访问范围及不可外推之处见[研究收束报告的已有工作表](reports/Developmental-RSI-research-status-2026-12-06.md)和能力矩阵。它们不等于本仓库已复现，也不共同证明一条固定认知阶梯。科学新贡献排查与必要工程适用性验证分别处理。
+
+## 6. 尚未验证的假设与未执行候选
+
+| 状态 | 问题 | 长期目标关系与进入条件 |
+|---|---|---|
+| 未验证假设 | 能力存在某种依赖，或监控变化独立促进反馈利用与调节 | 可能解释学习能力形成；需要干预、竞争解释、学习载体和保持/迁移测量，不从相关曲线推因果 |
+| 候选 A；未执行、未批准 | DRSI-FEEDBACK-EVIDENCE-v1：同源 SFT/DPO 检查点的被动反馈证据/表示适用性 | 可支持具体接口选择，不能证明调节或 RSI。旧自审仅 PASS_FOR_RESEARCHER_REVIEW；最多 536 前向、1 小时/15 元是提议，不是分配。[方案](docs/proposals/DRSI-feedback-evidence-v1.md)、[旧自审](docs/reviews/DRSI-feedback-evidence-v1-review.json) |
+| 候选 B；未立项 | 明确学习载体后研究干扰下的知识保持 | 与累积学习有关；先采用 TRACE/LongMemEval，未确定载体/干扰/预算，不建设记忆平台 |
+| 候选 C；未立项 | 新规则的跨任务迁移与少样本适应 | 与学习方法适用范围有关；先排除基础能力地板与格式熟悉，复用已有资源，不自动换题库续跑 |
+
+A 的旧自审绑定了迁移前章程；该证据作为历史记录保留，重新采用时须在新任务中对齐当前治理并重新确认具体批准，不能把历史 PASS 当当前准入。见 DEC-GOV-002。
+
+## 7. 已排除的当前独立提案
+
+| 关闭对象 | 依据与限度 |
+|---|---|
+| 旧 EXP-001R、EXP-002～007 通用能力排期 | [排重决定](docs/related_work/research_direction_screening_2026-12-05.md)。撤出队列，不删除资产或禁止必要工程复用 |
+| N1 诊断→编辑优势 | [STOP](docs/reviews/N1-admission-review-2026-12-05.json)。宽泛主张被近邻覆盖，当前无充分新增判别预测 |
+| 前瞻谱系/来源匹配 | [STOP](docs/reviews/DRSI-prospective-admission-v1-review.json)。估计量可测，但当前新增解释、精度和全成本不足 |
+| 更高阶选择信号 | [STOP](docs/reviews/DRSI-selection-signal-screen-v1-review.json)。已有元效用/后代潜力方法，当前额外层级缺少实质新增机制 |
+| 自更新后经验复评 | [STOP](docs/reviews/DRSI-revaluation-admission-v1-review.json)。限定资产未绑定完整合格组合，当前方案未充分区别于已有更新/探索/重启 |
+
+这些是指定提案的投资/准入决定，不是全领域不可能性证明或完全重复的证明。改名、拿到 GPU、加世代不能自动重启；有实质新证据再交研究者决定。历史细节见 DEC-HIST-004～008。
+
+## 8. 进入下一阶段所需证据
+
+研究者先审核本轮治理交付及下一项具体任务。若选择证据维护，独立评分必须保留逐题原裁定、分歧和覆盖限制；若选择正式实验，先明确具体问题/技术决定、已有答案、竞争预测、Baseline、控制、指标、独立单位/精度、完整成本、停止条件和结果决策表，完成精确版本自审并取得研究者批准。
+
+新实验不以完成全部候选能力或独立评分作为普遍发育前置；若不依赖 EXP-001 标签，其独立性应明确说明。每项工作的必要性由实际主张和用途决定。当前没有获准可启动的新正式实验或资源预算；本轮完成后停止。
