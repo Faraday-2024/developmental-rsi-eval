@@ -1,0 +1,518 @@
+{
+  "task_id": "DRSI-FEEDBACK-ADMISSION-v1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "scope": "One bounded literature/asset investment decision; not a new model experiment, systematic review or novelty clearance",
+  "base_commit": "af907d7b81639fa7f155bdd543e12af549767b31",
+  "researcher_authorization": "Explicit '行，继续做' in response to the immediately specified 90-minute, zero-new-model/paid-resource review",
+  "decision": "STOP_CURRENT_DRSI_FEEDBACK_EVIDENCE_V1_SCHEDULING",
+  "adopt_existing_results": true,
+  "new_formal_experiment_admitted": false,
+  "execution_approval": "NOT_CREATED",
+  "reason": "The passive three-choice qualification is technically bounded but is not needed by a bound downstream estimand; its primary endpoints do not answer the current developmental question. This is a priority/necessity decision, not an engineering novelty veto or field impossibility result.",
+  "competing_case_for_GO": "The existing exact references, pinned small stages and hard proposed budget can yield genuine local interface-qualification information. If that specific interface is an explicit intended use, bounded engineering validation may be justified without publication novelty; no such separate use is activated here.",
+  "scientific_remaining_uncertainty": "Stage-dependent causal benefit of controlled feedback on later adaptation, after accounting for task ability, initial error distribution, information/representation and compute, is not fully answered by combining these sources. It remains a candidate, not a novelty-cleared experiment.",
+  "search_queries": [
+    {
+      "query": "\"language models\" \"feedback\" \"checkpoints\" learning training",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"language models\" \"feedback\" \"training stages\"",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"Feedback Friction\" language models",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"Can LLMs Explore In-Context?\"",
+      "domains": [
+        "arxiv.org",
+        "proceedings.neurips.cc",
+        "papers.neurips.cc"
+      ]
+    },
+    {
+      "query": "\"feedback\" \"pretraining\" \"checkpoints\" \"language models\"",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"feedback\" \"post-training\" \"ability\" benchmark",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"Can large language models explore in-context?\""
+    },
+    {
+      "query": "\"What Drives Interactive Improvement from Feedback?\""
+    },
+    {
+      "query": "language models feedback responsiveness pretraining posttraining checkpoints",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "development feedback utilization language models training trajectory",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "self correction training first turn accuracy SCoRe RISE",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"LLMs Are In-Context Bandit Reinforcement Learners\" training",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"in-context learning\" \"Pythia\" \"training checkpoints\" bandit",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"feedback\" \"OLMo\" \"SFT\" \"DPO\"",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"feedback utilization\" training language models",
+      "domains": [
+        "arxiv.org",
+        "openreview.net"
+      ]
+    },
+    {
+      "query": "\"Recursive Introspection\" checkpoints github"
+    },
+    {
+      "query": "\"Recursive Introspection: Teaching Language Model Agents How to Self-Improve\" NeurIPS 2024",
+      "domains": [
+        "proceedings.neurips.cc",
+        "papers.neurips.cc"
+      ]
+    }
+  ],
+  "search_limits": "Targeted primary-source searches and final publication follow-up, not exhaustive coverage. Third-party aggregation/notes excluded; official repositories independently linked from author pages.",
+  "sources": [
+    {
+      "id": "F1",
+      "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+      "url": "https://arxiv.org/html/2409.12917v2",
+      "version": "arXiv v2, 2024",
+      "read_scope": "Sections 3-6 targeted setup/method text; Tables 1,3,4 and Figure 5 caption/adjacent training-distribution discussion. No graph digitization or reproduction.",
+      "finding": "Task accuracy and intrinsic self-correction can move differently; fixed-response repair gains can fail on the learner's changing own errors. Adopt the existing result.",
+      "boundary": "Intrinsic correction at test time, oracle reward during training, Gemini backbones. Not a general result about external-feedback uptake or a necessary cognitive hierarchy.",
+      "reported_table4_percent": {
+        "SCoRe": {
+          "first_attempt": 60,
+          "second_attempt": 64.4,
+          "delta": 4.4
+        },
+        "without_multiturn_training": {
+          "first_attempt": 61.8,
+          "second_attempt": 59.4,
+          "delta": -2.4
+        }
+      },
+      "statistics_status": "Author-reported point estimates; no local paired data, confidence interval or significance calculation."
+    },
+    {
+      "id": "F2",
+      "title": "Recursive Introspection: Teaching Language Model Agents How to Self-Improve",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/639d992f819c2b40387d4d5170b8ffd7-Paper-Conference.pdf",
+      "version": "NeurIPS 2024 final PDF, 37 pages; final version used for decisions",
+      "read_scope": "Sections 3.3-3.4,5.1-5.3 targeted text and comparison definitions; arXiv 2407.18219v2 consulted only as discovery/parallel text.",
+      "finding": "Iterative training and multi-turn improvement, with/without oracle and parallel-sampling controls, already have primary evidence. Section 3.4 restarts from base on accumulated data rather than simply continuing the preceding checkpoint.",
+      "boundary": "Selected comparisons are not fully matched; iterations are not a clean continuous weight trajectory. Do not re-prove generic learnability or infer developmental necessity.",
+      "reuse": "Adopt method/measurement distinctions; pinned official code exists but inspected tree lacks paper run logs/checkpoint payloads and a root license."
+    },
+    {
+      "id": "F3",
+      "title": "What Drives Interactive Improvement from Feedback?",
+      "url": "https://arxiv.org/html/2606.30774v1",
+      "version": "2026-06-29 v1 preprint; project page says RLxF workshop acceptance",
+      "read_scope": "Sections 3 and 4, RF1/RF2 and metric/history setup; author project and linked official repository.",
+      "finding": "Repeated-attempt controls matter; first-attempt performance and feedback uptake differ in the evaluated student grid.",
+      "boundary": "Cross-model evaluation, not one model's training history. Normalized gain alone does not identify feedback effect; teacher compute/history also need accounting. Project-page tables differ in some cells from v1; no mixed-version quantitative analysis.",
+      "reuse": "Use published conclusions and the actual pinned MIT framework/configuration surfaces. No local installation, execution or verification of complete control enforcement."
+    },
+    {
+      "id": "F4",
+      "title": "Can Large Language Models Explore In-Context?",
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/d951f73c521d069fefbb73396df01424-Paper-Conference.pdf",
+      "version": "NeurIPS 2024",
+      "read_scope": "Primary abstract/introduction and reported raw-history versus summarized-history finding; earlier Section 3 reading recorded in the existing capability source audit reused.",
+      "finding": "History summarization and elicitation already change exploration outcomes in tested settings.",
+      "boundary": "Fixed-model online exploration with particular prompt interventions; not the passive equal-exposure probe, not a proof that OLMo will succeed/fail or that summarization is universally necessary."
+    },
+    {
+      "id": "F5",
+      "title": "LLMs Are In-Context Bandit Reinforcement Learners",
+      "url": "https://arxiv.org/html/2410.05362v4",
+      "version": "2025-09-29 v4; COLM 2025",
+      "read_scope": "Sections 2.1-2.2,3 and targeted statements on positive/negative reward histories.",
+      "finding": "Contextual-bandit reward learning and failures with negative examples are already studied; positive-only/stochastic history variants have reported benefits.",
+      "boundary": "Instruction-tuned fixed weights across classification episodes and model scales; within-context learning is not longitudinal parameter development."
+    },
+    {
+      "id": "F6",
+      "title": "Feedback Friction: LLMs Struggle to Fully Incorporate External Feedback",
+      "url": "https://arxiv.org/abs/2506.11930v2",
+      "version": "2025-09-21 v2 (latest on the checked version page); v1 also inspected",
+      "read_scope": "v1/v2 primary abstracts and version metadata only; detailed later OpenReview mechanism text not used.",
+      "finding": "Authors report incomplete uptake even under high-quality, ground-truth-informed feedback.",
+      "boundary": "V2 abstract associates question confidence with feedback resistance; do not inherit a v1 overconfidence-exclusion claim. No causal mechanism or universal inability inferred."
+    },
+    {
+      "id": "R1",
+      "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+      "url": "https://proceedings.mlr.press/v202/biderman23a.html",
+      "version": "ICML 2023; official README pinned separately",
+      "read_scope": "Primary abstract/resource description plus current pinned official README and full tree metadata.",
+      "finding": "Existing ordered training-checkpoint resources can be reused instead of new pretraining; README describes 154 checkpoints per model.",
+      "boundary": "Resource availability does not supply the proposed paired feedback effects or identify a dependency. No weights loaded; task/interface suitability and v0 step-label caveats remain."
+    },
+    {
+      "id": "M1",
+      "title": "OLMo-2-0425-1B SFT/DPO official assets",
+      "url": "https://huggingface.co/allenai/OLMo-2-0425-1B-DPO/tree/c4b0485961ab24c2433b090f3b922f0913a9290f",
+      "version": "Exact original SFT/DPO revisions preserved",
+      "read_scope": "Pinned cards, model metadata and current refs endpoints only.",
+      "finding": "Parent-child SFT/DPO relation and Apache-2.0 card license confirmed. Both refs lists contain only main and no tags; the cards' step_200/RLVR prose is not confirmation of a named intermediate series.",
+      "boundary": "No global absence claim about other repositories/history. These two checkpoints support a descriptive adjacent-stage comparison, not an isolated DPO causal effect."
+    }
+  ],
+  "reused_local_sources": [
+    "reports/Developmental-RSI-capability-calibration-2026-12-06.md",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/source_and_asset_review.json",
+    "docs/related_work/cognitive_development_evidence_2026-12-06.json"
+  ],
+  "local_frozen_sha256_normalized_LF": {
+    "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
+    "configs/feedback-evidence-v1.json": "e791674aa72af2433b826e92ffe56d0a3d51f9376f3e121fca14742f84f2a73d",
+    "docs/proposals/DRSI-feedback-evidence-v1.md": "d9d84bc8eedeb2d200ec70601e93e6e2c2644f46334def9c62c949617d7027ea",
+    "docs/reviews/DRSI-feedback-evidence-v1-review.json": "f5395837b7b64596b6744272e60eea1eec3fed8ab3b78811a41e4bea2ed5fb74",
+    "evidence/DRSI-FEEDBACK-EVIDENCE-v1/scope.json": "2389af23b0f2b782a921a5890dac0fb36bbdda125726c043ef5a462c26a979a2",
+    "RESEARCH_CONSTITUTION.md": "b3e63d40bf9a1f8547227af185fabe770cda5dff935dbd393aba8e66f565faf2"
+  },
+  "local_code_read_scope": {
+    "file": "scripts/feedback_evidence_probe.py",
+    "ranges": [
+      "125-152 materials",
+      "388-465 analyzer/limits"
+    ],
+    "observations": [
+      "Fixed balanced histories and exposure variants; no online action-controlled learning",
+      "Three DPO within-checkpoint contrasts are primary; SFT exploratory",
+      "No main stage-by-feedback contrast, independent task-ability series or later adaptation outcome",
+      "Cue smoke checks choice-interface compliance; not a full reasoning-ability control"
+    ]
+  },
+  "pinned_repositories": [
+    {
+      "repo": "cmu-mind/RISE",
+      "pin": "4a2806e53546f04586177b8396b59a19840c0240",
+      "tree_truncated": false,
+      "read_depth": "API tree and pinned README only; no execution or data payload",
+      "tree_file_count": 197
+    },
+    {
+      "repo": "EleutherAI/pythia",
+      "pin": "a19eecb807ec2c79a39ebf18108816e6ffffc1d5",
+      "tree_truncated": false,
+      "read_depth": "API tree and pinned README only; no execution or data payload",
+      "tree_file_count": 2007
+    },
+    {
+      "repo": "BartekCupial/feedback-bottleneck",
+      "pin": "1196dbb0fde1246f3a0b80f859b77df5e5de6959",
+      "tree_truncated": false,
+      "scope": "Complete pinned file listing, README/license if present; no package execution",
+      "tree_file_count": 137
+    }
+  ],
+  "feedback_framework_reuse": {
+    "repo": "BartekCupial/feedback-bottleneck",
+    "pin": "1196dbb0fde1246f3a0b80f859b77df5e5de6959",
+    "license": "MIT, pinned LICENSE read",
+    "read_files": [
+      "README.md",
+      "LICENSE",
+      "feedback_bottleneck/config/args.py",
+      "feedback_bottleneck/llm/agent/refinement.py",
+      "feedback_bottleneck/llm/agent/math.py",
+      "scripts/run_math.sh",
+      "pyproject.toml"
+    ],
+    "declared_controls": {
+      "args_lines": "197-209",
+      "feedback_mode": [
+        "feedback",
+        "no_feedback"
+      ],
+      "teacher_reference_mode": [
+        "solution",
+        "answer",
+        "none"
+      ]
+    },
+    "limits": "Configuration surfaces and selected formatting source inspected only; complete execution, dependency closure, all control paths and affordable GPU feasibility NOT verified. Pinned 137-file tree has no result/log/checkpoint payload at inspected paths; not global release absence."
+  },
+  "OLMo_current_refs_checked": {
+    "SFT": {
+      "tags": [],
+      "branches": [
+        {
+          "name": "main",
+          "ref": "refs/heads/main",
+          "targetCommit": "0d85a3d037876ce6ac7d4311d994400fc66ac27f"
+        }
+      ],
+      "converts": []
+    },
+    "DPO": {
+      "tags": [],
+      "branches": [
+        {
+          "name": "main",
+          "ref": "refs/heads/main",
+          "targetCommit": "c4b0485961ab24c2433b090f3b922f0913a9290f"
+        }
+      ],
+      "converts": []
+    }
+  },
+  "http_text_receipts": [
+    {
+      "label": "meta_cmu-mind/RISE",
+      "url": "https://api.github.com/repos/cmu-mind/RISE",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/cmu-mind/RISE",
+      "bytes": 5777,
+      "sha256": "7deac24fdd7fed8da5c55885534ba5d64c76fc3d91ac99f2fe25f5fd8f5ce18a"
+    },
+    {
+      "label": "commit_cmu-mind/RISE",
+      "url": "https://api.github.com/repos/cmu-mind/RISE/commits/main",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/cmu-mind/RISE/commits/main",
+      "bytes": 5432,
+      "sha256": "ec3bcb478bd490c8ab30bae90ea6a6744c3f87da6a30d3ae4be54ee20b3c024e"
+    },
+    {
+      "label": "readme_cmu-mind/RISE",
+      "url": "https://raw.githubusercontent.com/cmu-mind/RISE/4a2806e53546f04586177b8396b59a19840c0240/README.md",
+      "status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/cmu-mind/RISE/4a2806e53546f04586177b8396b59a19840c0240/README.md",
+      "bytes": 6369,
+      "sha256": "3120f7be82fac37ac2f5dfb95fc3d8f2282b04100846b17597f7e22968a9d405"
+    },
+    {
+      "label": "tree_cmu-mind/RISE",
+      "url": "https://api.github.com/repos/cmu-mind/RISE/git/trees/4a2806e53546f04586177b8396b59a19840c0240?recursive=1",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/cmu-mind/RISE/git/trees/4a2806e53546f04586177b8396b59a19840c0240?recursive=1",
+      "bytes": 56375,
+      "sha256": "59905cc62edaebabf9afdc43bcc392147a80d61ba0fb04726bce45b985d07e87"
+    },
+    {
+      "label": "meta_EleutherAI/pythia",
+      "url": "https://api.github.com/repos/EleutherAI/pythia",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/EleutherAI/pythia",
+      "bytes": 6274,
+      "sha256": "1cd45a99d163ffec90b0ab16b472253bf115a269eceb17bf3ccde91c7dda3240"
+    },
+    {
+      "label": "commit_EleutherAI/pythia",
+      "url": "https://api.github.com/repos/EleutherAI/pythia/commits/main",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/EleutherAI/pythia/commits/main",
+      "bytes": 6181,
+      "sha256": "d1a58201f2f69411abff69c29fd592431eb4f14a24e2e6e4e73f30b0739c8ce0"
+    },
+    {
+      "label": "readme_EleutherAI/pythia",
+      "url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/README.md",
+      "status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/EleutherAI/pythia/a19eecb807ec2c79a39ebf18108816e6ffffc1d5/README.md",
+      "bytes": 33112,
+      "sha256": "04a0ab8f9ee82a4a0f03f98ac8c08645759a406d2662c1d535b31272c897206d"
+    },
+    {
+      "label": "tree_EleutherAI/pythia",
+      "url": "https://api.github.com/repos/EleutherAI/pythia/git/trees/a19eecb807ec2c79a39ebf18108816e6ffffc1d5?recursive=1",
+      "status": 200,
+      "resolved_url": "https://api.github.com/repos/EleutherAI/pythia/git/trees/a19eecb807ec2c79a39ebf18108816e6ffffc1d5?recursive=1",
+      "bytes": 627965,
+      "sha256": "44842e1bbb30be0871e3aede043ec8f9a41dd75e53132e793d3a5d3cf33f8f24"
+    },
+    {
+      "label": "OLMo_SFT_modelcard",
+      "url": "https://huggingface.co/allenai/OLMo-2-0425-1B-SFT/raw/0d85a3d037876ce6ac7d4311d994400fc66ac27f/README.md",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-SFT/raw/0d85a3d037876ce6ac7d4311d994400fc66ac27f/README.md",
+      "bytes": 5993,
+      "sha256": "14728d3bf4881b2e9ca5bb16e78351cd6be7a30b0d6771b68c8ab20b1208e9c8"
+    },
+    {
+      "label": "OLMo_SFT_metadata",
+      "url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-SFT/revision/0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-SFT/revision/0d85a3d037876ce6ac7d4311d994400fc66ac27f",
+      "bytes": 2351,
+      "sha256": "b59492293431672158641f23b312a62728aaaa8bc9ccbc11f3f17ca2ac52d731"
+    },
+    {
+      "label": "OLMo_DPO_modelcard",
+      "url": "https://huggingface.co/allenai/OLMo-2-0425-1B-DPO/raw/c4b0485961ab24c2433b090f3b922f0913a9290f/README.md",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-DPO/raw/c4b0485961ab24c2433b090f3b922f0913a9290f/README.md",
+      "bytes": 6068,
+      "sha256": "c1a1aae666e26275d38848cef3fc947e56fa8d7ac873feeec31d7dab31393fc2"
+    },
+    {
+      "label": "OLMo_DPO_metadata",
+      "url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-DPO/revision/c4b0485961ab24c2433b090f3b922f0913a9290f",
+      "status": 200,
+      "resolved_url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-DPO/revision/c4b0485961ab24c2433b090f3b922f0913a9290f",
+      "bytes": 2360,
+      "sha256": "d02e965322a1a447d70a572ec8b0fe7663d0d1639a85cbb1e0f4ba5c82dd5303"
+    },
+    {
+      "label": "feedback_project_page",
+      "url": "https://j-lojek.github.io/feedback-generation-is-a-bottleneck/",
+      "status": 200,
+      "resolved_url": "https://j-lojek.github.io/feedback-generation-is-a-bottleneck/",
+      "bytes": 16434,
+      "sha256": "56c952ced5b3592deadf259a8c35c124cd8c290ed9cbd68483f0a41a599b089f"
+    },
+    {
+      "label": "meta_feedback_bottleneck",
+      "url": "https://api.github.com/repos/BartekCupial/feedback-bottleneck",
+      "bytes": 5787,
+      "sha256": "c6838cd37cfc62db5e80a180e034a37e75521d1eb4b747820864b1a2ca6d3e8c"
+    },
+    {
+      "label": "commit_feedback_bottleneck",
+      "url": "https://api.github.com/repos/BartekCupial/feedback-bottleneck/commits/main",
+      "bytes": 864526,
+      "sha256": "1352939f498caf309f6f2db674a67b942c5708b22f946a73cc9ebb2179050772"
+    },
+    {
+      "label": "tree_feedback_bottleneck",
+      "url": "https://api.github.com/repos/BartekCupial/feedback-bottleneck/git/trees/1196dbb0fde1246f3a0b80f859b77df5e5de6959?recursive=1",
+      "bytes": 42571,
+      "sha256": "5528e5bca6dd19aae9a422aa6d97da41fccb3025d5cc4f3061c5585b466428a9"
+    },
+    {
+      "label": "feedback_bottleneck_README_md",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/README.md",
+      "bytes": 3251,
+      "sha256": "5dee6fb275da400d233a4b0d5e608f5bba12fe0d29bce2d8034e044f4f76fd60"
+    },
+    {
+      "label": "feedback_bottleneck_LICENSE",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/LICENSE",
+      "bytes": 1076,
+      "sha256": "e5633129e575fb9ee79542bd39714a6b8ab8d8c4e3de16fa4949feaacc298b31"
+    },
+    {
+      "label": "control_feedback_bottleneck_config_args_py",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/feedback_bottleneck/config/args.py",
+      "bytes": 23824,
+      "sha256": "41631c3fb4c5385aab19c9c8c42b174671af4ddfe840d9a674aeb8117537e972"
+    },
+    {
+      "label": "control_scripts_run_math_sh",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/scripts/run_math.sh",
+      "bytes": 440,
+      "sha256": "9f78f0080f6e85f4badb75af4d8618a5b696157dc61e9b00a3f41f5b31f57307"
+    },
+    {
+      "label": "control_pyproject_toml",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/pyproject.toml",
+      "bytes": 569,
+      "sha256": "744dbcf8174e8e490f4fdfd2f30f3d40ab299daf36d176ce717ea59843792e9e"
+    },
+    {
+      "label": "OLMo_SFT_refs",
+      "url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-SFT/refs",
+      "bytes": 136,
+      "sha256": "02665eaa4f70564ddea1397f544ec9eb742864d88c484bcc5a34e6f6ed9f8b68"
+    },
+    {
+      "label": "OLMo_DPO_refs",
+      "url": "https://huggingface.co/api/models/allenai/OLMo-2-0425-1B-DPO/refs",
+      "bytes": 136,
+      "sha256": "dc117ffece40013b31f5d4de860efc3d1bf3f86c7c065cb6dabbe2f0081359f4"
+    },
+    {
+      "label": "control_feedback_bottleneck_llm_agent_refinement_py",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/feedback_bottleneck/llm/agent/refinement.py",
+      "bytes": 17376,
+      "sha256": "f22478964aa258f65a229ad3a9a23fc358dfbd4367781995fdd546445f9c4cb6"
+    },
+    {
+      "label": "control_feedback_bottleneck_llm_agent_math_py",
+      "url": "https://raw.githubusercontent.com/BartekCupial/feedback-bottleneck/1196dbb0fde1246f3a0b80f859b77df5e5de6959/feedback_bottleneck/llm/agent/math.py",
+      "bytes": 3126,
+      "sha256": "550a65c791354b5f8810aac5bc4f1e20b48b652cd202defcf79a1d19fd296091"
+    }
+  ],
+  "access_summary": {
+    "new_HTTP_text_bytes": 1743509,
+    "cached_outside_git": "deliverables/Developmental-RSI-backup/feedback-admission-2026-12-06",
+    "fetched_weights": false,
+    "full_dataset_downloaded": false,
+    "upstream_code_executed": false,
+    "new_model_calls": 0,
+    "SSH": 0,
+    "GPU": 0,
+    "training_steps": 0,
+    "new_paid_resources": 0
+  },
+  "independent_scoring": "PENDING; no independent adjudications received or generated in this task",
+  "preserved": "Original EXP-001, self-audit, 249-call development evidence, old proposal/config/code/review, constitution and historical STOPs remain unchanged",
+  "outcome": "Adopt conditional literature answers; preserve the unused probe as an asset; no replacement protocol/runtime/automatic search continuation.",
+  "reviewer": "Codex evidence reviewer; not independent scientific reproduction",
+  "validation": {
+    "JSON_and_decision_consistency": "PASS",
+    "cached_HTTP_text_hashes_verified": 25,
+    "frozen_bound_artifacts_verified_unchanged": 6,
+    "existing_scientific_assets": "unchanged from af907d7 outside the six document/evidence paths",
+    "ledger_prior_prefix": "preserved",
+    "legacy_CI": "not rerun or repaired; previously recorded FAILURE retained",
+    "review_closed_at_UTC": "2026-12-06 05:01:08 UTC"
+  }
+}
