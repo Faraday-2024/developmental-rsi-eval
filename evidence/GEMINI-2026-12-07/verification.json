@@ -1,0 +1,94 @@
+{
+  "status": "PASS_STORED_EVIDENCE_RECOUNT",
+  "source_files": 15,
+  "result_files": 75,
+  "table": {
+    "base_1.5b_diag": {
+      "n": 180,
+      "unique": 180,
+      "first": 69,
+      "final": 75,
+      "mbpp": 51,
+      "he": 24,
+      "weak_initial_errors": 84,
+      "weak_repaired": 9,
+      "copied": 16
+    },
+    "draft_only_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 87,
+      "final": 97,
+      "mbpp": 73,
+      "he": 24,
+      "weak_initial_errors": 77,
+      "weak_repaired": 15,
+      "copied": 25
+    },
+    "repair_only_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 80,
+      "final": 95,
+      "mbpp": 67,
+      "he": 28,
+      "weak_initial_errors": 79,
+      "weak_repaired": 21,
+      "copied": 5
+    },
+    "dev_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 99,
+      "final": 110,
+      "mbpp": 78,
+      "he": 32,
+      "weak_initial_errors": 70,
+      "weak_repaired": 14,
+      "copied": 10
+    }
+  },
+  "pairs": {
+    "dev_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 43,
+      "lost": 8,
+      "delta": 0.19444444444444445,
+      "p": 6.867117736675254e-7
+    },
+    "draft_only_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 36,
+      "lost": 14,
+      "delta": 0.12222222222222222,
+      "p": 0.0026021714567221466
+    },
+    "repair_only_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 30,
+      "lost": 10,
+      "delta": 0.1111111111111111,
+      "p": 0.0022214337732293643
+    },
+    "mixed_vs_draft": {
+      "n": 180,
+      "gained": 29,
+      "lost": 16,
+      "delta": 0.07222222222222222,
+      "p": 0.07245426016254441
+    },
+    "mixed_vs_repair": {
+      "n": 180,
+      "gained": 29,
+      "lost": 14,
+      "delta": 0.08333333333333333,
+      "p": 0.03153949735315109
+    }
+  },
+  "grpo_prompt_pool": {
+    "rows": 226,
+    "unique_tasks": 133,
+    "eval_overlap": 0
+  },
+  "scope": "Hashes and recorded labels verified; no model execution or new grading. Does not prove independent scoring, exact training reproduction or RSI."
+}

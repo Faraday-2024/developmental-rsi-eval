@@ -1,0 +1,122 @@
+{
+  "schema": "gemini-publication-manifest-v1",
+  "source_root": "/root/rivermind-data/drsi_playbook_exp",
+  "source_capture_utc": "2026-12-06T17:00:15.234168+00:00",
+  "source_snapshot_sha256": "4dc10be658413c7d9ad0e8af0a41e7a945b855180595c94448771fb99a296e0c",
+  "provenance_limit": "Post-run source capture, not a prospectively frozen run version. Runtime/checkpoint metadata captured later; no claim that all CLI arguments were recorded.",
+  "source_files": {
+    "research/gemini_playbook_snapshot/src/__init__.py": {
+      "sha256": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+      "bytes": 74,
+      "original_path": "src/__init__.py"
+    },
+    "research/gemini_playbook_snapshot/src/_mbpp_child.py": {
+      "sha256": "145283496b406f37c17c03d23899d6aa0959420b332cdba167fb15ac5cda2d6e",
+      "bytes": 3371,
+      "original_path": "src/_mbpp_child.py"
+    },
+    "research/gemini_playbook_snapshot/src/ablation_gated.py": {
+      "sha256": "1a996bb61044565a49848aca3c0abfe077a451c68aa98a886d3ce118f1e10d41",
+      "bytes": 9830,
+      "original_path": "src/ablation_gated.py"
+    },
+    "research/gemini_playbook_snapshot/src/backend.py": {
+      "sha256": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+      "bytes": 6402,
+      "original_path": "src/backend.py"
+    },
+    "research/gemini_playbook_snapshot/src/dataset.py": {
+      "sha256": "a2e51b36df8a430a729a4c9050026f0db60554ed5c45208c5bc0d9d7259441a4",
+      "bytes": 3256,
+      "original_path": "src/dataset.py"
+    },
+    "research/gemini_playbook_snapshot/src/experiment.py": {
+      "sha256": "85b1627d7e86cb697bd2123a095cbec1ad6ca6e76c2899dfe88853e0b2107178",
+      "bytes": 15512,
+      "original_path": "src/experiment.py"
+    },
+    "research/gemini_playbook_snapshot/src/mbpp.py": {
+      "sha256": "1dae562e9c0568e3be8d608abfe88070bbb090c02f02d578b26b7aa8a43db614",
+      "bytes": 8230,
+      "original_path": "src/mbpp.py"
+    },
+    "research/gemini_playbook_snapshot/src/playbook.py": {
+      "sha256": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+      "bytes": 7280,
+      "original_path": "src/playbook.py"
+    },
+    "research/gemini_playbook_snapshot/src/sandbox.py": {
+      "sha256": "f5fa2b75b2857465bf12ed4f6c6e2f93268eb1c6d2ba92715015294757ecdc7a",
+      "bytes": 10224,
+      "original_path": "src/sandbox.py"
+    },
+    "research/gemini_playbook_snapshot/src/step1_cross_dataset.py": {
+      "sha256": "b261b7ebfb171389c3d7da6ee8db253c96ff49c0cd6f8ad6336fc91c73b1018a",
+      "bytes": 8265,
+      "original_path": "src/step1_cross_dataset.py"
+    },
+    "research/gemini_playbook_snapshot/src/step2_internalize.py": {
+      "sha256": "56f1993a6825478407367612a313d21729934887d803def770c70eb5b0c58e36",
+      "bytes": 19192,
+      "original_path": "src/step2_internalize.py"
+    },
+    "research/gemini_playbook_snapshot/src/step3_kl_grpo.py": {
+      "sha256": "1f507db499854e5e26086e0f1fc7131e62b789c7657aba95c98af258c048c6f8",
+      "bytes": 24290,
+      "original_path": "src/step3_kl_grpo.py"
+    },
+    "research/gemini_playbook_snapshot/src/step4_causal_ablation.py": {
+      "sha256": "9a19b45d8a0201186631a8d108f0b89133fdfc494cc4e9aa3c7e59d2a8609426",
+      "bytes": 4944,
+      "original_path": "src/step4_causal_ablation.py"
+    },
+    "research/gemini_playbook_snapshot/src/teacher_student.py": {
+      "sha256": "4695fb8b08c7daf8015551f3813e0ff1dc915c19888104d096687ef955b633f9",
+      "bytes": 5623,
+      "original_path": "src/teacher_student.py"
+    },
+    "research/gemini_playbook_snapshot/ORIGINAL_README.md": {
+      "sha256": "209d24fc9858eb2f9f597688506fb1f860ffda0ae5cdc1dd4b67c9787c4c8b45",
+      "bytes": 1197,
+      "original_path": "README.md"
+    }
+  },
+  "artifacts": {
+    "records.json.gz": {
+      "sha256": "30006ebb6d83fd428b8024fb731584ada52e1466b102e8b68adb4205ef2de75b",
+      "bytes": 849650
+    },
+    "summary.json": {
+      "sha256": "41bc9f52a4e63216606f9c66e7f8580b569baf159b66001b0742c8aaed63bb27",
+      "bytes": 4302
+    },
+    "review.json": {
+      "sha256": "f510ad3f17dd9874fedf29238f31d72c6cf835156fcee068f97788134cea72a2",
+      "bytes": 8360
+    },
+    "runtime_metadata.json": {
+      "sha256": "70594189ff45637e8af43edbdd95b8790413e0ad33fcbc25eb73a9aba96cf964",
+      "bytes": 10377
+    },
+    "verification.json": {
+      "sha256": "c826a8f5add9e86a6e0babc4b8a72b73fcce9735cdb93a3120df46a07f7dd46c",
+      "bytes": 2063
+    }
+  },
+  "result_file_count": 75,
+  "projection": {
+    "policy": "All captured completed result files and all positive/negative model outputs retained. JSON reserialized. In strong-grade first_failure objects only kind/error_type retained; hidden test arguments/targets/details omitted. Weak feedback shown to models, training prompts, flags, counts and generated code unchanged. Original complete files remain untouched on the server and in local review snapshots.",
+    "hidden_failure_objects_projected": 1010
+  },
+  "exclusions": [
+    "Model weights/tokenizers/vocabulary",
+    "Prepared benchmark caches/canonical answers/held-out test bodies",
+    "Credentials and SSH connection details",
+    "Active or later experiments not in the fixed capture"
+  ],
+  "missing_evidence": [
+    "Six original training candidates and per-candidate reward verdicts were not logged; only group aggregates are available",
+    "No complete prospective CLI/environment binding for historical training runs",
+    "No fresh independent final evaluation or multi-seed replication"
+  ]
+}

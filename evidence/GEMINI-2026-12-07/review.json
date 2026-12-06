@@ -1,0 +1,252 @@
+{
+  "scope": "Read-only; original venv CPU verification only; no model calls, training, GPU use or source edits",
+  "prior_cpu": {
+    "kind": "READ_ONLY_CPU_REGRADING",
+    "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+    "executable": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+    "grader_probes": [
+      {
+        "task": "Mbpp/3",
+        "canonical_pass": true,
+        "always_raises_pass": false
+      },
+      {
+        "task": "Mbpp/4",
+        "canonical_pass": true,
+        "always_raises_pass": false
+      },
+      {
+        "task": "Mbpp/6",
+        "canonical_pass": true,
+        "always_raises_pass": false
+      },
+      {
+        "task": "Mbpp/7",
+        "canonical_pass": true,
+        "always_raises_pass": false
+      },
+      {
+        "task": "Mbpp/8",
+        "canonical_pass": true,
+        "always_raises_pass": false
+      }
+    ],
+    "elapsed_seconds": 118.89091630745679,
+    "unique_outputs": 1450,
+    "counts": {
+      "results/step4_draft_only_1.5b/eval_mbpp_episodes.jsonl": {
+        "draft_only_grpo_1.5b": {
+          "n": 120,
+          "first_old": 65,
+          "first_rechecked": 65,
+          "final_old": 73,
+          "final_rechecked": 73
+        }
+      },
+      "results/step4_draft_only_1.5b/eval_he_episodes.jsonl": {
+        "draft_only_grpo_1.5b": {
+          "n": 60,
+          "first_old": 22,
+          "first_rechecked": 22,
+          "final_old": 24,
+          "final_rechecked": 24
+        }
+      },
+      "results/step3_kl_grpo_1.5b/eval_mbpp_episodes.jsonl": {
+        "base_1.5b_diag": {
+          "n": 120,
+          "first_old": 47,
+          "first_rechecked": 47,
+          "final_old": 51,
+          "final_rechecked": 51
+        },
+        "dev_grpo_1.5b": {
+          "n": 120,
+          "first_old": 71,
+          "first_rechecked": 71,
+          "final_old": 78,
+          "final_rechecked": 78
+        }
+      },
+      "results/step1_mbpp_1.5b/episodes.jsonl": {
+        "cold_start": {
+          "n": 120,
+          "first_old": 59,
+          "first_rechecked": 59,
+          "final_old": 59,
+          "final_rechecked": 59
+        },
+        "mismatched_rules_ctrl": {
+          "n": 120,
+          "first_old": 47,
+          "first_rechecked": 47,
+          "final_old": 50,
+          "final_rechecked": 50
+        },
+        "teacher7b_he_playbook": {
+          "n": 120,
+          "first_old": 55,
+          "first_rechecked": 55,
+          "final_old": 57,
+          "final_rechecked": 57
+        }
+      },
+      "results/step3_kl_grpo_1.5b/eval_he_episodes.jsonl": {
+        "base_1.5b_diag": {
+          "n": 60,
+          "first_old": 22,
+          "first_rechecked": 22,
+          "final_old": 24,
+          "final_rechecked": 24
+        },
+        "dev_grpo_1.5b": {
+          "n": 60,
+          "first_old": 28,
+          "first_rechecked": 28,
+          "final_old": 32,
+          "final_rechecked": 32
+        }
+      },
+      "results/step2_internalize_1.5b/eval_episodes.jsonl": {
+        "direct_sft_no_scaffold": {
+          "n": 120,
+          "first_old": 51,
+          "first_rechecked": 51,
+          "final_old": 52,
+          "final_rechecked": 52
+        },
+        "dev_1.5b_no_scaffold": {
+          "n": 120,
+          "first_old": 56,
+          "first_rechecked": 56,
+          "final_old": 58,
+          "final_rechecked": 58
+        }
+      }
+    },
+    "changed": [],
+    "strong_transitions": {
+      "results/step4_draft_only_1.5b/eval_mbpp_episodes.jsonl": {
+        "draft_only_grpo_1.5b": {
+          "strong_wrong_to_right": 8,
+          "strong_right_to_wrong": 0
+        }
+      },
+      "results/step4_draft_only_1.5b/eval_he_episodes.jsonl": {
+        "draft_only_grpo_1.5b": {
+          "strong_wrong_to_right": 2,
+          "strong_right_to_wrong": 0
+        }
+      },
+      "results/step3_kl_grpo_1.5b/eval_mbpp_episodes.jsonl": {
+        "base_1.5b_diag": {
+          "strong_wrong_to_right": 4,
+          "strong_right_to_wrong": 0
+        },
+        "dev_grpo_1.5b": {
+          "strong_wrong_to_right": 8,
+          "strong_right_to_wrong": 1
+        }
+      },
+      "results/step1_mbpp_1.5b/episodes.jsonl": {
+        "cold_start": {
+          "strong_wrong_to_right": 0,
+          "strong_right_to_wrong": 0
+        },
+        "mismatched_rules_ctrl": {
+          "strong_wrong_to_right": 3,
+          "strong_right_to_wrong": 0
+        },
+        "teacher7b_he_playbook": {
+          "strong_wrong_to_right": 2,
+          "strong_right_to_wrong": 0
+        }
+      },
+      "results/step3_kl_grpo_1.5b/eval_he_episodes.jsonl": {
+        "base_1.5b_diag": {
+          "strong_wrong_to_right": 2,
+          "strong_right_to_wrong": 0
+        },
+        "dev_grpo_1.5b": {
+          "strong_wrong_to_right": 4,
+          "strong_right_to_wrong": 0
+        }
+      },
+      "results/step2_internalize_1.5b/eval_episodes.jsonl": {
+        "direct_sft_no_scaffold": {
+          "strong_wrong_to_right": 1,
+          "strong_right_to_wrong": 0
+        },
+        "dev_1.5b_no_scaffold": {
+          "strong_wrong_to_right": 2,
+          "strong_right_to_wrong": 0
+        }
+      }
+    },
+    "grpo_train_eval_id_overlap": [],
+    "canonical_ast_duplicates_ignoring_function_names": [],
+    "base_generation_config": {
+      "bos_token_id": 151643,
+      "pad_token_id": 151643,
+      "do_sample": true,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "repetition_penalty": 1.1,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "transformers_version": "4.37.0"
+    },
+    "score_check_limit": "Same limited evaluators plus exact-integer correction for HumanEval, not full official benchmark or independent human assessment"
+  },
+  "repair_only_delta_cpu": {
+    "kind": "READ_ONLY_CPU_DELTA_RECHECK",
+    "python": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+    "unique_outputs": 259,
+    "elapsed_seconds": 20.66059644613415,
+    "counts": {
+      "results/step4_repair_only_1.5b/eval_he_episodes.jsonl": {
+        "repair_only_grpo_1.5b": {
+          "n": 60,
+          "old_first": 21,
+          "new_first": 21,
+          "old_final": 28,
+          "new_final": 28
+        }
+      },
+      "results/step4_repair_only_1.5b/eval_mbpp_episodes.jsonl": {
+        "repair_only_grpo_1.5b": {
+          "n": 120,
+          "old_first": 59,
+          "new_first": 59,
+          "old_final": 67,
+          "new_final": 67
+        }
+      }
+    },
+    "changes": [],
+    "limit": "Same limited scoring family, not independent human or complete official benchmark validation"
+  },
+  "prior_eval_files_unchanged": true,
+  "discarded_audit_attempt": {
+    "original_receipt": "gemini-review-update-cpu.json",
+    "status": "INVALID_NOT_USED",
+    "reason": "System Python lacked NumPy; MBPP runtime failures. Corrected by using the original Python 3.11 venv. Invalid receipt retained outside Git; no invalid scores used."
+  },
+  "supported": [
+    "All three trained branches outperform the untrained checkpoint in point estimates on this fixed 180-task evaluation",
+    "Mixed recipe has the highest observed aggregate accuracy: 110/180 versus 75/180 base, 97/180 draft-only and 95/180 repair-only",
+    "Repair-only has the highest observed conditional weak-repair rate and lowest copy rate; its final accuracy is lower than mixed",
+    "Mixed and repair-only have similar update counts and training wall time; extra mixed-vs-repair gain cannot simply be described as more updates or longer recorded training"
+  ],
+  "limits": [
+    "Single training seed and repeatedly consulted evaluation tasks; no fresh final confirmation",
+    "Mixture vs draft p=0.07245; mixture vs repair p=0.03154 unadjusted. No demonstrated superiority to both under a joint confirmatory family",
+    "Conditional repair/copy rates use different model-dependent failure pools, so they do not identify feedback-utilization effects on common errors",
+    "Original six-candidate training rollouts and individual rewards are not stored in the available training logs",
+    "All recipe arms match 226 groups of six candidates; this is not full token or GPU-time matching. Draft-only training is substantially shorter"
+  ],
+  "independent_human_scoring": "NOT_PERFORMED; CPU same-grader rechecks do not establish scoring independence"
+}

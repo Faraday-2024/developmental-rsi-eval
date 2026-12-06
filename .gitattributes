@@ -4,3 +4,6 @@
 *.bundle binary
 evidence/EXP-001/full-v4/summary.csv -text
 evidence/CPU-AUDIT/exp001-v1/** -text
+# Preserve captured Gemini source bytes, including original newlines/EOF whitespace.
+research/gemini_playbook_snapshot/src/** -text -whitespace
+research/gemini_playbook_snapshot/ORIGINAL_README.md -text -whitespace

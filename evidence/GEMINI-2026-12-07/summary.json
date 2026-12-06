@@ -1,0 +1,159 @@
+{
+  "schema": "reviewed-training-progress-v1",
+  "captured_utc": "2026-12-06T17:00:15.234168+00:00",
+  "scope": "Exploratory single-seed completed runs; no new generation for publication",
+  "table": {
+    "base_1.5b_diag": {
+      "n": 180,
+      "unique": 180,
+      "first": 69,
+      "final": 75,
+      "mbpp": 51,
+      "he": 24,
+      "weak_initial_errors": 84,
+      "weak_repaired": 9,
+      "copied": 16
+    },
+    "dev_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 99,
+      "final": 110,
+      "mbpp": 78,
+      "he": 32,
+      "weak_initial_errors": 70,
+      "weak_repaired": 14,
+      "copied": 10
+    },
+    "draft_only_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 87,
+      "final": 97,
+      "mbpp": 73,
+      "he": 24,
+      "weak_initial_errors": 77,
+      "weak_repaired": 15,
+      "copied": 25
+    },
+    "repair_only_grpo_1.5b": {
+      "n": 180,
+      "unique": 180,
+      "first": 80,
+      "final": 95,
+      "mbpp": 67,
+      "he": 28,
+      "weak_initial_errors": 79,
+      "weak_repaired": 21,
+      "copied": 5
+    }
+  },
+  "pairs": {
+    "dev_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 43,
+      "lost": 8,
+      "delta": 0.19444444444444445,
+      "p": 6.867117736675254e-7
+    },
+    "draft_only_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 36,
+      "lost": 14,
+      "delta": 0.12222222222222222,
+      "p": 0.0026021714567221466
+    },
+    "repair_only_grpo_1.5b_vs_base": {
+      "n": 180,
+      "gained": 30,
+      "lost": 10,
+      "delta": 0.1111111111111111,
+      "p": 0.0022214337732293643
+    },
+    "mixed_vs_draft": {
+      "n": 180,
+      "gained": 29,
+      "lost": 16,
+      "delta": 0.07222222222222222,
+      "p": 0.07245426016254441
+    },
+    "mixed_vs_repair": {
+      "n": 180,
+      "gained": 29,
+      "lost": 14,
+      "delta": 0.08333333333333333,
+      "p": 0.03153949735315109
+    }
+  },
+  "training": {
+    "mixed": {
+      "total_steps": 226,
+      "total_updates": 178,
+      "skipped_zero_var": 48,
+      "mean_kl": 0.01546,
+      "final_20_repair_strong_rate": 0.1833,
+      "final_20_copy_rate": 0.05,
+      "train_seconds": 2032.42
+    },
+    "draft_only": {
+      "total_steps": 226,
+      "total_updates": 155,
+      "skipped_zero_var": 71,
+      "mean_kl": 0.06536,
+      "final_20_repair_strong_rate": 0,
+      "final_20_copy_rate": 0,
+      "train_seconds": 1057.1
+    },
+    "repair_only": {
+      "total_steps": 226,
+      "total_updates": 179,
+      "skipped_zero_var": 47,
+      "mean_kl": 0.01841,
+      "final_20_repair_strong_rate": 0.1417,
+      "final_20_copy_rate": 0.0333,
+      "train_seconds": 2234.62
+    }
+  },
+  "conditional_repair_warning": "Different model-dependent initial failure subsets; not a paired causal repair comparison",
+  "existing_exact_initial_failure_subset": {
+    "dev_grpo_1.5b": {
+      "same_failed_first_code_and_feedback": 0,
+      "candidate_strong_final": 0,
+      "base_strong_final": 0,
+      "paired": null,
+      "warning": "Post-hoc subset; model-dependent first outputs select membership. Not a representative fixed-failure-bank experiment."
+    },
+    "draft_only_grpo_1.5b": {
+      "same_failed_first_code_and_feedback": 1,
+      "candidate_strong_final": 0,
+      "base_strong_final": 0,
+      "paired": {
+        "n": 1,
+        "gained": 0,
+        "lost": 0,
+        "delta": 0,
+        "p": 1
+      },
+      "warning": "Post-hoc subset; model-dependent first outputs select membership. Not a representative fixed-failure-bank experiment."
+    },
+    "repair_only_grpo_1.5b": {
+      "same_failed_first_code_and_feedback": 7,
+      "candidate_strong_final": 1,
+      "base_strong_final": 0,
+      "paired": {
+        "n": 7,
+        "gained": 1,
+        "lost": 0,
+        "delta": 0.14285714285714285,
+        "p": 1
+      },
+      "warning": "Post-hoc subset; model-dependent first outputs select membership. Not a representative fixed-failure-bank experiment."
+    }
+  },
+  "illustrative_multiple_comparison_check": {
+    "smallest_unadjusted": 0.03153949735315109,
+    "smallest_holm_adjusted": 0.06307899470630218,
+    "other_unadjusted": 0.07245426016254441,
+    "note": "Illustrative if the two mixture-vs-single comparisons form the primary family; no retrospective declaration of preregistration."
+  }
+}
