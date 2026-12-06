@@ -1,5 +1,7 @@
 # Developmental RSI 研究状态
 
+2026-12-06最新准入决定：**STOP当前经验复评独立提案**。上轮仅分配的一次静态资产/决策价值核查已完成，HOLD关闭。现有资产未确认形成合格的同源改进器前后状态、固定经验、旧估值/访问历史与独立目标；现方案也尚未提出区别于已有探索、持续更新及重启的实质新增方法或机制预测。[决定与范围](reviews/DRSI-revaluation-admission-v1.md)、[自审](reviews/DRSI-revaluation-admission-v1-review.json)、[资产及条件性算术](../evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json)已归档。没有证明全网无资产、协议完全重复或成本不可承受；不延长为补历史、搭执行器或等卡项目。新增实验调用/SSH/GPU/训练/付费推理及真实分配均为0。当前真实实验队列为空；旧249/4800、待独立评分确认和各项STOP保持。以下保留各阶段历史判断，不构成新的运行授权。
+
 2026-12-06新增方向筛选完成：淘汰一般使用率诊断、诊断后直接修补及普通经验价值漂移；仅将[自更新后的额外复评是否划算](proposals/developmental_rsi_revaluation_candidate_2026-12-06.md)保留为HOLD决策问题，未确认创新性或运行准备。已核查原始近邻及MemRL固定源码，保留正常探索/持续更新，不能通过弱化参照制造损失。[自审](reviews/DRSI-revaluation-candidate-v1-review.json)仍为真实REVISE：完整改进器前后状态、经验与旧评分、独立目标、精度和全成本未绑定；下一步仅一次静态资产/具体决策的GO/STOP核查，不扩平台。真实实验队列仍为空，本轮新增模型/SSH/GPU/训练/付费推理为0，旧STOP和历史证据保留。
 
 2026-12-06选择信号候选筛选完成，**STOP当前独立立项**。已核对STOP、HGM、Waiting for Gödel和AIDE²的具体元效用、后代潜力、编辑优势选择及共同起点外层比较；官方源码仅静态阅读。简单改变选择目标或提高一层递归测量尚不足以形成新增预测，但也未证明所有精确二阶选择对照均已完成。[问题卡及成本边界](proposals/developmental_rsi_selection_signal_screen_2026-12-06.md)、[原始来源记录](related_work/selection_signal_sources_2026-12-06.json)、[自审](reviews/DRSI-selection-signal-screen-v1-review.json)已保存。本轮不写执行器、不占GPU、不连接SSH，新增实验推理及真实预算均为0；旧实验与此前STOP决定继续保留。缺少有价值的新增机制假设是当前研究准入问题，不以修接口或拿到卡解决。

@@ -1,0 +1,89 @@
+{
+  "review_id": "DRSI-revaluation-admission-v1-review",
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "Codex self-review; not an independent scientific or scoring confirmation",
+  "base_commit": "bed483878d242d513b2a2b36297fd1b101ac0e41",
+  "decision": "STOP_CURRENT_STANDALONE_REVALUATION_PROPOSAL",
+  "bounded_review_complete": true,
+  "supersedes_current_HOLD_in": "docs/reviews/DRSI-revaluation-candidate-v1-review.json",
+  "artifacts_sha256_normalized_LF": {
+    "docs/reviews/DRSI-revaluation-admission-v1.md": "a16f0ae568edd573b9d50286857e4f08749cadfde07b95fd1c64c9361688ddcd",
+    "evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json": "17e614c26b776f73be6608df3c8c7fd54e98b41eaf3af1c30852b8a97b762c5a"
+  },
+  "findings": [
+    {
+      "id": "RA1",
+      "severity": "critical_for_execution",
+      "finding": "No complete eligible common-history improver pair, frozen experiences, historical values/access logs and independent targets confirmed within the bounded audited scope",
+      "disposition": "Closed by stopping this proposal, not repaired and not proof of global asset absence"
+    },
+    {
+      "id": "RA2",
+      "severity": "critical_for_standalone_investment",
+      "finding": "The current update-triggered reevaluation intervention does not specify a material additional method or mechanism prediction over existing exploration, ordinary updates and restart controls",
+      "disposition": "No standalone implementation or model pilot; exact duplicate protocol and general impossibility are not claimed"
+    },
+    {
+      "id": "RA3",
+      "severity": "critical_for_execution",
+      "finding": "Acquisition, precision, actual policy comparison and complete model/runtime/token/resource cost are unbound",
+      "disposition": "Allocation remains zero; missing histories would be a new study, not a loader remediation. Unknown cost is not proof of unaffordability"
+    },
+    {
+      "id": "RA4",
+      "severity": "evidence_integrity",
+      "finding": "A missing README is not a missing MemRSI repository; a failed old GitHub link is not absence of Live-Evo releases",
+      "disposition": "Corrected with fixed MemRSI tree and project-linked Live-Evo public skill description. No package installed or remote instructions executed"
+    },
+    {
+      "id": "RA5",
+      "severity": "interpretation",
+      "finding": "Known EMA/exploration arithmetic and a four-cell effect check do not establish real starvation, causal utility, power or a budget benefit",
+      "disposition": "All figures labeled conditional/hypothetical; unchanged tasks, strong updates/exploration and role-appropriate improver endpoints required"
+    },
+    {
+      "id": "RA6",
+      "severity": "scope_limit",
+      "finding": "MOV-Evol v1 supplementary assets were declared on the primary page but their payloads were not inspected; online self-correction is a registered extension",
+      "disposition": "No exhaustive asset claim, reproduction claim or assertion that the precise current study has already been done"
+    }
+  ],
+  "checks": {
+    "evidence_json_parses": true,
+    "prior_source_report_LF_hash_matches": true,
+    "fixed_MemRSI_project_page_raw_hash_matches": true,
+    "analytic_threshold_minimality_and_job_counts_checked": true,
+    "report_relative_links_resolve": 2,
+    "selected_children_not_misrepresented_as_independent_complete_histories": true,
+    "raw_reward_Q_not_equated_with_causal_tau": true,
+    "ordinary_exploration_and_online_updates_not_disabled": true,
+    "optional_Q_filter_not_asserted_active_in_default_or_paper_run": true,
+    "one_source_pair_not_population_precision": true,
+    "extra_external_final_cost_separated_from_per_product_scoring": true
+  },
+  "validation_scope": "JSON, LF hashes, local links, conditional arithmetic and documentation-only diff checks; no model/mock execution or repeated full CI",
+  "execution_disposition": {
+    "current_real_experiment_queue_empty": true,
+    "real_protocol_or_approval_created": false,
+    "new_allocation": 0,
+    "new_experimental_model_calls": 0,
+    "new_ssh_connections": 0,
+    "new_gpu_hours": 0,
+    "new_training_steps": 0,
+    "new_paid_inference_api_spending": 0,
+    "upstream_or_skill_code_executed": false,
+    "new_model_or_benchmark_payload_downloads": false,
+    "next_executor_compatibility_or_archive_phase_allocated": false
+  },
+  "preserved": {
+    "Developmental_RSI_objective_and_assets": true,
+    "prior_N1_lineage_selector_STOPs": true,
+    "old_RSI_model_calls": 249,
+    "old_EXP001_model_calls": 4800,
+    "independent_EXP001_scoring_confirmation": "PENDING",
+    "runtime_code_and_historical_labels_results_approvals": "UNCHANGED",
+    "history_rewrite": false
+  },
+  "reentry_condition": "A materially substantiated additional method/mechanism prediction, eligible acquired states, necessary intervention, independent evaluation, precision and full cost; a new link, GPU, model, benchmark or renamed selector alone does not reopen the proposal"
+}

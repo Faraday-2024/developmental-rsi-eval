@@ -2,6 +2,8 @@
 
 本项目研究任务能力、自我监控、错误诊断、反馈利用、保持/迁移与后续改进能力之间的关系，不预设固定发展阶梯。总体约束见[研究章程](docs/RESEARCH_CHARTER.md)。
 
+2026-12-06准入核查完成：**关闭当前“自更新后经验复评”独立提案（STOP）**，覆盖下文较早的HOLD排期。[资产、判别价值及成本审查](docs/reviews/DRSI-revaluation-admission-v1.md)确认：本次范围内尚未绑定合格的完整状态/经验/旧估值组合，现方案相对已有探索、在线更新和重启方法的新增主张也不足。补造缺失历史将成为另一项未定精度与全成本的实验，因此不进入实现。已纠正失效链接与仓库不存在的混淆，并记录新近邻的实际阅读边界；未断言精确协议已被完成或RSI不可行。[自审](docs/reviews/DRSI-revaluation-admission-v1-review.json)及[静态核算](evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json)已保存。新增模型调用/SSH/GPU/训练/付费推理为0；当前没有获准可运行的新实验，历史资产和总目标保留。以下为各阶段当时记录。
+
 2026-12-06方向收敛：本轮只保留[自更新后经验复评的条件性问题](docs/proposals/developmental_rsi_revaluation_candidate_2026-12-06.md)：正常在线评分与已有探索是否已经足够，额外复评能否值得其总成本。**HOLD选题，真实准入REVISE、预算0**。[自审](docs/reviews/DRSI-revaluation-candidate-v1-review.json)明确：价值随执行者变化、重启验证本身已有解释，不作为新贡献；固定四格也不能独自证明选择反馈造成损失。完整状态/经验/旧评分、精度和实际预算尚未绑定，仅继续一次静态资产与决策价值准入核查。旧三个STOP及历史数据保持，新增模型调用0。
 
 2026-12-06候选筛选：**“按当前成绩还是后继改进能力选择”暂不作为独立新实验立项**。已核查STOP、HGM、Waiting for Gödel与AIDE²的具体方法，并静态查看两个官方实现；一般元效用/后代潜力选择已有研究，额外嵌套一层尚未形成足够的新增预测。[问题卡](docs/proposals/developmental_rsi_selection_signal_screen_2026-12-06.md)区分Q0/Q1/Q2、必要对照、成本与结果决策；[自审结论STOP](docs/reviews/DRSI-selection-signal-screen-v1-review.json)。未证明所有精确对照已做或高阶选择无用；新增真实预算和调用均为0，不进入实现或试跑。原始证据与历史记录保持不变。
