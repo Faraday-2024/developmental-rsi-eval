@@ -1,0 +1,18 @@
+{
+  "origin": "REAL_MODEL_PILOT",
+  "status": "COMPLETED",
+  "started_utc": "2026-12-06T11:02:41.438696+00:00",
+  "config_sha256": "bc43f919326308bd5a1d3745f2b138cacfff8b763a70f4b7f5f7e96458c24c76",
+  "gpu": "GPU-bdaea6c9-cc81-79c4-7888-68c9de452ca8, NVIDIA GeForce RTX 4090 D",
+  "weight_sha256": {
+    "model-00001-of-00004.safetensors": "a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7",
+    "model-00002-of-00004.safetensors": "f5d25a2772cb825164a2a2c0fb6d51a87e282abf21e4dd75bc5cfb3cd0ea6185",
+    "model-00003-of-00004.safetensors": "8efdec4c1bc12317ae1a38dc42b595ce777738a64deea3fcb8a0a91381bcdfd5",
+    "model-00004-of-00004.safetensors": "1a72d403cdf0c1ec3cb7f289f17b394a01e64394c2e9b3c0f94dbce3faf879bd"
+  },
+  "timeout_self_check_returncode": 124,
+  "remaining_seconds": 2986,
+  "exit_code": 0,
+  "controller_wall_seconds": 249.27630685735494,
+  "finished_utc": "2026-12-06T11:06:50.715065+00:00"
+}

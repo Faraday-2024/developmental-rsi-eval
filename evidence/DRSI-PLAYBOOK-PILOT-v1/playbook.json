@@ -1,0 +1,34 @@
+{
+  "raw_rule_count": 3,
+  "consolidated_rules": [
+    {
+      "when": "when determining if a number is prime, ensure that the edge cases are handled correctly, especially for small numbers.",
+      "rule": "Handle edge cases for small numbers explicitly in the prime-checking function to avoid incorrect classifications.",
+      "anti_pattern": "Failing to handle edge cases for small numbers can result in incorrect prime classifications, leading to wrong answers."
+    },
+    {
+      "when": "when dealing with sequences that have conditional logic based on the parity of the index, carefully handle the transition points between different cases.",
+      "rule": "For sequences with conditional logic based on the parity of the index, ensure that the conditions are correctly applied and that the sequence is built up in a way that respects these conditions.",
+      "anti_pattern": "Do not mix up the conditions or the order of operations, especially when transitioning from one condition to another, as this can lead to incorrect values or errors."
+    },
+    {
+      "when": "When processing strings for palindrome checks, ensure all characters are considered, including case sensitivity and non-alphanumeric characters.",
+      "rule": "Normalize the string by removing or ignoring non-alphanumeric characters and converting to a consistent case before comparison.",
+      "anti_pattern": "Directly comparing the string with its reversed version without preprocessing can lead to incorrect results due to case sensitivity or ignored characters."
+    }
+  ],
+  "raw_traces": [
+    {
+      "task_id": "HumanEval/127",
+      "snippet": "[Failure example] Initial attempt failed public tests: status=WRONG_ANSWER (6/8 passed) | kind=wrong_answer | args=[[-1, 1], [0, 4]] | expected='NO' | actual='YES'; Final attempt still failed: status=WRONG_ANSWER (6/8 passed) | kind=wrong_answer | args=[[-1, 1], [0, 4]] | expected='NO' | actual='YES'\nCode snippet: def is_prime(n):\n    if n <= 1:\n        return False\n    if n <= 3:\n        return True\n    if n % 2 == 0 or n % 3 == 0:\n        return False\n    i = 5\n    while i * i <= n:\n        if n % i == 0 or n % (i + 2) == 0:\n   "
+    },
+    {
+      "task_id": "HumanEval/130",
+      "snippet": "[Failure example] Initial attempt failed public tests: status=RUNTIME_FAIL (2/10 passed) | kind=runtime_error | args=[3] | expected=[1, 3, 2.0, 8.0] | error=IndexError: list index out of range; Final attempt still failed: status=WRONG_ANSWER (0/10 passed) | kind=wrong_answer | args=[3] | expected=[1, 3, 2.0, 8.0] | actual=[3, 3, 2, 6]\nCode snippet: def tri(n):\n    if n < 0:\n        raise ValueError('n must be a non-negative integer')\n    if n == 0:\n        return [1]\n    if n == 1:\n        return [1, 3]\n    sequence = [1, 3]\n    for i in range(2, n + 1):\n        if"
+    },
+    {
+      "task_id": "HumanEval/48",
+      "snippet": "[Failure example] Passed basic tests, but FAILED hidden edge-case tests: status=WRONG_ANSWER (14/16 passed) | kind=wrong_answer | args=['12zZ21'] | expected=False | actual=True\nCode snippet: def is_palindrome(text: str):\n    \"\"\"\n    Checks if given string is a palindrome\n    >>> is_palindrome('')\n    True\n    >>> is_palindrome('aba')\n    True\n    >>> is_palindrome('aaaaa')\n    True\n    >>> is_palindrome('zbc"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "DRSI-PLAYBOOK-PILOT-v1",
+  "status": "PASS_BOUNDED_ENGINEERING_PILOT",
+  "reviewer": "implementer self-review, NOT independent",
+  "config_sha256": "bc43f919326308bd5a1d3745f2b138cacfff8b763a70f4b7f5f7e96458c24c76",
+  "unchanged_experiment_base": "6c1b795cf2c8af729b571086cb0751eb69b95b20",
+  "gpu": "4090 D 24564MiB CUDA and BF16 available",
+  "cpu_evidence": "../../evidence/DRSI-PLAYBOOK-PREP-v1/cpu_checks.json",
+  "controls": [
+    "cold_start",
+    "matched_raw_trace",
+    "dev_playbook"
+  ],
+  "limits": {
+    "calls": 176,
+    "output_tokens": 173824,
+    "deadline_utc": "2026-12-06T11:53:00+00:00",
+    "scope": "10 acquisition + 15 disjoint paired tasks; up to three turns; frozen weights"
+  },
+  "known_limits": [
+    "Only 15 paired tasks; exploratory statistics, no absence proof",
+    "Raw trace CHARACTER matched only; generic prompting and information-quality explanations remain",
+    "Public HumanEval may be in pretraining; reduced evaluator is not official EvalPlus",
+    "No weight learning, longitudinal development, physical transfer or recursive improvement measured",
+    "GPU throughput/peak not measured until this first real execution"
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2308.10144",
+      "role": "existing experience extraction method; abstract/method overview previously checked, abstract rechecked today"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.07952",
+      "role": "existing adaptive memory route; abstract checked, no novelty claim"
+    }
+  ],
+  "authorization": {
+    "researcher_instruction": "4090已就绪；费用/时长追问后答：你就做就行了，不用管这些",
+    "monetary_cap": null,
+    "price_unknown_accepted": true,
+    "agent_time_cap": "one hour including preparation; no retries or additional runs"
+  },
+  "stop": [
+    "no usable rules",
+    "context overflow / GPU OOM / evaluator or model failure",
+    "absolute deadline",
+    "completion of fixed comparisons"
+  ],
+  "decision": "Run exactly once for local applicability; preserve failed/partial output and stop. Do not tune prompts or data after results."
+}

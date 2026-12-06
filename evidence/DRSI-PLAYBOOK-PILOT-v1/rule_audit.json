@@ -1,0 +1,33 @@
+{
+  "reviewer_role": "implementer post-hoc case analysis; NOT independent review",
+  "no_new_model_calls": true,
+  "source": "calls.jsonl.gz stage1_extract messages and original stage1 episode archive",
+  "items": [
+    {
+      "task_id": "HumanEval/127",
+      "rule_index": 1,
+      "verdict": "UNSUPPORTED_ATTRIBUTION_FOR_RECORDED_FAILURE",
+      "evidence": "For intersection [-1,1] and [0,4], the recorded expected answer is NO and output YES. Generated code uses end-start+1: 2 instead of interval distance 1; its prime helper already handles 0,1,2,3 explicitly.",
+      "rule_issue": "Rule blames prime-number edge cases rather than the shown interval-length off-by-one. This rule does not specify the correction needed by this recorded failure."
+    },
+    {
+      "task_id": "HumanEval/130",
+      "rule_index": 2,
+      "verdict": "NON_SPECIFIC_REPAIR_NOT_VALIDATED",
+      "evidence": "Initial sequence implementation reads sequence[i] before that position exists; final public-test output also has incorrect base values.",
+      "rule_issue": "Rule says apply parity conditions/build order correctly, without an executable recurrence or initial-value correction. Not classified as logically false, and no successful repair is established."
+    },
+    {
+      "task_id": "HumanEval/48",
+      "rule_index": 3,
+      "verdict": "CONTRADICTS_RECORDED_FEEDBACK",
+      "evidence": "Input 12zZ21 has expected False and observed True after text.lower(); case folding is the visible error in this case.",
+      "rule_issue": "Extracted rule recommends case normalization and removing non-alphanumeric characters; case normalization repeats the demonstrated mistake. No post-hoc rule was substituted."
+    }
+  ],
+  "limits": [
+    "Three selected acquisition failures, not an estimate of general diagnosis accuracy",
+    "Descriptions are post-hoc, not independently adjudicated",
+    "No causal claim that these rule defects caused all evaluation failures"
+  ]
+}

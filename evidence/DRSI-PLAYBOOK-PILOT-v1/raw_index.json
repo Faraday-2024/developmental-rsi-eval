@@ -1,0 +1,47 @@
+{
+  "task_id": "DRSI-PLAYBOOK-PILOT-v1",
+  "origin": "REAL_MODEL",
+  "archive_sha256": "4c99ecdcc0b94824f0608628ce6e523ad726ff83a01218a99dd9a0443698b5c8",
+  "archive_bytes": 41066,
+  "full_raw_local": "C:\\Users\\86188\\.codex\\.chatgpt-projects\\g-p-6ad783e527888191b67c83d739d5ae38\\deliverables\\Developmental-RSI-backup\\DRSI-PLAYBOOK-PILOT-v1.tar.gz",
+  "full_raw_remote": "/root/rivermind-data/DRSI-PLAYBOOK-PILOT-v1.tar.gz",
+  "full_raw_content": "Original requests/events, episode grades and outputs, manifests, controller state/log, post-hoc recheck; untouched archive",
+  "committed_calls": "calls.jsonl.gz contains every completed model request/response and the feedback visible to the model; full held-out grading details remain in the raw archive",
+  "calls_uncompressed_sha256": "5ec42a742f023f38a179e50a123e1f1e0bd2a2fc94884bf59cf68588f833428f",
+  "caller": {
+    "status": "PASS",
+    "real_model_calls": 72,
+    "paired_episodes": 45,
+    "same_grader_cpu_rechecks": 90,
+    "independent_review": false,
+    "meaning": "Request/output chain, fixed split, cost and recomputed summaries agree; 90 rechecks use the same frozen grader, not an independent assessment.",
+    "config_sha256": "bc43f919326308bd5a1d3745f2b138cacfff8b763a70f4b7f5f7e96458c24c76",
+    "files_sha256": {
+      "calls.jsonl": "5ec42a742f023f38a179e50a123e1f1e0bd2a2fc94884bf59cf68588f833428f",
+      "manifest.json": "df71d791e969f96f05310c8f58f396323c753fc002a8578344db469757e7a7b8",
+      "playbook.json": "ef7119ec7a8bb0425d05ffeec67ec5ca4b6325c4a088c31d711b3ef5b5c131f8",
+      "report.md": "ef1a577ff180ac37d9c2c3c1e53e8e32c2e9c2b017b860a20eb3062a7625f317",
+      "requests.jsonl": "ea394c16537696c7ecf95ad350dffce8e872b6726daa53ea53340041bbf8e61d",
+      "stage1_episodes.jsonl": "4e643d3c91feda5123861356900557b099826baf4eed013069e6f63e4609ea4b",
+      "stage2_episodes.jsonl": "06c514654163951641b447b56214f3a303905445506d08f69331956f06a5ded3",
+      "summary.json": "85c4718d4ba97c72af9ef9c8279269baee8982b1bd449c63353b0bfbb377cf15"
+    }
+  },
+  "environment": {
+    "head": "6c1b795cf2c8af729b571086cb0751eb69b95b20",
+    "status": "",
+    "env": {
+      "python": "3.11.13 | packaged by conda-forge | (main, Jun  4 2025, 14:48:23) [GCC 13.3.0]",
+      "torch": "2.8.0+cu128",
+      "transformers": "4.57.1",
+      "cuda_available": true,
+      "gpu": "NVIDIA GeForce RTX 4090 D",
+      "bf16": true
+    },
+    "gpu_processes": ""
+  },
+  "gpu_processes_after_audit": "",
+  "peak_pytorch_allocated_bytes": 15420529152,
+  "peak_pytorch_allocated_gib": 14.361486911773682,
+  "cost_status": "Platform rental price unknown as accepted by researcher; no paid API or training; process exit does not report a platform shutdown"
+}

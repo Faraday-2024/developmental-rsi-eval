@@ -1,0 +1,83 @@
+{
+  "task_id": "DRSI-PLAYBOOK-PILOT-v1",
+  "code_base": "6c1b795cf2c8af729b571086cb0751eb69b95b20",
+  "run_dir": "/root/rivermind-data/developmental-rsi-eval/results/DRSI-PLAYBOOK-PILOT-v1",
+  "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "stage1": 10,
+  "stage2": 15,
+  "max_turns": 3,
+  "arms": [
+    "cold_start",
+    "matched_raw_trace",
+    "dev_playbook"
+  ],
+  "max_calls": 176,
+  "max_output_tokens": 173824,
+  "whole_turn_deadline_utc": "2026-12-06T11:53:00+00:00",
+  "gpu_uuid": "GPU-bdaea6c9-cc81-79c4-7888-68c9de452ca8",
+  "hostname": "jupyter-c1sxe0uk4h9eee58",
+  "ssh_port": 30162,
+  "code_sha256": {
+    "src/experience_playbook/backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+    "src/experience_playbook/dataset.py": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+    "src/experience_playbook/experiment.py": "bee5d8060884f1303a375950075d703e1c78ba84846a28761f96c7dd78c501f7",
+    "src/experience_playbook/playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+    "src/experience_playbook/sandbox.py": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+    "src/experience_playbook/__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+    "scripts/playbook_pilot_run.py": "90f3082ea75defa793e57c0f7de40e8d11b6cd4081a1ea1e670bd9cfd5724223"
+  },
+  "data_identity": {
+    "version": "playbook-preparation-v1",
+    "archive_sha256": "91486741f1627101021fbe50523df08eebb5b0bf5e804b633dcd5ca3c14dbd2f",
+    "grader_sha256": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+    "preparer_sha256": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+    "seed": 20261206,
+    "stage1_size": 10,
+    "stage2_size": 15,
+    "max_plus_cases": 15
+  },
+  "splits": {
+    "stage1": [
+      "HumanEval/127",
+      "HumanEval/19",
+      "HumanEval/130",
+      "HumanEval/48",
+      "HumanEval/78",
+      "HumanEval/101",
+      "HumanEval/62",
+      "HumanEval/116",
+      "HumanEval/137",
+      "HumanEval/25"
+    ],
+    "stage2": [
+      "HumanEval/82",
+      "HumanEval/140",
+      "HumanEval/87",
+      "HumanEval/76",
+      "HumanEval/147",
+      "HumanEval/44",
+      "HumanEval/121",
+      "HumanEval/17",
+      "HumanEval/51",
+      "HumanEval/96",
+      "HumanEval/42",
+      "HumanEval/107",
+      "HumanEval/157",
+      "HumanEval/150",
+      "HumanEval/88"
+    ]
+  },
+  "weight_sizes": {
+    "model-00001-of-00004.safetensors": 3945441440,
+    "model-00002-of-00004.safetensors": 3864726352,
+    "model-00003-of-00004.safetensors": 3864726424,
+    "model-00004-of-00004.safetensors": 3556377672
+  },
+  "authorization": {
+    "researcher_instruction": "4090已就绪；费用/时长追问后答：你就做就行了，不用管这些",
+    "monetary_cap": null,
+    "price_unknown_accepted": true,
+    "agent_time_cap": "one hour including preparation; no retries or additional runs"
+  },
+  "scientific_scope": "engineering applicability pilot; no new RSI/mechanism claim"
+}

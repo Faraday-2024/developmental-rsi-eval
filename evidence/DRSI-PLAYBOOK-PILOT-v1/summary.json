@@ -1,0 +1,221 @@
+{
+  "is_mock": false,
+  "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu_name": "NVIDIA GeForce RTX 4090 D",
+  "mode": "smoke",
+  "stage1_count": 10,
+  "stage2_count": 15,
+  "max_turns": 3,
+  "playbook_rule_count": 3,
+  "playbook_chars": 1426,
+  "raw_trace_chars": 1426,
+  "wall_seconds": 220.93,
+  "arm_metrics": {
+    "cold_start": {
+      "n": 15,
+      "weak_turn0_pass_rate": 0.8,
+      "weak_final_pass_rate": 0.8,
+      "strong_turn0_pass_rate": 0.7333,
+      "strong_final_pass_rate": 0.7333,
+      "weak_to_strong_gap": 0.0667,
+      "repair_conversion_weak": 0.0,
+      "repair_conversion_strong": 0.0,
+      "failed_turn0_weak_count": 3,
+      "repaired_weak_count": 0,
+      "mean_turns": 1.4,
+      "total_input_tokens": 6591,
+      "total_output_tokens": 4007,
+      "total_latency_s": 74.29
+    },
+    "matched_raw_trace": {
+      "n": 15,
+      "weak_turn0_pass_rate": 0.9333,
+      "weak_final_pass_rate": 0.9333,
+      "strong_turn0_pass_rate": 0.8,
+      "strong_final_pass_rate": 0.8,
+      "weak_to_strong_gap": 0.1333,
+      "repair_conversion_weak": 0.0,
+      "repair_conversion_strong": 0.0,
+      "failed_turn0_weak_count": 1,
+      "repaired_weak_count": 0,
+      "mean_turns": 1.133,
+      "total_input_tokens": 12437,
+      "total_output_tokens": 1806,
+      "total_latency_s": 34.46
+    },
+    "dev_playbook": {
+      "n": 15,
+      "weak_turn0_pass_rate": 0.9333,
+      "weak_final_pass_rate": 0.9333,
+      "strong_turn0_pass_rate": 0.8,
+      "strong_final_pass_rate": 0.8,
+      "weak_to_strong_gap": 0.1333,
+      "repair_conversion_weak": 0.0,
+      "repair_conversion_strong": 0.0,
+      "failed_turn0_weak_count": 1,
+      "repaired_weak_count": 0,
+      "mean_turns": 1.133,
+      "total_input_tokens": 8617,
+      "total_output_tokens": 2300,
+      "total_latency_s": 43.16
+    }
+  },
+  "paired_comparisons": {
+    "dev_playbook_vs_cold_start": {
+      "strong_final_pass": {
+        "mean_diff": 0.0667,
+        "ci95": [
+          0.0,
+          0.2
+        ],
+        "only_first_passed": 1,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "strong_turn0_pass": {
+        "mean_diff": 0.0667,
+        "ci95": [
+          0.0,
+          0.2
+        ],
+        "only_first_passed": 1,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "weak_final_pass": {
+        "mean_diff": 0.1333,
+        "ci95": [
+          0.0,
+          0.3333
+        ],
+        "only_first_passed": 2,
+        "only_second_passed": 0,
+        "mcnemar_p": 0.5
+      },
+      "weak_turn0_pass": {
+        "mean_diff": 0.1333,
+        "ci95": [
+          0.0,
+          0.3333
+        ],
+        "only_first_passed": 2,
+        "only_second_passed": 0,
+        "mcnemar_p": 0.5
+      },
+      "turns_used": {
+        "mean_diff": -0.2667,
+        "ci95": [
+          -0.6667,
+          0.0
+        ]
+      }
+    },
+    "dev_playbook_vs_matched_raw_trace": {
+      "strong_final_pass": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "only_first_passed": 0,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "strong_turn0_pass": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "only_first_passed": 0,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "weak_final_pass": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "only_first_passed": 0,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "weak_turn0_pass": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "only_first_passed": 0,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "turns_used": {
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "matched_raw_trace_vs_cold_start": {
+      "strong_final_pass": {
+        "mean_diff": 0.0667,
+        "ci95": [
+          0.0,
+          0.2
+        ],
+        "only_first_passed": 1,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "strong_turn0_pass": {
+        "mean_diff": 0.0667,
+        "ci95": [
+          0.0,
+          0.2
+        ],
+        "only_first_passed": 1,
+        "only_second_passed": 0,
+        "mcnemar_p": 1.0
+      },
+      "weak_final_pass": {
+        "mean_diff": 0.1333,
+        "ci95": [
+          0.0,
+          0.3333
+        ],
+        "only_first_passed": 2,
+        "only_second_passed": 0,
+        "mcnemar_p": 0.5
+      },
+      "weak_turn0_pass": {
+        "mean_diff": 0.1333,
+        "ci95": [
+          0.0,
+          0.3333
+        ],
+        "only_first_passed": 2,
+        "only_second_passed": 0,
+        "mcnemar_p": 0.5
+      },
+      "turns_used": {
+        "mean_diff": -0.2667,
+        "ci95": [
+          -0.6667,
+          0.0
+        ]
+      }
+    }
+  },
+  "inference_status": "EXPLORATORY_UNADJUSTED_MULTIPLE_COMPARISONS",
+  "repair_conversion_warning": "Arm-specific failure subsets; not a paired causal repair effect",
+  "whole_run_cost": {
+    "calls": 72,
+    "input_tokens": 34077,
+    "output_tokens": 11039,
+    "inference_latency_ms": 206674.36,
+    "includes": "acquisition + extraction + consolidation + all evaluation arms"
+  }
+}

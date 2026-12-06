@@ -1,0 +1,61 @@
+{
+  "origin": "REAL_MODEL",
+  "config": {
+    "mode": "smoke",
+    "stage1": 10,
+    "stage2": 15,
+    "max_turns": 3,
+    "model_path": "/root/rivermind-data/developmental-rsi-eval/cache/huggingface/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "out_dir": "/root/rivermind-data/developmental-rsi-eval/results/DRSI-PLAYBOOK-PILOT-v1/episodes",
+    "mock": false
+  },
+  "data_identity": {
+    "version": "playbook-preparation-v1",
+    "archive_sha256": "91486741f1627101021fbe50523df08eebb5b0bf5e804b633dcd5ca3c14dbd2f",
+    "grader_sha256": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317",
+    "preparer_sha256": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+    "seed": 20261206,
+    "stage1_size": 10,
+    "stage2_size": 15,
+    "max_plus_cases": 15
+  },
+  "splits": {
+    "stage1": [
+      "HumanEval/127",
+      "HumanEval/19",
+      "HumanEval/130",
+      "HumanEval/48",
+      "HumanEval/78",
+      "HumanEval/101",
+      "HumanEval/62",
+      "HumanEval/116",
+      "HumanEval/137",
+      "HumanEval/25"
+    ],
+    "stage2": [
+      "HumanEval/82",
+      "HumanEval/140",
+      "HumanEval/87",
+      "HumanEval/76",
+      "HumanEval/147",
+      "HumanEval/44",
+      "HumanEval/121",
+      "HumanEval/17",
+      "HumanEval/51",
+      "HumanEval/96",
+      "HumanEval/42",
+      "HumanEval/107",
+      "HumanEval/157",
+      "HumanEval/150",
+      "HumanEval/88"
+    ]
+  },
+  "code_sha256": {
+    "__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+    "backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+    "dataset.py": "56a4cc8ba86759e33b60b5864eaf37e9abb57514851abdb79aac14044bf56547",
+    "experiment.py": "bee5d8060884f1303a375950075d703e1c78ba84846a28761f96c7dd78c501f7",
+    "playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+    "sandbox.py": "8f50fcab43893e8b79a5992bdb181e401ea2072100e46fb104d9968c1837f317"
+  }
+}
