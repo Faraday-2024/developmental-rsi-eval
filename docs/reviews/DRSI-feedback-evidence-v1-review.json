@@ -14,13 +14,14 @@
     "docs/RESEARCH_CHARTER.md": "72bac018b3fbd66a1847127c964c32d6c28b8a86555bc6fbbeae2c4455d5ece2",
     "docs/proposals/DRSI-feedback-evidence-v1.md": "d9d84bc8eedeb2d200ec70601e93e6e2c2644f46334def9c62c949617d7027ea",
     "docs/reviews/EXP-001-independent-handoff-2026-12-06.md": "b74b109ad24b2b34f89a8321aabcbeb344f4bb602b3da1cf4f8fc1ea59ea0595",
-    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/cpu_validation.json": "7dbbfb62a21d45647a7e6e4977b658f369b445954ee0d29559e34c880b78f1ba",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/cpu_validation.json": "e9c4cd83d41f3b164346405cb77cb1cb3839149f6734108f22f571f2966e8c0c",
     "evidence/DRSI-CAPABILITY-CALIBRATION-v1/independent_review_handoff.json": "732887477847b38072f1284fcda3449f924232e4f8624316524f695d14c84f99",
     "evidence/DRSI-CAPABILITY-CALIBRATION-v1/source_and_asset_review.json": "fbe348350c4c5da124f317523510061975580175e7402fa092e4affc150529e3",
     "evidence/DRSI-FEEDBACK-EVIDENCE-v1/tokenizer_check.json": "45bf3d4e93b649f74f05f79a80dff95a5341d855e62a347ffec776cca68779b1",
-    "reports/Developmental-RSI-capability-calibration-2026-12-06.md": "0eeff65dbc389358f15b2f02eb565495dbdddefaf74cb016b146a9a672281b2d",
+    "reports/Developmental-RSI-capability-calibration-2026-12-06.md": "ea2f8ca2096c14565b8ca1e0610a13df718cb4d19210ef506027e96f28e2aa33",
     "scripts/feedback_evidence_probe.py": "db91d1c774a8c92cce33572827280e45ab1eaeadd0acbe5bc954318343ea1abb",
-    "tests/test_feedback_evidence_probe.py": "a21ea1d4415c5a4f9f4c8527f78bf4e629180ff8454b047e66041912939b46c3"
+    "tests/test_feedback_evidence_probe.py": "a21ea1d4415c5a4f9f4c8527f78bf4e629180ff8454b047e66041912939b46c3",
+    "evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json": "c9ee629b5263d0e01241b61ed6feff1bc0fab7fae39246e3f990929e5af12069"
   },
   "base_commit": "d5575c04bbb99f805bce6f3ea2a02a4c82424e3b",
   "budget_requested_not_allocated": {
@@ -44,7 +45,8 @@
     "General bottleneck status across the capability space",
     "Formal power guarantee for small effects",
     "Independent EXP-001 label validity",
-    "Scientific novelty, causal cognitive dependence, longitudinal growth or RSI"
+    "Scientific novelty, causal cognitive dependence, longitudinal growth or RSI",
+    "Old EXP001 full-summary exact rebuilding is not verified in the current Linux CI; original runtime/data unchanged. The selected standalone probe does not depend on that path."
   ],
   "purpose": "Engineering applicability qualification, not publication novelty clearance or developmental RSI confirmation",
   "real_execution_requirements": "Exact explicit researcher approval and matching Linux runtime/GPU/snapshots/lease rate; all smoke costs share the one-hour/CNY15 ceiling. No old approval or unused cap transferred.",
@@ -116,7 +118,15 @@
   "timezone": "Asia/Shanghai",
   "unresolved_known_critical_findings": [],
   "validation": {
-    "exact_commit_Linux_CI": "Not yet run at review creation; no CI/model success inferred",
+    "exact_commit_Linux_CI": {
+      "code_commit": "5c20f73db2d9e443215763cb52d8c6fcfd5c82da",
+      "run_id": 47605291815,
+      "overall": "FAILURE",
+      "engineering_tests": "242 passed, 1 skipped",
+      "source_and_evidence": "PASS",
+      "failed_existing_step": "Reproduce completed formal statistics without inference",
+      "receipt": "evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json"
+    },
     "frozen_materials_and_scope": "PASS",
     "old_formal_and_self_audit_integrity": "PASS",
     "pinned_template_fast_tokenizer": "PASS_CPU_ONLY",

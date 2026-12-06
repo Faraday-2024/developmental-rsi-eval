@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "tested_commit": "5c20f73db2d9e443215763cb52d8c6fcfd5c82da",
+  "run_id": 47605291815,
+  "url": "https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47605291815",
+  "overall": "FAILURE",
+  "jobs": [
+    {
+      "name": "source-and-evidence",
+      "conclusion": "success",
+      "job_id": 145942401183
+    },
+    {
+      "name": "cpu-tests",
+      "conclusion": "failure",
+      "job_id": 145942400939,
+      "engineering_tests": "242 passed, 1 skipped in 21.64s",
+      "failed_step": "Reproduce completed formal statistics without inference",
+      "error": "ValueError: Frozen baselines cannot be reproduced",
+      "location": "src/dev_eval/report.py:32",
+      "later_steps": "Skipped after failure; no pass inferred"
+    }
+  ],
+  "old_core_code_and_data_changed": false,
+  "selected_probe_CPU_tests_passed": 13,
+  "selected_probe_real_GPU_model_execution": "NOT_RUN",
+  "diagnostic_limit": "Same strict frozen-baseline guard as the previously recorded Windows failure. Exact Linux parameter differences were not quantified; platform/BLAS causation is not established. No tolerances or original labels/results were modified. This CI run is not a model capability experiment."
+}

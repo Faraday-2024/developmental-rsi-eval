@@ -57,5 +57,6 @@
   "unique_inference_limits": {
     "formal": 250,
     "smoke": 18
-  }
+  },
+  "exact_code_commit_Linux_CI": "See ci_check.json: engineering suite and source checks passed; old EXP001 full-summary strict-baseline rebuilding failed, later steps skipped. Overall CI not PASS."
 }

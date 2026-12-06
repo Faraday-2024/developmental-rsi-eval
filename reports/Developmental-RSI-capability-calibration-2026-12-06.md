@@ -50,3 +50,5 @@
 - EXP-001独立评分：研究者本轮愿意承担，尚无独立逐题结果。使用[独立审阅交接说明](../docs/reviews/EXP-001-independent-handoff-2026-12-06.md)；该任务与新方向的方案审查并行。
 - 本轮新增：静态主源与代码/模型元数据核查、CPU任务材料/解析参照及专用单脚本的审查。**没有新模型输出、SSH、权重下载、GPU、训练或付费推理。**
 - [最小立项方案](../docs/proposals/DRSI-feedback-evidence-v1.md)、[冻结范围](../evidence/DRSI-FEEDBACK-EVIDENCE-v1/scope.json)和[自审](../docs/reviews/DRSI-feedback-evidence-v1-review.json)已提交研究者；自审通过仅表示可供审核，真实运行未批准。
+
+验证补记：代码提交5c20f73上的[Linux CPU验证](https://github.com/Faraday-2024/developmental-rsi-eval/actions/runs/47605291815)中，工程测试242通过/1跳过，来源与证据检查通过；完整CI仍为失败，停在未改动的旧EXP-001冻结基线精确重建。Linux本轮未量化该数值差异，不把本地Windows差异量直接搬作解释。新探针不依赖旧全表重建路径；未为通过CI改写旧评分或校验。[精确检查记录](../evidence/DRSI-CAPABILITY-CALIBRATION-v1/ci_check.json)保留失败与跳过状态。
