@@ -1,5 +1,7 @@
 # Developmental RSI 研究状态
 
+2026-12-06研究者要求研究收束，已完成[四问状态报告](../reports/Developmental-RSI-research-status-2026-12-06.md)。EXP-001原始评分、567例规则辅助自审与尚未完成的独立评分严格分列；原包完整性、原主比较及既有条件敏感性已CPU核验，Windows全表精确重建的两个B1斜率差异保留为失败，不覆盖旧结果。[证据及命令](../evidence/DRSI-RESEARCH-CLOSURE-v1/exp001_evidence_receipt.json)、[原始文献与实际阅读边界](related_work/cognitive_development_evidence_2026-12-06.json)已登记。成熟研究已有纵向、干预和同源训练阶段比较；一般能力同步/反馈有效性不重新立项。剩余关注同一学习轨迹中监控对反馈利用与调节的独立作用及保持，尚未确认创新性或形成正式实验。当前没有可靠的发展型RSI结论，无新增调用、训练、平台或真实预算；原STOP全部保持，下一实验由研究者审核。下文为历史记录。
+
 2026-12-06最新准入决定：**STOP当前经验复评独立提案**。上轮仅分配的一次静态资产/决策价值核查已完成，HOLD关闭。现有资产未确认形成合格的同源改进器前后状态、固定经验、旧估值/访问历史与独立目标；现方案也尚未提出区别于已有探索、持续更新及重启的实质新增方法或机制预测。[决定与范围](reviews/DRSI-revaluation-admission-v1.md)、[自审](reviews/DRSI-revaluation-admission-v1-review.json)、[资产及条件性算术](../evidence/DRSI-REVALUATION-ADMISSION-v1/asset_and_design_audit.json)已归档。没有证明全网无资产、协议完全重复或成本不可承受；不延长为补历史、搭执行器或等卡项目。新增实验调用/SSH/GPU/训练/付费推理及真实分配均为0。当前真实实验队列为空；旧249/4800、待独立评分确认和各项STOP保持。以下保留各阶段历史判断，不构成新的运行授权。
 
 2026-12-06新增方向筛选完成：淘汰一般使用率诊断、诊断后直接修补及普通经验价值漂移；仅将[自更新后的额外复评是否划算](proposals/developmental_rsi_revaluation_candidate_2026-12-06.md)保留为HOLD决策问题，未确认创新性或运行准备。已核查原始近邻及MemRL固定源码，保留正常探索/持续更新，不能通过弱化参照制造损失。[自审](reviews/DRSI-revaluation-candidate-v1-review.json)仍为真实REVISE：完整改进器前后状态、经验与旧评分、独立目标、精度和全成本未绑定；下一步仅一次静态资产/具体决策的GO/STOP核查，不扩平台。真实实验队列仍为空，本轮新增模型/SSH/GPU/训练/付费推理为0，旧STOP和历史证据保留。

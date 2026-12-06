@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "scope": "Targeted consolidation of mature developmental/LLM evidence and close recent follow-ups; not a systematic review or novelty clearance",
+  "search_queries": [
+    "metacognitive monitoring control longitudinal development children feedback longitudinal study Roebers",
+    "language models metacognition training checkpoints longitudinal calibration development",
+    "Pythia analyzing large language models across training scaling metacognition confidence checkpoints",
+    "language models self correction intrinsic external feedback empirical training stages metacognition",
+    "\"metacognition\" \"checkpoints\" \"training\" language models",
+    "\"Carving Metacognition at its Joints\" instruction feedback Sloutsky",
+    "site.arxiv.org \"AbstentionBench\" reasoning fine-tuning",
+    "site.arxiv.org metacognitive monitoring control training checkpoints feedback learning regulation language models",
+    "site.arxiv.org metacognition monitoring control causal intervention learning models training self regulation",
+    "\"Development of Children’s monitoring\" \"s41465\""
+  ],
+  "interpretation_rules": [
+    "Use source-reported conditional results without claiming local reproduction or universal law",
+    "Human longitudinal associations, within-task intervention, AI cross-sectional comparisons, training curves and checkpoint resources are different evidence types",
+    "Changes in monitoring do not alone identify effects on learning regulation or persistent transfer",
+    "Recent preprints supply exclusion/qualification evidence, not established consensus",
+    "All original experiment data and labels remain unchanged"
+  ],
+  "sources": [
+    {
+      "id": "H1",
+      "title": "Carving Metacognition at Its Joints: Protracted Development of Component Processes",
+      "authors": "O'Leary and Sloutsky",
+      "url": "https://files.eric.ed.gov/fulltext/ED577020.pdf",
+      "version": "Author manuscript hosted by ERIC; published Child Development article",
+      "evidence_type": "Age-group comparison plus feedback/instruction experiment, not longitudinal follow-up",
+      "read_scope": "Experiment 1 results/summary (PDF pp. 9-10); Experiment 2 results and General Discussion (pp. 11-14); primary search extracts of design",
+      "finding": "Task monitoring, performance monitoring and control show different patterns; feedback and explicit strategy instruction had different effects in this task",
+      "limit": "Not a universal developmental sequence, and not a claim that all feedback fails to improve performance monitoring",
+      "reuse": "Adopt component separation and condition-specific effects; do not repeat the generic dissociation question"
+    },
+    {
+      "id": "H2",
+      "title": "Longitudinal associations between executive functions and metacognitive monitoring in 5- to 8-year-olds",
+      "authors": "Kalin and Roebers",
+      "url": "https://link.springer.com/article/10.1007/s11409-022-09306-x",
+      "version": "Published 2022 journal article",
+      "evidence_type": "Longitudinal observational association, N=84",
+      "read_scope": "Abstract, introduction distinguishing EF/monitoring/control and targeted discussion of component associations",
+      "finding": "Kindergarten inhibition, unlike the other assessed EF components, was associated with later monitoring overconfidence; reported direction was not bidirectional",
+      "limit": "An observed temporal association does not establish causal necessity; not direct AI evidence",
+      "reuse": "Use existing longitudinal evidence rather than reasserting that all capabilities develop together"
+    },
+    {
+      "id": "H3",
+      "title": "Testing the dependency of metacognitive monitoring and executive functions in children: A cross-sectional and longitudinal study",
+      "authors": "Bryce and Eberhart",
+      "url": "https://link.springer.com/article/10.1007/s11409-026-09497-7",
+      "version": "Published 2026-09-24 journal article",
+      "evidence_type": "Within-task EF-demand manipulation plus age-group comparison and younger-cohort follow-up",
+      "read_scope": "Abstract and targeted Results/Discussion passages on congruency, reaction time and time interaction",
+      "finding": "Study combines 7/9-year age groups with approximately 17-month follow-up; reports task-dependent EF/monitoring relationships",
+      "limit": "Total cross-sectional N=60 is not the longitudinal follow-up N; repeated exposure and age must be distinguished, no general AI causal prerequisite inferred",
+      "reuse": "Use as follow-up evidence and warning against reducing component relations to one age curve"
+    },
+    {
+      "id": "A1",
+      "title": "Language Models (Mostly) Know What They Know",
+      "authors": "Kadavath et al.",
+      "url": "https://arxiv.org/abs/2207.05221v4",
+      "version": "2022 v4",
+      "evidence_type": "P(True) evaluation and trained P(IK), reported transfer",
+      "read_scope": "Current primary abstract and version history; prior repository review reused for definitions",
+      "finding": "Specific settings show useful self-evaluation and partial cross-task generalization, with calibration difficulty on new tasks",
+      "limit": "Prompted answer-before probabilities are not the trained P(IK) procedure; no universal or privileged introspection inference",
+      "reuse": "Do not rerun a generic existence test for self-evaluation information"
+    },
+    {
+      "id": "A2",
+      "title": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+      "authors": "Kirichenko et al.",
+      "url": "https://arxiv.org/html/2506.09038v1",
+      "version": "2025 v1 text used for this targeted reread",
+      "evidence_type": "Cross-model evaluation plus same-lineage post-training stage comparison",
+      "read_scope": "Sections 4.1-4.3 and Appendix D.3 text, including Tulu SFT/DPO/RLVR comparison; no fresh per-item data or code execution",
+      "finding": "Accuracy and abstention need not improve together; stage comparisons include degradation of abstention following RLVR in the evaluated conditions",
+      "limit": "Abstention is a particular control behavior; sequential stages also change objective/data, not a universal causal law for all metacognition",
+      "reuse": "Adopt published stage results directly; do not launch another broad scale-versus-abstention experiment"
+    },
+    {
+      "id": "A3",
+      "title": "Training Language Models to Self-Correct via Reinforcement Learning",
+      "authors": "Kumar et al.",
+      "url": "https://arxiv.org/html/2409.12917v2",
+      "version": "2024 v2; current version confirmed via abstract page",
+      "evidence_type": "Multi-turn RL intervention and self-correction evaluation",
+      "read_scope": "Current v2 abstract; Section 3 oracle/training-vs-test setup and metrics; earlier v1 targeted method passages not used as a newer-version claim",
+      "finding": "Targeted multi-turn RL can teach self-correction; training uses an oracle correctness reward while test-time correction lacks that oracle",
+      "limit": "Self-generated trajectories do not mean absence of external training supervision; not a complete developmental causal model",
+      "reuse": "Do not repeat generic learnability of correction; preserve training/test feedback distinction"
+    },
+    {
+      "id": "A4",
+      "title": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+      "authors": "Gou et al.",
+      "url": "https://arxiv.org/abs/2305.11738v4",
+      "version": "2024 v4, ICLR 2024 per primary abstract metadata",
+      "evidence_type": "Tool-feedback-assisted revision",
+      "read_scope": "Current primary abstract and version metadata only; prior repository literature review reused",
+      "finding": "Authors report gains from interacting with tools to check and revise outputs on evaluated tasks",
+      "limit": "No new quantitative or ablation inference from the abstract; inference-time correction is not longitudinal learner development",
+      "reuse": "Use as existing positive evidence for tool feedback, not a reason to build another feedback platform"
+    },
+    {
+      "id": "A5",
+      "title": "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+      "authors": "Biderman et al.",
+      "url": "https://proceedings.mlr.press/v202/biderman23a.html",
+      "version": "ICML 2023 PMLR publication",
+      "evidence_type": "Open longitudinal checkpoint/data-order resource",
+      "read_scope": "Primary publication abstract and metadata",
+      "finding": "Provides 16 models with 154 checkpoints each and tools to reconstruct data order",
+      "limit": "A resource release is not an established monitoring-control developmental relation; checkpoint/task suitability and data access unbound in this project",
+      "reuse": "Prefer existing trajectories to new pretraining if a future approved question requires checkpoints; none downloaded"
+    },
+    {
+      "id": "A6",
+      "title": "LLMs learn different forms of metacognition when trained to predict their own accuracy",
+      "authors": "Yax, Palminteri and Oudeyer",
+      "url": "https://arxiv.org/html/2609.33886v1",
+      "version": "2026-09-27 v1 preprint",
+      "evidence_type": "Monitoring-only training, cross-dataset evaluation and training curves",
+      "read_scope": "Sections 2.1-2.4, 3.2-3.4 and Appendices B/C/E/F targeted text",
+      "finding": "Reports early consistency tracking and later distribution-local accuracy tracking; supplies an existing monitor-training trajectory",
+      "limit": "Dedicated LoRA/probe is used for monitoring and can no longer answer with that adapter. Targets are soft option-probability accuracy, not EXP-001 binary labels. Split construction uses accuracy matching. No joint learner/control or persistent-transfer causal result inferred",
+      "reuse": "Adopt reported training-curve distinction; do not repeat a general monitor-emergence study"
+    },
+    {
+      "id": "A7",
+      "title": "The Metacognitive Monitoring Battery: A Cross-Domain Benchmark for LLM Self-Monitoring",
+      "authors": "Cacioli",
+      "url": "https://arxiv.org/html/2604.15702v1",
+      "version": "2026-04-17 v1 preprint",
+      "evidence_type": "Cross-sectional forced-choice and KEEP/WITHDRAW/BET behavioral battery",
+      "read_scope": "Abstract, Sections 1.2-1.4, 3.4-3.9 and 4.1-4.2 targeted passages",
+      "finding": "Reports heterogeneous monitoring/control profiles and prospective-retrospective differences across models",
+      "limit": "Single administration, profile threshold sensitivity and untested test-retest reliability; descriptive profiles not human-mechanism identification or longitudinal/causal evidence",
+      "reuse": "Exclude a generic new monitoring/control leaderboard as a sufficient contribution"
+    },
+    {
+      "id": "A8",
+      "title": "LLMs Know When They Know, but Do Not Act on It: A Metacognitive Harness for Test-time Scaling",
+      "authors": "Cao et al.",
+      "url": "https://arxiv.org/html/2605.14186v1",
+      "version": "2026-05-13 v1 preprint",
+      "evidence_type": "Fixed-solver inference control with learned signal calibration",
+      "read_scope": "Abstract; Section 4 diagnosis, diagnosis-to-control, Table 2 and ablation-setup passages",
+      "finding": "Reports using before/after self-monitoring signals to allocate retries with a controller",
+      "limit": "Fixed base solver plus an externally fitted controller, not an acquired learner's joint training trajectory; anchor fitting and small-subset intervals limit broad mechanism inference",
+      "reuse": "Monitoring signals driving control is already a direct neighbor; another controller alone is not the residual question"
+    }
+  ],
+  "access_limits": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5397377/",
+      "status": "Browser challenge; not treated as a full-text read",
+      "alternative_used": "ERIC-hosted author paper for the same title"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32226352/",
+      "status": "Search abstract found but open returned no usable article text",
+      "use_in_conclusions": false
+    }
+  ],
+  "excluded": "News, third-party summaries, search-only unverified papers and uninstalled skill/package instructions were not used as scientific evidence",
+  "new_model_calls": 0,
+  "new_training": 0,
+  "new_weights_or_benchmark_payloads_downloaded": false,
+  "upstream_code_executed": false
+}

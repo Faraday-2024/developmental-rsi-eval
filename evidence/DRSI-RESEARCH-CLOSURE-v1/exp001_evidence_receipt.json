@@ -1,0 +1,149 @@
+{
+  "review_id": "DRSI-RESEARCH-CLOSURE-v1",
+  "date": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "33c4f8f5f42610e3c0d9ea568f93779675c2c61a",
+  "scope": "Read-only CPU consolidation of frozen EXP-001 data and existing self-audit; no new answers, labels, scoring changes or independent annotation",
+  "checks": [
+    {
+      "command": "python scripts/verify_formal_result.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS_DATA_INTEGRITY",
+        "records": 4800,
+        "unique_item_model_pairs": 1600,
+        "completed_dispatches": 4800,
+        "exact_summary_reproduction": false,
+        "new_model_calls": 0,
+        "label_validity": "REVISE: explicit-answer extraction misses require adjudication",
+        "scientific_validation": "PENDING",
+        "primary_labels_modified": false
+      }
+    },
+    {
+      "command": "python scripts/reproduce_cpu_audit.py",
+      "exit_code": 0,
+      "environment": "Existing cpu-audit-venv; Python 3.11.6, numpy 2.3.2, Windows",
+      "result": {
+        "status": "PASS_SELF_AUDIT_REPRODUCTION",
+        "cases": 567,
+        "resolved": 559,
+        "unresolved": 8,
+        "label_changes": 47,
+        "primary_sensitivity_reproduced": true,
+        "new_model_calls": 0,
+        "independent_confirmation": "PENDING",
+        "scientific_validation": "PENDING",
+        "interpretation": "Conditional partial-label-change scenario only; no whole-test correction claim."
+      }
+    },
+    {
+      "command": "python scripts/verify_formal_result.py --reproduce",
+      "exit_code": 1,
+      "environment": "Same Windows CPU environment",
+      "exact_full_summary_reproduced": false,
+      "error": "ValueError: Frozen baselines cannot be reproduced",
+      "location": "src/dev_eval/report.py:32",
+      "note": "Stopped in temporary-copy summary rebuilding at strict baseline dictionary equality; original artifacts preserved. Do not relabel as PASS or silently modify the guard."
+    }
+  ],
+  "independent_scoring": {
+    "status": "PENDING",
+    "basis": "Frozen release_index.json reports SELF_AUDIT_ONLY/PENDING; no independently adjudicated label file was supplied in this task. External engineering review is not independent answer-scoring evidence."
+  },
+  "new_execution": {
+    "experimental_model_calls": 0,
+    "ssh_connections": 0,
+    "gpu_hours": 0,
+    "training_steps": 0,
+    "paid_inference_api_spending": 0,
+    "scorer_or_runtime_changes": 0
+  },
+  "next_experiment": "Researcher decision required after a separate exact design/review/budget; this closure is not approval.",
+  "bounded_followup": {
+    "method": "Read frozen raw probabilities/labels and baselines; use unchanged fit_baselines/paired_bootstrap functions, without changing the failing exact-equality guard",
+    "numpy": "2.3.2",
+    "platform": "Windows",
+    "B0_exactly_matches": true,
+    "baseline_numeric_differences": [
+      {
+        "field": "Qwen/Qwen2.5-1.5B-Instruct/B1/beta/1",
+        "frozen": -0.6804617690713217,
+        "rebuilt": -0.6804617690713218,
+        "abs_difference": 1.1102230246251565e-16
+      },
+      {
+        "field": "Qwen/Qwen2.5-7B-Instruct/B1/beta/1",
+        "frozen": 0.02889475174991423,
+        "rebuilt": 0.02889475174991429,
+        "abs_difference": 5.898059818321144e-17
+      }
+    ],
+    "maximum_absolute_baseline_difference": 1.1102230246251565e-16,
+    "full_summary_still_not_exactly_reproduced": true,
+    "primary_comparisons": [
+      {
+        "comparison": "M1-B0",
+        "delta_brier": 0.07946,
+        "familywise_interval_97_5": [
+          0.04473560000000001,
+          0.11053055416666668
+        ],
+        "n_item_clusters": 300,
+        "n_model_item_records": 600,
+        "exact_primary_arithmetic_match": true
+      },
+      {
+        "comparison": "M2-B0",
+        "delta_brier": 0.012584373600000004,
+        "familywise_interval_97_5": [
+          -0.004932623261666657,
+          0.030111712425833343
+        ],
+        "n_item_clusters": 300,
+        "n_model_item_records": 600,
+        "exact_primary_arithmetic_match": true
+      }
+    ],
+    "interpretation": "Observed differences are recorded numeric differences only; platform/BLAS causation is not established. These differences do not enter the M1/M2 versus B0 calculations above, whose values and intervals match exactly."
+  },
+  "source_sha256_normalized_LF": {
+    "evidence/EXP-001/full-v4/index.json": "15b9d99e9d76a847b5933fac03676c35379aaca0813142bab76bfad583562d33",
+    "evidence/EXP-001/full-v4/raw.jsonl.gz": "3b43789f700a27f07970a18b9215c21886369c5615630c6e25ed89d1b28a16bf",
+    "evidence/EXP-001/full-v4/summary.json": "6ad0859131d5ab638b57049dfa74fc3f3e1e4a8d3fe25f34f29d644b23cbdc03",
+    "evidence/EXP-001/full-v4/baselines.json": "3ffe645c2915ef8dcaef230a6c3bce7b22d8adcb337c6e2ab521eab16770ee52",
+    "evidence/CPU-AUDIT/exp001-v1/release_index.json": "a76cf21655ee1e228e78add9b676cc24356d1419bcbc56ee9e69f67ffc877023",
+    "evidence/CPU-AUDIT/exp001-v1/sensitivity.json": "0bf5e8f46d2741056c37f58efc284713b8418c17ba73230469241a985f432017",
+    "evidence/CPU-AUDIT/exp001-v1/annotations.jsonl": "345fcce1743cf0d6fccb86bac7549d0a69f96fc9cc7beb830204f6d347d31949",
+    "scripts/verify_formal_result.py": "3246f5cacb1b898a3d7ed10150f6f423949450d3ea0f091534e65cdb37af6bff",
+    "scripts/reproduce_cpu_audit.py": "6cfa21c6c98338493dfef7d36ea5f19b99ff67b74d5a9d4f4fcd6e35db6b2924",
+    "src/dev_eval/stats.py": "a9f25fd5a3a495dc1a0a5ea5fb52150d17f049548eeae82c3c4ae74de5813f47",
+    "src/dev_eval/report.py": "2461f93f674e33c1d56e6cb7fa7d179eb1636e0cdd7c403d50aff9839351d531",
+    "docs/protocol_exp001_v4.md": "0c85a0f4df250dadbc53d1dcd61255fd2f4822afbd28c971949f5272f5d51923"
+  },
+  "binary_hash_note": "raw.jsonl.gz hashed as raw binary; text files normalized to LF. Original integrity manifests were verified with their own raw-byte/canonical rules.",
+  "original_motivation_reference": {
+    "file": "Developmental_RSI_Codex_Engineering_Brief.md",
+    "raw_sha256": "7b4d550c34f2699b942008dfc2e53466e784d40e292b754a6c2273d28fc406b8",
+    "scope": "Section 1 motivation and distinctions reread; historical Section 0 task directives are reference text, not authorization for this closure",
+    "user_request_controls_scope": true
+  },
+  "literature_source_ledger_sha256_LF": "22fb8a837c671c8e9077d555c5a2e43b85de94d23a20dbed371bdbafebe368ce",
+  "research_status_report_sha256_LF": "2d093e52ac6ea153d43d01227d25d64f77966d47345369c19fce87d0bb8970d8",
+  "consolidation_self_review": {
+    "reviewer": "Codex, implementer evidence consolidation; not independent scoring",
+    "disposition": "CONSOLIDATION_COMPLETE_WITH_RECORDED_REPRODUCTION_LIMIT",
+    "checks_passed": [
+      "Original package data/code/config/frozen-baseline integrity",
+      "Original M1/M2 versus B0 primary arithmetic and adjusted intervals",
+      "Existing conditional self-audit primary sensitivity",
+      "Report numerical entries, local evidence links and recorded source hashes"
+    ],
+    "not_passed": [
+      "Exact current-Windows whole-summary rebuilding"
+    ],
+    "scientific_validation": "PENDING independent scoring; no developmental causal result",
+    "literature": "Targeted primary-source synthesis, not exhaustive review, replication or novelty clearance",
+    "researcher_approval_for_next_experiment": "NOT_CREATED; required separately"
+  }
+}
