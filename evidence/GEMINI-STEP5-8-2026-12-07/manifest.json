@@ -1,0 +1,161 @@
+{
+  "schema": "gemini-step5-8-publication-v1",
+  "original_root": "/root/rivermind-data/drsi_playbook_exp",
+  "captures": [
+    {
+      "stage": "step5",
+      "capture_utc": "2026-12-07T01:59:19.339543+00:00",
+      "original_snapshot_filename": "gemini-review-followup-20261207-snapshot.json",
+      "original_snapshot_sha256": "93f38a12e36c767be44e3a8108fca5a3feaef43a42a912acc58a8f79f9d26e9e"
+    },
+    {
+      "stage": "step6",
+      "capture_utc": "2026-12-07T02:35:41.561638+00:00",
+      "original_snapshot_filename": "gemini-review-step6-20261207-snapshot.json",
+      "original_snapshot_sha256": "55acfd3505f8091692bbb60bea969943da5fe9a6a35d77c601c42779e88f5133"
+    },
+    {
+      "stage": "step7",
+      "capture_utc": "2026-12-07T06:54:28.567627+00:00",
+      "original_snapshot_filename": "gemini-review-step7-20261207-snapshot.json",
+      "original_snapshot_sha256": "34db6b3804461eee0cacea62cf5b95f39625137fa1c75b7b04355757ace70efa"
+    },
+    {
+      "stage": "step8",
+      "capture_utc": "2026-12-07T07:49:06.687243+00:00",
+      "original_snapshot_filename": "gemini-review-step5-8-20261207-snapshot.json",
+      "original_snapshot_sha256": "909496515cf2beb568dfeb64612988d65709fa36c25cc0cd4135b14fe060a2fc"
+    }
+  ],
+  "source_files": {
+    "research/gemini_playbook_snapshot/src/step4_causal_ablation.py": {
+      "sha256": "9a19b45d8a0201186631a8d108f0b89133fdfc494cc4e9aa3c7e59d2a8609426",
+      "bytes": 4944,
+      "original_path": "src/step4_causal_ablation.py"
+    },
+    "research/gemini_playbook_snapshot/src/experiment.py": {
+      "sha256": "85b1627d7e86cb697bd2123a095cbec1ad6ca6e76c2899dfe88853e0b2107178",
+      "bytes": 15512,
+      "original_path": "src/experiment.py"
+    },
+    "research/gemini_playbook_snapshot/src/step6_scale_deanchor_probe.py": {
+      "sha256": "a901ed319508394fa834db7ebb6e4ba4c927539689833ce82a26fffa151908e1",
+      "bytes": 14901,
+      "original_path": "src/step6_scale_deanchor_probe.py"
+    },
+    "research/gemini_playbook_snapshot/src/teacher_student.py": {
+      "sha256": "4695fb8b08c7daf8015551f3813e0ff1dc915c19888104d096687ef955b633f9",
+      "bytes": 5623,
+      "original_path": "src/teacher_student.py"
+    },
+    "research/gemini_playbook_snapshot/src/__init__.py": {
+      "sha256": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+      "bytes": 74,
+      "original_path": "src/__init__.py"
+    },
+    "research/gemini_playbook_snapshot/src/_mbpp_child.py": {
+      "sha256": "145283496b406f37c17c03d23899d6aa0959420b332cdba167fb15ac5cda2d6e",
+      "bytes": 3371,
+      "original_path": "src/_mbpp_child.py"
+    },
+    "research/gemini_playbook_snapshot/src/ablation_gated.py": {
+      "sha256": "1a996bb61044565a49848aca3c0abfe077a451c68aa98a886d3ce118f1e10d41",
+      "bytes": 9830,
+      "original_path": "src/ablation_gated.py"
+    },
+    "research/gemini_playbook_snapshot/src/step5_frozen_error_feedback_probe.py": {
+      "sha256": "69dab801a8add4a3515904ae9dce18da58ef03f8bf744a7f862d83e8b7880331",
+      "bytes": 16405,
+      "original_path": "src/step5_frozen_error_feedback_probe.py"
+    },
+    "research/gemini_playbook_snapshot/src/dataset.py": {
+      "sha256": "a2e51b36df8a430a729a4c9050026f0db60554ed5c45208c5bc0d9d7259441a4",
+      "bytes": 3256,
+      "original_path": "src/dataset.py"
+    },
+    "research/gemini_playbook_snapshot/src/step2_internalize.py": {
+      "sha256": "56f1993a6825478407367612a313d21729934887d803def770c70eb5b0c58e36",
+      "bytes": 19192,
+      "original_path": "src/step2_internalize.py"
+    },
+    "research/gemini_playbook_snapshot/src/step3_kl_grpo.py": {
+      "sha256": "1f507db499854e5e26086e0f1fc7131e62b789c7657aba95c98af258c048c6f8",
+      "bytes": 24290,
+      "original_path": "src/step3_kl_grpo.py"
+    },
+    "research/gemini_playbook_snapshot/src/backend.py": {
+      "sha256": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+      "bytes": 6402,
+      "original_path": "src/backend.py"
+    },
+    "research/gemini_playbook_snapshot/src/sandbox.py": {
+      "sha256": "f5fa2b75b2857465bf12ed4f6c6e2f93268eb1c6d2ba92715015294757ecdc7a",
+      "bytes": 10224,
+      "original_path": "src/sandbox.py"
+    },
+    "research/gemini_playbook_snapshot/src/step1_cross_dataset.py": {
+      "sha256": "b261b7ebfb171389c3d7da6ee8db253c96ff49c0cd6f8ad6336fc91c73b1018a",
+      "bytes": 8265,
+      "original_path": "src/step1_cross_dataset.py"
+    },
+    "research/gemini_playbook_snapshot/src/playbook.py": {
+      "sha256": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+      "bytes": 7280,
+      "original_path": "src/playbook.py"
+    },
+    "research/gemini_playbook_snapshot/src/mbpp.py": {
+      "sha256": "1dae562e9c0568e3be8d608abfe88070bbb090c02f02d578b26b7aa8a43db614",
+      "bytes": 8230,
+      "original_path": "src/mbpp.py"
+    },
+    "research/gemini_playbook_snapshot/src/step7_deanchored_contrastive_grpo.py": {
+      "sha256": "afcddb3757efa73dd18ba98ab8f6cee5d1dc26e0e4b66d6f52989a668de6cb38",
+      "bytes": 46805,
+      "original_path": "src/step7_deanchored_contrastive_grpo.py"
+    },
+    "research/gemini_playbook_snapshot/src/step8_scale_phase_and_self_owned_probe.py": {
+      "sha256": "a51ee549b70984673a8c21fc8af9a7c69801276eed2cc41ea4be08ac5c4b7481",
+      "bytes": 21628,
+      "original_path": "src/step8_scale_phase_and_self_owned_probe.py"
+    }
+  },
+  "artifacts": {
+    "records.json.gz": {
+      "sha256": "b01463f4d8d14fb27038813127144e516d9e77bf5bfdf8267915e5b05ff9bfe3",
+      "bytes": 1461951
+    },
+    "summary.json": {
+      "sha256": "4330a6eefee86a420d01f9b3346f3174cc11b2d9e00e673120af459eda844ae5",
+      "bytes": 42572
+    },
+    "cpu_verification.json": {
+      "sha256": "cd9b379752965b7a65d3194a5030707a239048c9109a3d4f87b49d82b0b86f00",
+      "bytes": 18700
+    },
+    "review.json": {
+      "sha256": "689fcf6cdcd14c329350168ef88b858840271f53697b69a266927ef4865c26ee",
+      "bytes": 30897
+    },
+    "verification.json": {
+      "sha256": "e68ba1944a8fc13b91fa48253712ba0dd41b1791651ba4204b005845dfaa1075",
+      "bytes": 784
+    }
+  },
+  "result_file_count": 29,
+  "projection": {
+    "policy": "All captured completed Step5-8 result files retained, including failures and original summaries/logs. JSON reserialized. Strong-grade first_failure objects retain only kind/error_type, omitting hidden inputs/expected/actual/details. Model outputs, model-visible weak feedback, flags, scores, costs and training-only prompts remain. Original complete files remain untouched on server and local review snapshots.",
+    "hidden_failure_objects_projected": 276
+  },
+  "provenance_limit": "Post-run capture, not a prospectively frozen source version. Step7 eval-stage run_config overwrote its earlier invocation. Adapter hashes are recorded in run configs/train stats; weights remain on the original server.",
+  "exclusions": [
+    "Weights/tokenizers/vocabulary",
+    "Prepared benchmark answer/test caches",
+    "SSH/account credentials",
+    "Unreviewed later or active experiments",
+    "Step7 smoke files outside the fixed reviewed captures"
+  ],
+  "independent_prerequisite": {
+    "path": "../GEMINI-2026-12-07",
+    "purpose": "Historical Step3-4 outputs and source provenance; unchanged by this publication."
+  }
+}

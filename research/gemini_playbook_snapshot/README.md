@@ -1,3 +1,20 @@
+# Gemini 实现：Step1–8 捕获快照
+
+当前新增Step5–8代码与已完成结果，最新捕获时间2026-12-07 15:49:06+08:00。已有源码字节未改；新增四个入口保留原始内容。[Step5–8综合报告](../../reports/GEMINI-STEP5-8-REVIEW-2026-12-07.md)及[新来源清单](../../evidence/GEMINI-STEP5-8-2026-12-07/manifest.json)。这仍是运行后捕获，不补称事前冻结。
+
+| 新入口 | 实际工作 |
+|---|---|
+| src/step5_frozen_error_feedback_probe.py | 同一84个基座弱测失败上的反馈/从头解答比较 |
+| src/step6_scale_deanchor_probe.py | 去旧代码提示及7B探索；文件名不代表已证明门槛 |
+| src/step7_deanchored_contrastive_grpo.py | 两种新训练、匹配诊断对照及共同180题评估 |
+| src/step8_scale_phase_and_self_owned_probe.py | 7B匹配诊断提示及自身错误的单次重试对照 |
+
+在仓库根运行node scripts/verify_gemini_step5_8.mjs即可核对公开产物与统计，无需GPU/模型/下载。原始绝对路径和续跑缓存行为保留；完整重跑须另设输出目录与独立预算，避免覆盖历史结果。权重没有进入Git，来源哈希见各run_config/train_stats。
+
+Step7日志只含逐候选奖励/状态/短哈希，没有候选文本或Token IDs；其注释中的full candidate rollouts并非完整可回放轨迹。eval阶段重写了run_config，不能据此恢复所有训练调用参数。详细局限以上述报告为准。
+
+## 原Step1–4说明（历史原文）
+
 # Gemini playbook / internalization / GRPO：原实现快照
 
 来源：Gemini 的 drsi_playbook_exp；研究者提供目录，Codex 事后复核并归档。此处不是重新实现。src 文件逐字节保留 2026-12-07 01:00:15+08:00 的捕获内容；各文件 SHA-256 见[来源清单](../../evidence/GEMINI-2026-12-07/manifest.json)。捕获晚于运行，不能当作事前冻结版本。

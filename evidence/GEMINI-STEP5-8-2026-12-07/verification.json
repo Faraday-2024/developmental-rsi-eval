@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source_files": 18,
+  "result_files": 29,
+  "projected_strong_failure_details": 276,
+  "probe_cells": {
+    "step5": 1344,
+    "step6": 2100,
+    "step7": 2352,
+    "step8": 2940
+  },
+  "e2e_episodes": 720,
+  "own_turn1_exact_links": 290,
+  "generic_exact_repeats": 210,
+  "training": {
+    "deanchored_grpo_1.5b": {
+      "groups": 434,
+      "candidates": 2604,
+      "updates": 294,
+      "logged_output_tokens": 246661
+    },
+    "contrastive_fb_grpo_1.5b": {
+      "groups": 362,
+      "candidates": 2172,
+      "updates": 252,
+      "logged_output_tokens": 256696
+    }
+  },
+  "limits": "Recounts recorded labels and exact paired p-values; no model calls, generated-code execution, independent grading, PMI replay or bootstrap interval recomputation."
+}

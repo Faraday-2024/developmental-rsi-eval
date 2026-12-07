@@ -1,0 +1,545 @@
+{
+  "scope": "Historical read-only CPU regrading receipts. Exact-source prior-cache reuse is explicit; counts across receipts are not independent outputs to sum. These are same-family limited graders, not independent human or official full benchmark validation.",
+  "receipts": {
+    "step5": {
+      "kind": "READ_ONLY_LOW_PRIORITY_CPU_RECHECK",
+      "captured_utc": "2026-12-07T02:06:50.514061+00:00",
+      "python": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+      "numpy_version": "2.3.2",
+      "no_model_imports": true,
+      "resource_policy": "Single serial worker, nice=19, BLAS/OMP threads=1, CUDA hidden for this process only. No writes to Gemini source/results.",
+      "processed_rows": 1344,
+      "expected_rows": 1344,
+      "complete": true,
+      "unique_outputs": 707,
+      "elapsed_seconds": 171.15374126750976,
+      "frozen_set_rebuilt_exactly": true,
+      "cache_hashes": {
+        "mbpp_plus_splits.json": "b82b1d9835e0baee91e26e754118fed69f9149dcfbc169b8735b27027fa64ee8",
+        "humaneval_plus_prepared.json": "b2b00e4335e46cddec7ac0d9467fdb1d3a08b397e9a7dfee941a528dde0618fb"
+      },
+      "positive_probes": [],
+      "counts": {
+        "base_1.5b/informative": {
+          "n": 84,
+          "old_weak": 9,
+          "new_weak": 9,
+          "old_strong": 7,
+          "new_strong": 7
+        },
+        "base_1.5b/generic": {
+          "n": 84,
+          "old_weak": 6,
+          "new_weak": 6,
+          "old_strong": 6,
+          "new_strong": 6
+        },
+        "base_1.5b/misleading": {
+          "n": 84,
+          "old_weak": 8,
+          "new_weak": 8,
+          "old_strong": 7,
+          "new_strong": 7
+        },
+        "base_1.5b/fresh_retry": {
+          "n": 84,
+          "old_weak": 23,
+          "new_weak": 23,
+          "old_strong": 17,
+          "new_strong": 17
+        },
+        "draft_only_grpo_1.5b/informative": {
+          "n": 84,
+          "old_weak": 7,
+          "new_weak": 7,
+          "old_strong": 6,
+          "new_strong": 6
+        },
+        "draft_only_grpo_1.5b/generic": {
+          "n": 84,
+          "old_weak": 6,
+          "new_weak": 6,
+          "old_strong": 4,
+          "new_strong": 4
+        },
+        "draft_only_grpo_1.5b/misleading": {
+          "n": 84,
+          "old_weak": 6,
+          "new_weak": 6,
+          "old_strong": 5,
+          "new_strong": 5
+        },
+        "draft_only_grpo_1.5b/fresh_retry": {
+          "n": 84,
+          "old_weak": 33,
+          "new_weak": 33,
+          "old_strong": 29,
+          "new_strong": 29
+        },
+        "repair_only_grpo_1.5b/informative": {
+          "n": 84,
+          "old_weak": 13,
+          "new_weak": 13,
+          "old_strong": 8,
+          "new_strong": 8
+        },
+        "repair_only_grpo_1.5b/generic": {
+          "n": 84,
+          "old_weak": 11,
+          "new_weak": 11,
+          "old_strong": 10,
+          "new_strong": 10
+        },
+        "repair_only_grpo_1.5b/misleading": {
+          "n": 84,
+          "old_weak": 11,
+          "new_weak": 11,
+          "old_strong": 8,
+          "new_strong": 8
+        },
+        "repair_only_grpo_1.5b/fresh_retry": {
+          "n": 84,
+          "old_weak": 29,
+          "new_weak": 29,
+          "old_strong": 24,
+          "new_strong": 24
+        },
+        "dev_grpo_1.5b/informative": {
+          "n": 84,
+          "old_weak": 10,
+          "new_weak": 10,
+          "old_strong": 8,
+          "new_strong": 8
+        },
+        "dev_grpo_1.5b/generic": {
+          "n": 84,
+          "old_weak": 12,
+          "new_weak": 12,
+          "old_strong": 9,
+          "new_strong": 9
+        },
+        "dev_grpo_1.5b/misleading": {
+          "n": 84,
+          "old_weak": 9,
+          "new_weak": 9,
+          "old_strong": 8,
+          "new_strong": 8
+        },
+        "dev_grpo_1.5b/fresh_retry": {
+          "n": 84,
+          "old_weak": 35,
+          "new_weak": 35,
+          "old_strong": 29,
+          "new_strong": 29
+        }
+      },
+      "score_changes": [],
+      "status_only_changes": [],
+      "source_changes": [],
+      "error_details": [
+        {
+          "task_id": "Mbpp/101",
+          "field": "weak",
+          "status": "TIMEOUT",
+          "detail": "timeout>6s"
+        },
+        {
+          "task_id": "Mbpp/101",
+          "field": "strong",
+          "status": "TIMEOUT",
+          "detail": "timeout>8s"
+        },
+        {
+          "task_id": "Mbpp/71",
+          "field": "weak",
+          "status": "TIMEOUT",
+          "detail": "timeout>6s"
+        },
+        {
+          "task_id": "Mbpp/71",
+          "field": "strong",
+          "status": "TIMEOUT",
+          "detail": "timeout>8s"
+        },
+        {
+          "task_id": "HumanEval/109",
+          "field": "weak",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/109",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "Mbpp/765",
+          "field": "weak",
+          "status": "TIMEOUT",
+          "detail": "timeout>6s"
+        },
+        {
+          "task_id": "Mbpp/765",
+          "field": "strong",
+          "status": "TIMEOUT",
+          "detail": "timeout>8s"
+        },
+        {
+          "task_id": "HumanEval/41",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        }
+      ],
+      "source_result_hashes_unchanged": {
+        "src/step4_causal_ablation.py": true,
+        "src/experiment.py": true,
+        "src/step6_scale_deanchor_probe.py": true,
+        "src/teacher_student.py": true,
+        "src/__init__.py": true,
+        "src/_mbpp_child.py": true,
+        "src/ablation_gated.py": true,
+        "src/step5_frozen_error_feedback_probe.py": true,
+        "src/dataset.py": true,
+        "src/step2_internalize.py": true,
+        "src/step3_kl_grpo.py": true,
+        "src/backend.py": true,
+        "src/sandbox.py": true,
+        "src/step1_cross_dataset.py": true,
+        "src/playbook.py": true,
+        "src/mbpp.py": true,
+        "results/step5_frozen_error_probe/summary.json": true,
+        "results/step5_frozen_error_probe/frozen_errors.json": true,
+        "results/step5_frozen_error_probe/records.jsonl": true,
+        "results/step5_frozen_error_probe/run_config.json": true
+      },
+      "limit": "Same limited grading implementation; not independent human or complete official benchmark validation. Wall-clock timeout statuses can vary under host load."
+    },
+    "step5_integer": {
+      "kind": "POSTHOC_EXACT_INTEGER_SENSITIVITY_ON_RECORDED_POSITIVES",
+      "captured_utc": "2026-12-07T02:09:06.246077+00:00",
+      "checked_unique_task_source_split": 82,
+      "false_positive_changes": [],
+      "elapsed_seconds": 4.517617458477616,
+      "original_scores_overwritten": false,
+      "no_model_imports": true,
+      "step6_processes_at_end": [
+        {
+          "pid": 3419,
+          "elapsed": "12:23",
+          "module": "src.step6_scale_deanchor_probe"
+        },
+        {
+          "pid": 3425,
+          "elapsed": "12:23",
+          "module": "src.step6_scale_deanchor_probe"
+        }
+      ],
+      "step6_summary_exists": false,
+      "scope": "Stricter integer equality checked only on recorded HumanEval positives; original grader and raw results not changed; no model calls."
+    },
+    "step6": {
+      "kind": "READ_ONLY_LOW_PRIORITY_CPU_RECHECK",
+      "captured_utc": "2026-12-07T02:40:34.222098+00:00",
+      "python": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+      "numpy_version": "2.3.2",
+      "no_model_imports": true,
+      "resource_policy": "Single serial worker, nice=19, BLAS/OMP threads=1, CUDA hidden for this process only. No writes to Gemini source/results.",
+      "processed_rows": 756,
+      "expected_rows": 756,
+      "complete": true,
+      "unique_outputs": 669,
+      "elapsed_seconds": 166.62584003806114,
+      "frozen_set_rebuilt_exactly": true,
+      "cache_hashes": {
+        "mbpp_plus_splits.json": "b82b1d9835e0baee91e26e754118fed69f9149dcfbc169b8735b27027fa64ee8",
+        "humaneval_plus_prepared.json": "b2b00e4335e46cddec7ac0d9467fdb1d3a08b397e9a7dfee941a528dde0618fb"
+      },
+      "positive_probes": [],
+      "exact_integer_positive_checks": 248,
+      "exact_integer_changes": [],
+      "counts": {
+        "base_1.5b/deanchored_feedback": {
+          "n": 84,
+          "old_weak": 28,
+          "new_weak": 28,
+          "old_strong": 20,
+          "new_strong": 20
+        },
+        "draft_only_grpo_1.5b/deanchored_feedback": {
+          "n": 84,
+          "old_weak": 32,
+          "new_weak": 32,
+          "old_strong": 29,
+          "new_strong": 29
+        },
+        "repair_only_grpo_1.5b/deanchored_feedback": {
+          "n": 84,
+          "old_weak": 26,
+          "new_weak": 26,
+          "old_strong": 22,
+          "new_strong": 22
+        },
+        "dev_grpo_1.5b/deanchored_feedback": {
+          "n": 84,
+          "old_weak": 34,
+          "new_weak": 34,
+          "old_strong": 30,
+          "new_strong": 30
+        },
+        "base_7b/informative": {
+          "n": 84,
+          "old_weak": 38,
+          "new_weak": 38,
+          "old_strong": 34,
+          "new_strong": 34
+        },
+        "base_7b/generic": {
+          "n": 84,
+          "old_weak": 41,
+          "new_weak": 41,
+          "old_strong": 34,
+          "new_strong": 34
+        },
+        "base_7b/misleading": {
+          "n": 84,
+          "old_weak": 37,
+          "new_weak": 37,
+          "old_strong": 32,
+          "new_strong": 32
+        },
+        "base_7b/fresh_retry": {
+          "n": 84,
+          "old_weak": 56,
+          "new_weak": 56,
+          "old_strong": 47,
+          "new_strong": 47
+        },
+        "base_7b/deanchored_feedback": {
+          "n": 84,
+          "old_weak": 53,
+          "new_weak": 53,
+          "old_strong": 44,
+          "new_strong": 44
+        }
+      },
+      "score_changes": [],
+      "status_only_changes": [],
+      "source_changes": [],
+      "error_details": [
+        {
+          "task_id": "HumanEval/100",
+          "field": "weak",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/100",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/41",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/49",
+          "field": "weak",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/49",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "child exit -9: "
+        },
+        {
+          "task_id": "HumanEval/137",
+          "field": "weak",
+          "status": "ERROR",
+          "detail": "NameError: name 'Union' is not defined"
+        },
+        {
+          "task_id": "HumanEval/137",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "NameError: name 'Union' is not defined"
+        },
+        {
+          "task_id": "HumanEval/57",
+          "field": "weak",
+          "status": "ERROR",
+          "detail": "NameError: name 'List' is not defined"
+        },
+        {
+          "task_id": "HumanEval/57",
+          "field": "strong",
+          "status": "ERROR",
+          "detail": "NameError: name 'List' is not defined"
+        },
+        {
+          "task_id": "Mbpp/71",
+          "field": "weak",
+          "status": "TIMEOUT",
+          "detail": "timeout>6s"
+        },
+        {
+          "task_id": "Mbpp/71",
+          "field": "strong",
+          "status": "TIMEOUT",
+          "detail": "timeout>8s"
+        },
+        {
+          "task_id": "Mbpp/765",
+          "field": "strong",
+          "status": "TIMEOUT",
+          "detail": "timeout>8s"
+        },
+        {
+          "task_id": "Mbpp/765",
+          "field": "weak",
+          "status": "TIMEOUT",
+          "detail": "timeout>6s"
+        }
+      ],
+      "source_result_hashes_unchanged": {
+        "src/step4_causal_ablation.py": true,
+        "src/experiment.py": true,
+        "src/step6_scale_deanchor_probe.py": true,
+        "src/teacher_student.py": true,
+        "src/__init__.py": true,
+        "src/_mbpp_child.py": true,
+        "src/ablation_gated.py": true,
+        "src/step5_frozen_error_feedback_probe.py": true,
+        "src/dataset.py": true,
+        "src/step2_internalize.py": true,
+        "src/step3_kl_grpo.py": true,
+        "src/backend.py": true,
+        "src/sandbox.py": true,
+        "src/step1_cross_dataset.py": true,
+        "src/playbook.py": true,
+        "src/mbpp.py": true,
+        "results/step6_scale_deanchor_probe/summary.json": true,
+        "results/step6_scale_deanchor_probe/new_records.jsonl": true,
+        "results/step6_scale_deanchor_probe/run_config.json": true,
+        "results/step5_frozen_error_probe/summary.json": true,
+        "results/step5_frozen_error_probe/frozen_errors.json": true,
+        "results/step5_frozen_error_probe/records.jsonl": true,
+        "results/step5_frozen_error_probe/run_config.json": true
+      },
+      "limit": "Same limited grading implementation; not independent human or complete official benchmark validation. Wall-clock timeout statuses can vary under host load."
+    },
+    "step7": {
+      "kind": "READ_ONLY_STEP7_CPU_RECHECK_WITH_VERIFIED_PRIOR_CACHE",
+      "captured_utc": "2026-12-07T07:04:40.313389+00:00",
+      "python": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+      "numpy_version": "2.3.2",
+      "no_model_imports": true,
+      "resource_policy": "One serial worker at nice19, BLAS/OMP1, CUDA hidden. No writes to Gemini source/results.",
+      "new_probe_rows": 1680,
+      "e2e_episodes": 720,
+      "raw_source_records_checked": 4344,
+      "total_unique_task_sources": 1991,
+      "processed_unique_task_sources": 1991,
+      "newly_regraded_task_sources": 1650,
+      "prior_verified_cache_hits": 341,
+      "prior_cache_conflicting_keys": 0,
+      "actual_grader_calls": 3212,
+      "recorded_grade_checks": 6024,
+      "processed_grade_checks": 6024,
+      "complete": true,
+      "elapsed_seconds": 307.40304479096085,
+      "score_changes": [],
+      "status_only_changes": [],
+      "source_changes": [],
+      "exact_integer_positive_checks": 397,
+      "exact_integer_changes": [],
+      "source_result_hashes_unchanged": {
+        "src/step4_causal_ablation.py": true,
+        "src/experiment.py": true,
+        "src/step6_scale_deanchor_probe.py": true,
+        "src/teacher_student.py": true,
+        "src/__init__.py": true,
+        "src/_mbpp_child.py": true,
+        "src/ablation_gated.py": true,
+        "src/step5_frozen_error_feedback_probe.py": true,
+        "src/dataset.py": true,
+        "src/step2_internalize.py": true,
+        "src/step3_kl_grpo.py": true,
+        "src/backend.py": true,
+        "src/sandbox.py": true,
+        "src/step1_cross_dataset.py": true,
+        "src/playbook.py": true,
+        "src/mbpp.py": true,
+        "src/step7_deanchored_contrastive_grpo.py": true,
+        "results/step7_deanchored_contrastive_grpo/probe_records.jsonl": true,
+        "results/step7_deanchored_contrastive_grpo/e2e_deanchored_episodes.jsonl": true,
+        "results/step5_frozen_error_probe/records.jsonl": true,
+        "results/step6_scale_deanchor_probe/new_records.jsonl": true
+      },
+      "cache_provenance": "Exact task+normalized-source matches from SHA-bound Step5/6 artifacts whose full CPU regrading and exact-integer positive checks passed in prior review receipts. Current grading source/data hashes are bound.",
+      "limit": "Same custom/reduced grading family, not independent human or official full benchmark validation."
+    },
+    "step8": {
+      "kind": "READ_ONLY_STEP8_CPU_RECHECK_WITH_VERIFIED_STEP5_7_CACHE",
+      "captured_utc": "2026-12-07T07:55:01.603537+00:00",
+      "python": "/root/rivermind-data/developmental-rsi-eval/.venv/bin/python",
+      "numpy_version": "2.3.2",
+      "no_model_imports": true,
+      "resource_policy": "One serial worker at nice19, BLAS/OMP1, CUDA hidden. No writes to Gemini source/results.",
+      "part_a_rows": 252,
+      "part_b_rows": 870,
+      "reused_true_feedback_rows": 290,
+      "new_model_output_rows": 832,
+      "raw_source_records_checked": 1122,
+      "total_unique_task_sources": 929,
+      "processed_unique_task_sources": 929,
+      "newly_regraded_task_sources": 512,
+      "prior_verified_cache_hits": 417,
+      "prior_cache_conflicting_keys": 0,
+      "actual_grader_calls": 935,
+      "recorded_grade_checks": 2244,
+      "processed_grade_checks": 2244,
+      "complete": true,
+      "elapsed_seconds": 85.36777533590794,
+      "score_changes": [],
+      "status_only_changes": [],
+      "source_changes": [],
+      "exact_integer_positive_checks": 135,
+      "exact_integer_changes": [],
+      "source_result_hashes_unchanged": {
+        "src/step4_causal_ablation.py": true,
+        "src/experiment.py": true,
+        "src/step6_scale_deanchor_probe.py": true,
+        "src/teacher_student.py": true,
+        "src/__init__.py": true,
+        "src/_mbpp_child.py": true,
+        "src/ablation_gated.py": true,
+        "src/step5_frozen_error_feedback_probe.py": true,
+        "src/dataset.py": true,
+        "src/step2_internalize.py": true,
+        "src/step3_kl_grpo.py": true,
+        "src/backend.py": true,
+        "src/sandbox.py": true,
+        "src/step1_cross_dataset.py": true,
+        "src/playbook.py": true,
+        "src/step8_scale_phase_and_self_owned_probe.py": true,
+        "src/mbpp.py": true,
+        "src/step7_deanchored_contrastive_grpo.py": true,
+        "results/step8_scale_phase_and_self_owned/part_a_7b_records.jsonl": true,
+        "results/step8_scale_phase_and_self_owned/part_b_self_owned_records.jsonl": true,
+        "results/step5_frozen_error_probe/records.jsonl": true,
+        "results/step6_scale_deanchor_probe/new_records.jsonl": true,
+        "results/step7_deanchored_contrastive_grpo/probe_records.jsonl": true,
+        "results/step7_deanchored_contrastive_grpo/e2e_deanchored_episodes.jsonl": true
+      },
+      "cache_provenance": "Exact task+normalized-source matches from SHA-bound Step5/6/7 artifacts whose full CPU regrading and exact-integer positive checks passed in prior review receipts. Current grading source/data hashes are bound.",
+      "limit": "Same custom/reduced grading family, not independent human or official full benchmark validation."
+    }
+  }
+}

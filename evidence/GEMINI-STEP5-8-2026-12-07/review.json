@@ -1,0 +1,974 @@
+{
+  "original_review_sha256": "c58990b9044bfc2800a97035c2990a3cde642373af8327ff4bc6238996bde403",
+  "publication_note": "Embedded evidence filenames identify original local review snapshots retained outside Git. Public projected result contents and current code are mapped by manifest.json. Review judgments are preserved; no raw strong-test inputs/caches are published.",
+  "review": {
+    "review_id": "GEMINI-STEP5-8-INTEGRATED-REVIEW-20261207",
+    "status": "REAL_REPRODUCED_DIAGNOSTIC_CHAIN_NO_CONFIRMED_DEVELOPMENTAL_OR_FEEDBACK_LEARNING_THRESHOLD",
+    "snapshot_utc": "2026-12-07T07:49:06.687243+00:00",
+    "scope": "Read-only integrated review. Earlier evidence reused by exact hashes; new Step8 outputs independently recounted and CPU regraded with exact-source verified cache. No model calls, training, GPU use, changes to original artifacts or new experiments.",
+    "verification": {
+      "step8_new_generation_records": 832,
+      "step8_total_records": 1122,
+      "reused_true_turn1_records": 290,
+      "raw_source_records_checked": 1122,
+      "task_source_combinations_checked": 929,
+      "newly_regraded": 512,
+      "fully_prior_verified_cache_hits": 417,
+      "grade_checks": 2244,
+      "score_changes": 0,
+      "status_changes": 0,
+      "source_changes": 0,
+      "integer_positive_checks": 135,
+      "integer_changes": 0,
+      "prior_step5_7_artifacts_unchanged": true,
+      "preexisting_sources_unchanged": true,
+      "bit_identical_own_turn1_links": [
+        {
+          "model": "base_1.5b",
+          "own_failures": 79,
+          "real_turn1_raw_exact_matches": 79,
+          "initial_weak_fail_but_strong_pass": [
+            "Mbpp/723",
+            "Mbpp/87"
+          ]
+        },
+        {
+          "model": "dev_grpo_1.5b",
+          "own_failures": 66,
+          "real_turn1_raw_exact_matches": 66,
+          "initial_weak_fail_but_strong_pass": [
+            "Mbpp/87",
+            "Mbpp/787"
+          ]
+        },
+        {
+          "model": "deanchored_grpo_1.5b",
+          "own_failures": 77,
+          "real_turn1_raw_exact_matches": 77,
+          "initial_weak_fail_but_strong_pass": [
+            "Mbpp/87",
+            "Mbpp/787"
+          ]
+        },
+        {
+          "model": "contrastive_fb_grpo_1.5b",
+          "own_failures": 68,
+          "real_turn1_raw_exact_matches": 68,
+          "initial_weak_fail_but_strong_pass": [
+            "Mbpp/87",
+            "Mbpp/579"
+          ]
+        }
+      ],
+      "generic_prompt_exact_repeat_check": {
+        "checked": 210,
+        "mismatches": []
+      }
+    },
+    "step_chain": [
+      {
+        "step": 5,
+        "question": "Does informative feedback help on the same frozen base errors?",
+        "answer": "No stable extra benefit over generic/shifted feedback in this implementation; fresh-solving policy outperformed old repair policy.",
+        "boundary": "Common error bank solves between-model failure-subset mismatch, not general cognitive development."
+      },
+      {
+        "step": 6,
+        "question": "Does no-old-code prompting or a larger model recover useful feedback effects?",
+        "answer": "No-old-code policy recovered much of the old repair deficit; simple fresh solving remained a strong baseline.",
+        "boundary": "Bundled role/instruction/code-visibility changes;7B lacked matched Analysis controls until Step8."
+      },
+      {
+        "step": 7,
+        "question": "Do no-old-code RL and contrastive shaping produce feedback-specific gains?",
+        "answer": "New contrastive recipe best observed E2E118/180 vs old mixed114/180, exact paired p0.6271; real31/84 vs generic27, shifted22, fresh32 on common bank.",
+        "boundary": "Multiple training changes, different update/data/compute budgets and no fresh final evaluation. Primary specificity and fresh-solving gates not confirmed."
+      },
+      {
+        "step": 8,
+        "question": "Do matched7B prompting and own-generated errors rescue those explanations?",
+        "answer": "7B real51/84 vs generic46, shifted43, fresh47, with no established extra feedback gain; own-failure within-model controls also show no stable real-over-generic advantage.",
+        "boundary": "Own-error pools vary across checkpoints. Two model sizes cannot locate a threshold; Step8 own-error PartB tests Turn1 only."
+      }
+    ],
+    "latest_7b": {
+      "table": {
+        "fresh_retry": {
+          "n": 84,
+          "weak_pass": 56,
+          "weak_rate": 0.6667,
+          "strong_pass": 47,
+          "strong_rate": 0.5595,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "deanchored_no_cot": {
+          "n": 84,
+          "weak_pass": 53,
+          "weak_rate": 0.631,
+          "strong_pass": 44,
+          "strong_rate": 0.5238,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "deanchored_generic": {
+          "n": 84,
+          "weak_pass": 51,
+          "weak_rate": 0.6071,
+          "strong_pass": 46,
+          "strong_rate": 0.5476,
+          "copied": 1,
+          "copy_rate": 0.0119
+        },
+        "deanchored_misleading": {
+          "n": 84,
+          "weak_pass": 46,
+          "weak_rate": 0.5476,
+          "strong_pass": 43,
+          "strong_rate": 0.5119,
+          "copied": 1,
+          "copy_rate": 0.0119
+        },
+        "deanchored_feedback": {
+          "n": 84,
+          "weak_pass": 54,
+          "weak_rate": 0.6429,
+          "strong_pass": 51,
+          "strong_rate": 0.6071,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "informative": {
+          "n": 84,
+          "weak_pass": 38,
+          "weak_rate": 0.4524,
+          "strong_pass": 34,
+          "strong_rate": 0.4048,
+          "copied": 1,
+          "copy_rate": 0.0119
+        },
+        "generic": {
+          "n": 84,
+          "weak_pass": 41,
+          "weak_rate": 0.4881,
+          "strong_pass": 34,
+          "strong_rate": 0.4048,
+          "copied": 1,
+          "copy_rate": 0.0119
+        }
+      },
+      "pairs": {
+        "deanchored_feedback_vs_deanchored_generic": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 12,
+            "lost": 9,
+            "mean_diff": 0.0357,
+            "mcnemar_p": 0.6636238098144531,
+            "reported_ci95": [
+              -0.0714,
+              0.1429
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 12,
+            "lost": 7,
+            "mean_diff": 0.0595,
+            "mcnemar_p": 0.359283447265625,
+            "reported_ci95": [
+              -0.0476,
+              0.1667
+            ]
+          }
+        },
+        "deanchored_feedback_vs_deanchored_misleading": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 15,
+            "lost": 7,
+            "mean_diff": 0.0952,
+            "mcnemar_p": 0.13380050659179688,
+            "reported_ci95": [
+              -0.0119,
+              0.2024
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 15,
+            "lost": 7,
+            "mean_diff": 0.0952,
+            "mcnemar_p": 0.13380050659179688,
+            "reported_ci95": [
+              -0.0119,
+              0.2024
+            ]
+          }
+        },
+        "deanchored_feedback_vs_fresh_retry": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 9,
+            "lost": 11,
+            "mean_diff": -0.0238,
+            "mcnemar_p": 0.8238029479980469,
+            "reported_ci95": [
+              -0.131,
+              0.0833
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 12,
+            "lost": 8,
+            "mean_diff": 0.0476,
+            "mcnemar_p": 0.5034446716308594,
+            "reported_ci95": [
+              -0.0595,
+              0.1548
+            ]
+          }
+        },
+        "deanchored_no_cot_vs_fresh_retry": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 8,
+            "lost": 11,
+            "mean_diff": -0.0357,
+            "mcnemar_p": 0.6476058959960938,
+            "reported_ci95": [
+              -0.131,
+              0.0595
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 8,
+            "lost": 11,
+            "mean_diff": -0.0357,
+            "mcnemar_p": 0.6476058959960938,
+            "reported_ci95": [
+              -0.131,
+              0.0595
+            ]
+          }
+        },
+        "deanchored_generic_vs_fresh_retry": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 8,
+            "lost": 13,
+            "mean_diff": -0.0595,
+            "mcnemar_p": 0.38331031799316406,
+            "reported_ci95": [
+              -0.1667,
+              0.0476
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 10,
+            "lost": 11,
+            "mean_diff": -0.0119,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.119,
+              0.0952
+            ]
+          }
+        },
+        "deanchored_feedback_vs_deanchored_no_cot": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 12,
+            "lost": 11,
+            "mean_diff": 0.0119,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.0952,
+              0.119
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 15,
+            "lost": 8,
+            "mean_diff": 0.0833,
+            "mcnemar_p": 0.21003961563110352,
+            "reported_ci95": [
+              -0.0238,
+              0.1905
+            ]
+          }
+        },
+        "deanchored_feedback_vs_informative": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 22,
+            "lost": 6,
+            "mean_diff": 0.1905,
+            "mcnemar_p": 0.0037191659212112427,
+            "reported_ci95": [
+              0.0714,
+              0.3095
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 23,
+            "lost": 6,
+            "mean_diff": 0.2024,
+            "mcnemar_p": 0.002315700054168701,
+            "reported_ci95": [
+              0.0833,
+              0.3214
+            ]
+          }
+        },
+        "informative_vs_generic": {
+          "weak_pass": {
+            "n": 84,
+            "gained": 6,
+            "lost": 9,
+            "mean_diff": -0.0357,
+            "mcnemar_p": 0.6072387695312499,
+            "reported_ci95": [
+              -0.131,
+              0.0595
+            ]
+          },
+          "strong_pass": {
+            "n": 84,
+            "gained": 7,
+            "lost": 7,
+            "mean_diff": 0,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.0833,
+              0.0952
+            ]
+          }
+        }
+      },
+      "scale_interactions": {
+        "base_7b_vs_base_1.5b": {
+          "did_fb_minus_gen_weak_pass": {
+            "did": 0.0833,
+            "reported_ci95": [
+              -0.0357,
+              0.2024
+            ]
+          },
+          "did_fb_minus_misl_weak_pass": {
+            "did": 0.0833,
+            "reported_ci95": [
+              -0.0595,
+              0.2262
+            ]
+          },
+          "did_fb_minus_fresh_weak_pass": {
+            "did": -0.0952,
+            "reported_ci95": [
+              -0.2381,
+              0.0476
+            ]
+          },
+          "did_fb_minus_gen_strong_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0595,
+              0.1786
+            ]
+          },
+          "did_fb_minus_misl_strong_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0714,
+              0.1905
+            ]
+          },
+          "did_fb_minus_fresh_strong_pass": {
+            "did": -0.0714,
+            "reported_ci95": [
+              -0.2024,
+              0.0595
+            ]
+          }
+        },
+        "base_7b_vs_dev_grpo_1.5b": {
+          "did_fb_minus_gen_weak_pass": {
+            "did": 0.0238,
+            "reported_ci95": [
+              -0.119,
+              0.1667
+            ]
+          },
+          "did_fb_minus_misl_weak_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0952,
+              0.2143
+            ]
+          },
+          "did_fb_minus_fresh_weak_pass": {
+            "did": 0.0238,
+            "reported_ci95": [
+              -0.131,
+              0.1786
+            ]
+          },
+          "did_fb_minus_gen_strong_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0833,
+              0.1905
+            ]
+          },
+          "did_fb_minus_misl_strong_pass": {
+            "did": 0.0357,
+            "reported_ci95": [
+              -0.119,
+              0.1905
+            ]
+          },
+          "did_fb_minus_fresh_strong_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0833,
+              0.2024
+            ]
+          }
+        },
+        "base_7b_vs_contrastive_fb_grpo_1.5b": {
+          "did_fb_minus_gen_weak_pass": {
+            "did": 0.0476,
+            "reported_ci95": [
+              -0.0714,
+              0.1667
+            ]
+          },
+          "did_fb_minus_misl_weak_pass": {
+            "did": 0.0238,
+            "reported_ci95": [
+              -0.131,
+              0.1786
+            ]
+          },
+          "did_fb_minus_fresh_weak_pass": {
+            "did": -0.0238,
+            "reported_ci95": [
+              -0.1786,
+              0.119
+            ]
+          },
+          "did_fb_minus_gen_strong_pass": {
+            "did": 0.0119,
+            "reported_ci95": [
+              -0.1071,
+              0.131
+            ]
+          },
+          "did_fb_minus_misl_strong_pass": {
+            "did": -0.0119,
+            "reported_ci95": [
+              -0.1548,
+              0.131
+            ]
+          },
+          "did_fb_minus_fresh_strong_pass": {
+            "did": 0.0595,
+            "reported_ci95": [
+              -0.0952,
+              0.2143
+            ]
+          }
+        }
+      }
+    },
+    "own_error_table": {
+      "base_1.5b": {
+        "self_deanchored_feedback": {
+          "n": 79,
+          "weak_pass": 27,
+          "weak_rate": 0.3418,
+          "strong_pass": 24,
+          "strong_rate": 0.3038,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "self_deanchored_generic": {
+          "n": 79,
+          "weak_pass": 27,
+          "weak_rate": 0.3418,
+          "strong_pass": 22,
+          "strong_rate": 0.2785,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "self_deanchored_misleading": {
+          "n": 79,
+          "weak_pass": 24,
+          "weak_rate": 0.3038,
+          "strong_pass": 22,
+          "strong_rate": 0.2785,
+          "copied": 0,
+          "copy_rate": 0
+        }
+      },
+      "dev_grpo_1.5b": {
+        "self_deanchored_feedback": {
+          "n": 66,
+          "weak_pass": 10,
+          "weak_rate": 0.1515,
+          "strong_pass": 11,
+          "strong_rate": 0.1667,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "self_deanchored_generic": {
+          "n": 66,
+          "weak_pass": 10,
+          "weak_rate": 0.1515,
+          "strong_pass": 11,
+          "strong_rate": 0.1667,
+          "copied": 0,
+          "copy_rate": 0
+        },
+        "self_deanchored_misleading": {
+          "n": 66,
+          "weak_pass": 17,
+          "weak_rate": 0.2576,
+          "strong_pass": 15,
+          "strong_rate": 0.2273,
+          "copied": 0,
+          "copy_rate": 0
+        }
+      },
+      "deanchored_grpo_1.5b": {
+        "self_deanchored_feedback": {
+          "n": 77,
+          "weak_pass": 20,
+          "weak_rate": 0.2597,
+          "strong_pass": 14,
+          "strong_rate": 0.1818,
+          "copied": 4,
+          "copy_rate": 0.0519
+        },
+        "self_deanchored_generic": {
+          "n": 77,
+          "weak_pass": 22,
+          "weak_rate": 0.2857,
+          "strong_pass": 18,
+          "strong_rate": 0.2338,
+          "copied": 6,
+          "copy_rate": 0.0779
+        },
+        "self_deanchored_misleading": {
+          "n": 77,
+          "weak_pass": 17,
+          "weak_rate": 0.2208,
+          "strong_pass": 15,
+          "strong_rate": 0.1948,
+          "copied": 7,
+          "copy_rate": 0.0909
+        }
+      },
+      "contrastive_fb_grpo_1.5b": {
+        "self_deanchored_feedback": {
+          "n": 68,
+          "weak_pass": 19,
+          "weak_rate": 0.2794,
+          "strong_pass": 14,
+          "strong_rate": 0.2059,
+          "copied": 7,
+          "copy_rate": 0.1029
+        },
+        "self_deanchored_generic": {
+          "n": 68,
+          "weak_pass": 22,
+          "weak_rate": 0.3235,
+          "strong_pass": 19,
+          "strong_rate": 0.2794,
+          "copied": 6,
+          "copy_rate": 0.0882
+        },
+        "self_deanchored_misleading": {
+          "n": 68,
+          "weak_pass": 9,
+          "weak_rate": 0.1324,
+          "strong_pass": 7,
+          "strong_rate": 0.1029,
+          "copied": 2,
+          "copy_rate": 0.0294
+        }
+      }
+    },
+    "own_error_pairs": {
+      "base_1.5b": {
+        "self_deanchored_feedback_vs_self_deanchored_generic": {
+          "weak_pass": {
+            "n": 79,
+            "gained": 7,
+            "lost": 7,
+            "mean_diff": 0,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.0886,
+              0.0886
+            ]
+          },
+          "strong_pass": {
+            "n": 79,
+            "gained": 8,
+            "lost": 6,
+            "mean_diff": 0.0253,
+            "mcnemar_p": 0.79052734375,
+            "reported_ci95": [
+              -0.0633,
+              0.1266
+            ]
+          }
+        },
+        "self_deanchored_feedback_vs_self_deanchored_misleading": {
+          "weak_pass": {
+            "n": 79,
+            "gained": 10,
+            "lost": 7,
+            "mean_diff": 0.038,
+            "mcnemar_p": 0.629058837890625,
+            "reported_ci95": [
+              -0.0633,
+              0.1392
+            ]
+          },
+          "strong_pass": {
+            "n": 79,
+            "gained": 9,
+            "lost": 7,
+            "mean_diff": 0.0253,
+            "mcnemar_p": 0.803619384765625,
+            "reported_ci95": [
+              -0.0759,
+              0.1266
+            ]
+          }
+        }
+      },
+      "dev_grpo_1.5b": {
+        "self_deanchored_feedback_vs_self_deanchored_generic": {
+          "weak_pass": {
+            "n": 66,
+            "gained": 6,
+            "lost": 6,
+            "mean_diff": 0,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.0909,
+              0.1061
+            ]
+          },
+          "strong_pass": {
+            "n": 66,
+            "gained": 6,
+            "lost": 6,
+            "mean_diff": 0,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.1061,
+              0.1061
+            ]
+          }
+        },
+        "self_deanchored_feedback_vs_self_deanchored_misleading": {
+          "weak_pass": {
+            "n": 66,
+            "gained": 2,
+            "lost": 9,
+            "mean_diff": -0.1061,
+            "mcnemar_p": 0.0654296875,
+            "reported_ci95": [
+              -0.197,
+              -0.0152
+            ]
+          },
+          "strong_pass": {
+            "n": 66,
+            "gained": 3,
+            "lost": 7,
+            "mean_diff": -0.0606,
+            "mcnemar_p": 0.34375,
+            "reported_ci95": [
+              -0.1515,
+              0.0303
+            ]
+          }
+        }
+      },
+      "deanchored_grpo_1.5b": {
+        "self_deanchored_feedback_vs_self_deanchored_generic": {
+          "weak_pass": {
+            "n": 77,
+            "gained": 8,
+            "lost": 10,
+            "mean_diff": -0.026,
+            "mcnemar_p": 0.8145294189453125,
+            "reported_ci95": [
+              -0.1299,
+              0.0779
+            ]
+          },
+          "strong_pass": {
+            "n": 77,
+            "gained": 4,
+            "lost": 8,
+            "mean_diff": -0.0519,
+            "mcnemar_p": 0.3876953125,
+            "reported_ci95": [
+              -0.1429,
+              0.039
+            ]
+          }
+        },
+        "self_deanchored_feedback_vs_self_deanchored_misleading": {
+          "weak_pass": {
+            "n": 77,
+            "gained": 10,
+            "lost": 7,
+            "mean_diff": 0.039,
+            "mcnemar_p": 0.629058837890625,
+            "reported_ci95": [
+              -0.0649,
+              0.1429
+            ]
+          },
+          "strong_pass": {
+            "n": 77,
+            "gained": 5,
+            "lost": 6,
+            "mean_diff": -0.013,
+            "mcnemar_p": 1,
+            "reported_ci95": [
+              -0.1039,
+              0.0779
+            ]
+          }
+        }
+      },
+      "contrastive_fb_grpo_1.5b": {
+        "self_deanchored_feedback_vs_self_deanchored_generic": {
+          "weak_pass": {
+            "n": 68,
+            "gained": 5,
+            "lost": 8,
+            "mean_diff": -0.0441,
+            "mcnemar_p": 0.5810546875,
+            "reported_ci95": [
+              -0.1471,
+              0.0588
+            ]
+          },
+          "strong_pass": {
+            "n": 68,
+            "gained": 3,
+            "lost": 8,
+            "mean_diff": -0.0735,
+            "mcnemar_p": 0.2265625,
+            "reported_ci95": [
+              -0.1618,
+              0.0147
+            ]
+          }
+        },
+        "self_deanchored_feedback_vs_self_deanchored_misleading": {
+          "weak_pass": {
+            "n": 68,
+            "gained": 13,
+            "lost": 3,
+            "mean_diff": 0.1471,
+            "mcnemar_p": 0.021270751953125,
+            "reported_ci95": [
+              0.0441,
+              0.25
+            ]
+          },
+          "strong_pass": {
+            "n": 68,
+            "gained": 10,
+            "lost": 3,
+            "mean_diff": 0.1029,
+            "mcnemar_p": 0.09228515625,
+            "reported_ci95": [
+              0,
+              0.2059
+            ]
+          }
+        }
+      }
+    },
+    "negative_control_trap": {
+      "scope": "The new contrastive checkpoint, own failures",
+      "overall": {
+        "n": 68,
+        "real_strong": 14,
+        "generic_strong": 19,
+        "shifted_strong": 7,
+        "real_vs_generic": {
+          "n": 68,
+          "gained": 3,
+          "lost": 8,
+          "mean_diff": -0.0735,
+          "mcnemar_p": 0.2265625,
+          "reported_ci95": [
+            -0.1618,
+            0.0147
+          ]
+        },
+        "real_vs_shifted": {
+          "n": 68,
+          "gained": 10,
+          "lost": 3,
+          "mean_diff": 0.1029,
+          "mcnemar_p": 0.09228515625,
+          "reported_ci95": [
+            0,
+            0.2059
+          ]
+        },
+        "posthoc_generic_vs_shifted": {
+          "n": 68,
+          "gained": 13,
+          "lost": 1,
+          "mean_diff": 0.1765,
+          "mcnemar_p": 0.0018310546875
+        }
+      },
+      "mbpp_subgroup": {
+        "n": 41,
+        "real_strong": 11,
+        "generic_strong": 13,
+        "shifted_strong": 2,
+        "real_vs_shifted": {
+          "n": 41,
+          "gained": 9,
+          "lost": 0,
+          "mean_diff": 0.2195,
+          "mcnemar_p": 0.00390625,
+          "reported_ci95": [
+            0.0976,
+            0.3415
+          ]
+        },
+        "real_vs_generic": {
+          "n": 41,
+          "gained": 2,
+          "lost": 4,
+          "mean_diff": -0.0488,
+          "mcnemar_p": 0.6875,
+          "reported_ci95": [
+            -0.1707,
+            0.0732
+          ]
+        }
+      },
+      "humaneval_subgroup": {
+        "n": 27,
+        "real_strong": 3,
+        "generic_strong": 6,
+        "shifted_strong": 5
+      },
+      "interpretation": "Real>shifted alone does not establish useful true information; generic also beats shifted and real does not beat generic here. Subgroup/exploratory comparisons must retain opposite and null results."
+    },
+    "retained_conclusions": [
+      "A stronger solver, changed copying behavior, and a reliable incremental benefit from feedback are distinct measurements and cannot substitute for each other",
+      "In these local policies prompt/interface changes alter task outcomes substantially; code-visibility-only causality remains unisolated",
+      "Adding matched Analysis prompts for7B and replacing base-generated errors with own-generated errors did not establish the claimed positive feedback-learning effect",
+      "New training/checkpoints/controls are useful reproducible assets; neither118/180 nor positive model likelihood-difference reward establishes improved learning ability"
+    ],
+    "unknowns": [
+      "Whether a genuinely informative feedback task with a valid positive control yields a different outcome",
+      "Whether any latent dependence among foundational task competence, feedback interpretation, regulation and retention exists; these studies do not identify it",
+      "Robust gains across training seeds, independent fresh tasks, longer experience sequences, retention, transfer and learning efficiency",
+      "Whether reported training execution/PMI rewards are fully faithful; original candidate text/token IDs are missing"
+    ],
+    "measurement_findings": {
+      "base_1.5b": {
+        "mbpp_own_failure_count": 43,
+        "first_failed_assertion_already_in_prompt": 39
+      },
+      "dev_grpo_1.5b": {
+        "mbpp_own_failure_count": 35,
+        "first_failed_assertion_already_in_prompt": 33
+      },
+      "deanchored_grpo_1.5b": {
+        "mbpp_own_failure_count": 50,
+        "first_failed_assertion_already_in_prompt": 46
+      },
+      "contrastive_fb_grpo_1.5b": {
+        "mbpp_own_failure_count": 41,
+        "first_failed_assertion_already_in_prompt": 40
+      }
+    },
+    "statistical_limits": [
+      "The steps reuse checkpoints, fixed tasks and raw outputs; not four independent replications or longitudinal developmental generations",
+      "Step8 PartB is Turn1 only. Step7 final permits Turn1+Turn2; do not compare their repair totals as if identical horizons",
+      "Own failure pools differ across models, so within-model paired feedback contrasts are interpretable; conditional repair rates across models are not a causal training comparison",
+      "Shifted feedback is unrelated cross-task feedback, not necessarily plausible misinformation; real>shifted alone can arise from shifted feedback harm",
+      "One training seed and repeatedly consulted public tasks; no fresh final held-out confirmation, no general equivalence or universal incapacity conclusion",
+      "Source/result hashes and exact p/mean/counts independently checked; bootstrap interval endpoints read from original summaries",
+      "Step7 reward/control-data/refresh/update budgets differ; original candidate text/token IDs absent despite logged rewards/source hashes",
+      "No retention, longitudinal learning efficiency, cognitive-dependency causality or recursive improvement evaluated"
+    ],
+    "engineering_limits": [
+      "Step7 logs4776 per-candidate rewards/statuses/short hashes but no original text/token IDs; training execution and PMI cannot be fully replayed",
+      "Step7 run_config was overwritten by eval-stage invocation; no preserved original per-stage CLI binding",
+      "CPU checks use the same reduced/custom scoring family plus stricter integer positives; not independent human scoring or full official benchmark validation",
+      "Two initially strong-correct but weak-failing tasks per own-failure model pool mean the counts are Turn1 strong passes, not necessarily all newly corrected errors"
+    ],
+    "prior_work_check": [
+      {
+        "title": "SCoRe: Training Language Models to Self-Correct via Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2409.12917",
+        "relevance": "Reports trainable self-correction in its own settings and discusses error-distribution mismatch and behavior collapse. Local negative results do not refute this broader literature; own-distribution assessment is an established diagnostic principle."
+      },
+      {
+        "title": "CL-bench: A Benchmark for Context Learning",
+        "url": "https://arxiv.org/abs/2602.03587",
+        "relevance": "Expert-built tasks require new content from their supplied context. Its design offers a reusable way to separate pretrained task competence from acquiring necessary new information; this review did not run it."
+      },
+      {
+        "title": "Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments",
+        "url": "https://arxiv.org/abs/2606.05661",
+        "relevance": "Sequential tasks share learnable latent structure and compare experience gains against prior capability. More aligned with cumulative learning than repeated fixed-checkpoint repair; distinct from the similarly named context-learning CL-bench. Not run or replicated here."
+      }
+    ],
+    "recommended_decision": "Do not scale the current compound reward recipe or claim a developmental phase transition on these results. Keep the strongest baseline and all negative outcomes. Next choose one bounded assay, reusing mature tasks/methods, in which feedback supplies needed new information and a credible ideal-feedback/Oracle control establishes headroom; then decide whether training is worthwhile. No next experiment is authorized or executed by this review.",
+    "posthoc_policy_scope": "One-retry full180-task policy estimates are retained in the recount as exploratory engineering metrics; not comparable to Step7 final up-to-two-retry scores or a causal ability ranking.",
+    "evidence": {
+      "gemini-review-followup-20261207-verdict.json": {
+        "bytes": 6402,
+        "sha256": "327acc5def82719d50439959a0b8ddc2ff556142405060add5c5961ba2cd7989"
+      },
+      "gemini-review-step6-20261207-verdict.json": {
+        "bytes": 18113,
+        "sha256": "9eba7e834cbddfe900e2ee75aaa86f8a5f2b73b62a9697fb1a117ece663ef6f6"
+      },
+      "gemini-review-step7-20261207-verdict.json": {
+        "bytes": 19669,
+        "sha256": "a9a9aa718d8b2c43e92c2a3f5b9cd362a5124d7b01b551f064c02ff7276f306c"
+      },
+      "gemini-review-step5-8-20261207-snapshot.json": {
+        "bytes": 2077858,
+        "sha256": "909496515cf2beb568dfeb64612988d65709fa36c25cc0cd4135b14fe060a2fc"
+      },
+      "gemini-review-step5-8-20261207-recount.json": {
+        "bytes": 102890,
+        "sha256": "ae864a7e69de2ac20e5bdc714ababfbd4a8a37dc9525c8836a77ec464a36134e"
+      },
+      "gemini-review-step5-8-20261207-cpu.json": {
+        "bytes": 2360,
+        "sha256": "1a52008d8557e21f950f6df60eab29bcf9b99c8cd382deb849f9d17b814ba68b"
+      }
+    }
+  }
+}
