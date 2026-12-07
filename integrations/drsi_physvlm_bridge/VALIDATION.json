@@ -1,0 +1,97 @@
+{
+  "release": "drsi_physvlm_bridge_fixed_v1",
+  "date": "2026-12-07",
+  "status": "CPU_AND_LINUX_REGRESSIONS_PASS_GPU_SMOKE_PENDING",
+  "source_sha256": "b09a3bf3a6d72da7ece38eba35f369808fe4788c8b85ddb24bae3a267dffe7a6",
+  "cpu": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": [],
+    "passed": true,
+    "scope": "CPU regressions with pinned upstream source and generated image/video fixtures; no VLM or GPU"
+  },
+  "linux_launcher": {
+    "status": "LINUX_FIXED_LAUNCHER_PASS",
+    "source_sha256": "b09a3bf3a6d72da7ece38eba35f369808fe4788c8b85ddb24bae3a267dffe7a6",
+    "checks": {
+      "full_bounded_flow": {
+        "pass": true,
+        "gpu_training_commands": 3,
+        "gpu_eval_commands": 9,
+        "exclusions_forwarded": true,
+        "training_max_steps": 2,
+        "all_eval_sample_limits": 1,
+        "cpu_preflight_before_gpu": true
+      },
+      "training_only_fresh_directory": {
+        "pass": true
+      },
+      "preflight_no_gpu_commands": {
+        "pass": true,
+        "commands": 9
+      },
+      "dry_run_no_execution": {
+        "pass": true
+      },
+      "missing_exclusions_rejected_before_execution": {
+        "pass": true
+      },
+      "duplicate_gpus_rejected": {
+        "pass": true
+      },
+      "failed_worker_cleans_siblings": {
+        "pass": true,
+        "exit": 7
+      },
+      "sigterm_cleans_worker_groups": {
+        "pass": true,
+        "exit": 143
+      }
+    },
+    "scope": "Actual Linux launcher with model/CPU commands replaced by recorder; no model, dataset or GPU operations.",
+    "model_commands_replaced_by_recorder": true
+  },
+  "upstream": {
+    "upstream_revision": "2e176e20a2deaa5ac8deea8d679706f1649b53e4",
+    "verified_source_blobs": 104
+  },
+  "corrected_review_items": {
+    "H-01": "CausalPhys required max_images; real image/video builder tests",
+    "H-02": "PhysBench correct keyword and ordered resolved paths; actual mixed media test",
+    "H-03": "Output/log directories created before launch; Linux regression",
+    "H-04": "Own process-group cleanup on failure and SIGTERM; Linux regression",
+    "H-05": "Samples and training-step bounds propagated to every stage; Linux command recording",
+    "H-06": "Required namespaced sample/scene manifest; missing/overlap/coverage guards",
+    "H-07": "Immutable fingerprints, weight identities, protected journals and strict shard merge",
+    "H-08": "Nonfresh training output rejected; logs preserved; optimizer resume explicitly unsupported",
+    "H-09": "Shared official benchmark parsers; previous reward-divergence cases fixed",
+    "H-10": "Raw candidate text and completion token IDs retained in both log branches; actual new GPU rollout still pending",
+    "H-11": "Real upstream builders and real generated-media fixtures; missing dependencies explicitly SKIP, zero skipped in this validation",
+    "additional_sampling_fix": "PhysBench subset selection matches the pinned official runner"
+  },
+  "actual_model_calls": 0,
+  "actual_gpu_allocations": 0,
+  "original_experiments_modified": false,
+  "not_validated": [
+    "Production VLM processor/inference with target weights",
+    "CUDA training backward and peak memory",
+    "Exported model reload and official evaluation with real weights",
+    "Target cluster driver/library compatibility",
+    "Scientific hypotheses or benchmark score improvements"
+  ],
+  "run_boundary": "Ready for target-machine bounded smoke using MODE=smoke; do not treat this as unconditional full-GPU-job certification.",
+  "source_file_sha256": {
+    "drsi_physvlm_bridge/official_eval.py": "eb7fce964e03fc421c91386984acde187babfa707abdbcb66d4b5911cb91550c",
+    "drsi_physvlm_bridge/prompts.py": "c3ec548587b3420c9e7b1cfb2a3c8868ee0dd0707bfcb5be5bda1972f2ab4518",
+    "drsi_physvlm_bridge/README.md": "92efdfc89efb046b2dc7ef37e40ce7ffb2ad8e36cc1adb7123a586e6279bb6ff",
+    "drsi_physvlm_bridge/requirements-cpu.txt": "79c666335b069a69888eba95dc051fefafa567d2f858d5f9e9dc0b99135d9193",
+    "drsi_physvlm_bridge/runtime.py": "30341c76b3cd95ecbb1bc1f7528119389190b3f429a64febf9bed9b3188c86f8",
+    "drsi_physvlm_bridge/run_enterprise_suite.sh": "de097dcf04fd46417d338c14ed21341376d369c118b3bb53fe56b58c8ffec110",
+    "drsi_physvlm_bridge/stats.py": "ad37dc38a9d585d3e20072666d9e111b44aca9774a5c6bfe98eb31108053049a",
+    "drsi_physvlm_bridge/vlm_anchoring_probe.py": "b4a447c08eea017f26dfb95d1edc7fcadb5d108e5556ed87a2067242f4246123",
+    "drsi_physvlm_bridge/vlm_deanchored_kl_grpo.py": "a90deb242f67195ff033a2b3aa3a8cf0711dddeb05a42d9ef5dab0d214923004",
+    "drsi_physvlm_bridge/__init__.py": "db8370edfc1ab79670e7ba9ee188a589d8552c1b307bf0a6c5e2c3e355ca8ea9",
+    "drsi_physvlm_bridge/tests/test_regressions.py": "f1578422f9ac9dc7b3495b590515f5d797349db076eff58c38646fd08af8cc51"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "origin": "Original drsi_physvlm_bridge implementation captured from the researcher-provided server; repaired in this package. Old experiment files and logs were not overwritten.",
+  "capture_utc": "2026-12-07T11:03:00.670838+00:00",
+  "original_files": {
+    "README.md": "8743eae7e48374cc24728609934c805ca7165a901f06e34df553800ed474d99f",
+    "__init__.py": "db8370edfc1ab79670e7ba9ee188a589d8552c1b307bf0a6c5e2c3e355ca8ea9",
+    "stats.py": "ad37dc38a9d585d3e20072666d9e111b44aca9774a5c6bfe98eb31108053049a",
+    "prompts.py": "c3ec548587b3420c9e7b1cfb2a3c8868ee0dd0707bfcb5be5bda1972f2ab4518",
+    "vlm_anchoring_probe.py": "75cd473e7f162e20c9dc753e6d6e0ca84638b049288021812b217f276b7cff62",
+    "run_enterprise_suite.sh": "d87d2acd329d891976b36f353edc1ff3c082fef68a759f0d176cca9da3914a8e",
+    "vlm_deanchored_kl_grpo.py": "14de547f1f06df067ad4051c20df674d75d3a32a4c44454c28906e0722a65a2c",
+    "tests/test_track_b.py": "6decd512b322bbfa0fcf1c3202d124fd44769ab3130dcc07b98f890d47722f8c"
+  },
+  "upstream_revision": "2e176e20a2deaa5ac8deea8d679706f1649b53e4"
+}

@@ -2,6 +2,10 @@
 
 项目研究目标与边界以[科研宪法](RESEARCH_CONSTITUTION.md)为准。研究进展看可核查证据及减少的不确定性，不以代码量、commit 或排行榜成绩替代。
 
+## 集群交付代码修复（2026-12-07）
+
+[PhysVLM bridge 修复版](integrations/drsi_physvlm_bridge/README.md)已完成18项CPU回归与8项Linux启动/故障检查，零跳过；[验收记录](integrations/drsi_physvlm_bridge/VALIDATION.json)。三个基准接口、评分解析、数据隔离、续跑身份与资源清理已修正。真实VLM/CUDA及导出重载仍需在目标机先跑有界smoke，本次没有新增正式实验。训练拒绝覆盖旧目录，尚不支持优化器断点续训。
+
 ## 最新进展：Step5–8 综合复核（2026-12-07）
 
 Step5–8逐步加入共同错误集、去旧代码提示、匹配诊断格式、对比式训练、7B及自身错误对照。**原始记录可复核；尚未建立训练提高反馈利用能力或发展门槛的可靠证据。**
