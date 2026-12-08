@@ -1,0 +1,26 @@
+{
+  "capture_utc": "2026-12-08T00:06:40.063362+00:00",
+  "source_files_sha256": {
+    "src/__init__.py": "e03fa8a56db92508024edc6db9afd496221dd7065c5388d7c8115164086f6cd6",
+    "src/_mbpp_child.py": "145283496b406f37c17c03d23899d6aa0959420b332cdba167fb15ac5cda2d6e",
+    "src/ablation_gated.py": "1a996bb61044565a49848aca3c0abfe077a451c68aa98a886d3ce118f1e10d41",
+    "src/backend.py": "d89fbe46071aa0dbfed4e054bf7a3348f6dd638e76c5de7a0cd19a0de2505bfd",
+    "src/cycle2_track_a_confirm.py": "954a8a58f073ee25db29574108df7484c5ef8f92aa22e3906567910128d48f4a",
+    "src/dataset.py": "a2e51b36df8a430a729a4c9050026f0db60554ed5c45208c5bc0d9d7259441a4",
+    "src/experiment.py": "85b1627d7e86cb697bd2123a095cbec1ad6ca6e76c2899dfe88853e0b2107178",
+    "src/mbpp.py": "1dae562e9c0568e3be8d608abfe88070bbb090c02f02d578b26b7aa8a43db614",
+    "src/playbook.py": "fa11c6aaff1804df20731af948be5edad5e6e6ef7d29cb32d847f60df96c0e69",
+    "src/sandbox.py": "f5fa2b75b2857465bf12ed4f6c6e2f93268eb1c6d2ba92715015294757ecdc7a",
+    "src/step1_cross_dataset.py": "b261b7ebfb171389c3d7da6ee8db253c96ff49c0cd6f8ad6336fc91c73b1018a",
+    "src/step2_internalize.py": "56f1993a6825478407367612a313d21729934887d803def770c70eb5b0c58e36",
+    "src/step3_kl_grpo.py": "1f507db499854e5e26086e0f1fc7131e62b789c7657aba95c98af258c048c6f8",
+    "src/step4_causal_ablation.py": "9a19b45d8a0201186631a8d108f0b89133fdfc494cc4e9aa3c7e59d2a8609426",
+    "src/step5_frozen_error_feedback_probe.py": "69dab801a8add4a3515904ae9dce18da58ef03f8bf744a7f862d83e8b7880331",
+    "src/step6_scale_deanchor_probe.py": "a901ed319508394fa834db7ebb6e4ba4c927539689833ce82a26fffa151908e1",
+    "src/step7_deanchored_contrastive_grpo.py": "afcddb3757efa73dd18ba98ab8f6cee5d1dc26e0e4b66d6f52989a668de6cb38",
+    "src/step8_scale_phase_and_self_owned_probe.py": "a51ee549b70984673a8c21fc8af9a7c69801276eed2cc41ea4be08ac5c4b7481",
+    "src/teacher_student.py": "4695fb8b08c7daf8015551f3813e0ff1dc915c19888104d096687ef955b633f9"
+  },
+  "shared_runtime_sha256": "30341c76b3cd95ecbb1bc1f7528119389190b3f429a64febf9bed9b3188c86f8",
+  "originals_preserved": true
+}

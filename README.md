@@ -2,6 +2,10 @@
 
 项目研究目标与边界以[科研宪法](RESEARCH_CONSTITUTION.md)为准。研究进展看可核查证据及减少的不确定性，不以代码量、commit 或排行榜成绩替代。
 
+## Cycle2 评分与记录修复（2026-12-08）
+
+[独立修复版](integrations/drsi_code_confirmation/README.md)固定大整数评分，先记录完整原文/Token IDs再评分，并绑定代码、数据、权重和参数后恢复。默认仅文件检查；旧结果不导入、不覆盖。它不能恢复旧Cycle2缺失的生成原文，也没有重新训练或重新评测。训练预算按采样组数表述，任务bootstrap不代替种子不确定性；[验证范围](integrations/drsi_code_confirmation/VALIDATION.json)。
+
 ## 集群交付代码修复（2026-12-07）
 
 [PhysVLM bridge 修复版](integrations/drsi_physvlm_bridge/README.md)已完成18项CPU回归与8项Linux启动/故障检查，零跳过；[验收记录](integrations/drsi_physvlm_bridge/VALIDATION.json)。三个基准接口、评分解析、数据隔离、续跑身份与资源清理已修正。真实VLM/CUDA及导出重载仍需在目标机先跑有界smoke，本次没有新增正式实验。训练拒绝覆盖旧目录，尚不支持优化器断点续训。

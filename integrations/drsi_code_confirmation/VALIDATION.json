@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "status": "PASS_CPU_ONLY",
+  "windows_protocol_tests": {
+    "passed": 14,
+    "failed": 0,
+    "model_backend": "deterministic test doubles"
+  },
+  "linux_protocol_tests": {
+    "passed": 14,
+    "failed": 0,
+    "model_backend": "deterministic test doubles"
+  },
+  "target_checks": {
+    "real_files_and_six_checkpoint_identities": "PASS with model loaders disabled and CUDA_VISIBLE_DEVICES empty",
+    "real_posix_grader_huge_integer_and_nearby_wrong_integer": "PASS"
+  },
+  "release": {
+    "remote_directory": "/root/rivermind-data/drsi_code_confirmation_fixed_v1_e9afa0145bdc",
+    "archive_sha256": "e9afa0145bdcfa0b73ab57669cfcf6946e3cef182137a1cd2d14d317d196c8a2",
+    "original_source_hashes_verified": 19,
+    "files_verified": 23,
+    "model_calls": 0,
+    "original_directory_modified": false
+  },
+  "original_source_hashes_unchanged": true,
+  "source_sha256": {
+    "cycle2_safety.py": "68b1d185c7cb962cc27dcb0728e71cac2f7c182dc02d51083d8f4cceec5e44b9",
+    "cycle2_track_a_confirm.py": "1bc5d4aa1481b3c9a31f8599713713958594f4c908b2afbc1e8c9207c4d9ba55",
+    "prepare.py": "9ee6edc47626b7637c938768f62afb4a27998dde5f26355437551df40aabd19d",
+    "README.md": "47e337d8573bbadb0a51deef4d71683180a320f0d33ab12037ff2f1dd62f837c",
+    "SOURCE.json": "182db4d47e3ff2d4c8b68edd9b9a5eac244fca31fc797cd173675e0cf8c17c20",
+    "tests/test_cycle2.py": "41feda05826aa7ed3400acb59830e1c652db3bc1a34d6b8a3951b22aaff4b01d"
+  },
+  "not_executed": [
+    "real model generation",
+    "GPU training or backward",
+    "rerun of existing evaluation",
+    "new BSM condition"
+  ],
+  "limits": [
+    "Old generated text remains missing and old scores are not repaired.",
+    "CPU protocol checks do not certify CUDA training or scientific gains.",
+    "The original private benchmark caches, weights and results are not published."
+  ]
+}
