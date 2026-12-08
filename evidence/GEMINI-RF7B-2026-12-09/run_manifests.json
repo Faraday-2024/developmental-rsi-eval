@@ -1,0 +1,117 @@
+{
+  "drsi_7b_dev_curriculum_v1": {
+    "fingerprint": "4962174974de3e6c929f2101c6c4958acb28882ecf5dc9aaa3610a2d2ab19346",
+    "config": {
+      "script_sha256": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+      "official_corpus_sha256": "89be0c2d1528c59ddae47b67747bbe551ca138a3f27fb6f2bcfdd496c5086ae7",
+      "gsm_parquet_sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+      "model_path": "/root/rivermind-data/models/Qwen2.5-7B-Instruct",
+      "model_config_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "total_steps": 180,
+      "group_size": 4,
+      "lr": 2e-05,
+      "beta_kl": 0.04,
+      "seed": 42,
+      "smoke": false,
+      "train_world_seeds": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039
+      ],
+      "ood_world_specs": [
+        [
+          9001,
+          150.0
+        ],
+        [
+          9002,
+          180.0
+        ],
+        [
+          9003,
+          200.0
+        ]
+      ],
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.1",
+        "peft": "0.22.0"
+      },
+      "budget_scope": "Equal optimizer step limits (180 steps/arm); prompt mix, completion tokens, updates, and FLOPs logged separately."
+    }
+  },
+  "drsi_7b_dev_curriculum_v1_priority_eval": {
+    "fingerprint": "acb4e2162ca45a7b499579727f211967714f7db58cc27c87afdc87e84e2d02a8",
+    "config": {
+      "script_sha256": "662f5dd13c6f7ab2be8b76c33d518fa9cc29427f03f9c10eca34ce502976c546",
+      "core_script_sha256": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+      "official_corpus_sha256": "89be0c2d1528c59ddae47b67747bbe551ca138a3f27fb6f2bcfdd496c5086ae7",
+      "gsm_parquet_sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+      "model_config_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+      "arms": [
+        "dev_curriculum_7b",
+        "stateless_only"
+      ],
+      "adapter_hashes": {
+        "dev_curriculum_7b": "03e4746af0931eee786b74872062ac69efbafd0c46bb90f4655b9bb937c4dee4",
+        "stateless_only": "bc7d9bab29619cad83067af1c38f90154d2e6d7ae1bf4607e2674bcef21c8094"
+      },
+      "ood_world_specs": [
+        [
+          9001,
+          150.0
+        ],
+        [
+          9002,
+          180.0
+        ],
+        [
+          9003,
+          200.0
+        ]
+      ],
+      "versions": {
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.1",
+        "peft": "0.22.0"
+      }
+    }
+  }
+}

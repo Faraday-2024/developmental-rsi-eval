@@ -1,0 +1,88 @@
+{
+  "status": "REVISE_TRAINING_AND_RESTART_NOT_A_BLANKET_PASS",
+  "scope": "Code/technical follow-up to partial score review; original files and running GPU process untouched.",
+  "what_passed": [
+    "Actual completion-logprob function matches independently computed cross entropy and gradients reach the expected completion positions in a small CPU fixture.",
+    "Previously captured1246 RF scores and1680 candidate rewards reproduce.",
+    "Training/test synthetic world seeds do not overlap, and score/model source fingerprints agree across the two evaluators."
+  ],
+  "findings": [
+    {
+      "severity": "HIGH",
+      "kind": "CONFIRMED_RESTART_BUG",
+      "title": "Priority evaluator can overwrite run binding while keeping old journals, then regenerate into them.",
+      "source": "eval_priority_dev7b.py:76-83",
+      "evidence": {
+        "old_manifest_was_overwritten": true,
+        "old_journal_remained": true,
+        "models_loaded": 0,
+        "fixture_only": true
+      },
+      "effect_on_current_run": "No duplicate captured row or mixed fingerprint was found in the reviewed snapshot; this is a restart hazard, not evidence that the current scores are wrong.",
+      "action": "Refuse nonempty unbound directories; validate existing manifests before writing; recover and deduplicate raw journals or require a fresh output directory. Do not restart the active run in place."
+    },
+    {
+      "severity": "MEDIUM",
+      "kind": "CONFIRMED_PROBABILITY_MISMATCH",
+      "title": "Sampling distribution and the probability distribution used by the policy-gradient loss differ.",
+      "source": "drsi_7b_dev_curriculum.py:593-599,657-672,725-735,795",
+      "evidence": {
+        "pretrained_models_loaded": 0,
+        "gpu_allocated": false,
+        "completion_token_alignment_matches_cross_entropy": true,
+        "gradient_reaches_completion_positions": true,
+        "prompt_and_unused_positions_excluded": true,
+        "temperature_08_sampling_probs": [
+          0.05997779220342636,
+          0.2093430757522583,
+          0.7306790947914124
+        ],
+        "temperature_1_loss_probs": [
+          0.09003057330846786,
+          0.2447284758090973,
+          0.6652409434318542
+        ],
+        "dropout_train_eval_can_change_same_input_probabilities": true,
+        "interpretation": "The logprob alignment and gradient path pass this small CPU check. The sampler/loss probability mismatch is a confirmed implementation property, not a measured estimate of its effect on the completed run."
+      },
+      "details": "Sampling uses eval mode, temperature0.8 and top_p0.95. Loss logprobs use untempered log_softmax in train mode with LoRA dropout0.05. No behavior-logprob correction is recorded. This is a custom approximate update, not a demonstrated exact on-policy GRPO implementation. A one-step unclipped REINFORCE surrogate is not itself a bug; the concern is distribution/mode consistency.",
+      "effect_on_current_run": "May change gradients and relative learning. Direction and magnitude have not been measured. It does not retroactively change independently replayed evaluation scores.",
+      "action": "Specify the intended policy and loss explicitly; align sampling/logprob temperature, top-p handling and dropout, or use a verified trainer. Freeze as a new version; do not silently alter existing training."
+    },
+    {
+      "severity": "MEDIUM",
+      "kind": "CONFIRMED_SEED_GAP",
+      "title": "The reported training seed does not pin LoRA initialization.",
+      "source": "drsi_7b_dev_curriculum.py:782-800",
+      "details": "Only a local Python RNG is set before model/adapter construction. torch.manual_seed occurs later inside generation helpers, after random LoRA construction. Initial RNG state is not recorded.",
+      "action": "Set Python/Torch/CUDA seeds before adapter construction and retain initial adapter identity; preserve the existing checkpoints as they are."
+    },
+    {
+      "severity": "MEDIUM",
+      "kind": "METHOD_CONFOUND",
+      "title": "The stateless control changes target definitions as well as history inputs.",
+      "source": "drsi_7b_dev_curriculum.py:569-588,832-836,843-854",
+      "details": "Stateless SFT/RL targets currently active channels; curriculum rewards all persistent channels and adds oracle SFT supervision. This is a comparison of complete recipes, not an isolated test of curriculum ordering or prerequisite necessity."
+    },
+    {
+      "severity": "LOW",
+      "kind": "UNTRIGGERED_LENGTH_EDGE_CASE",
+      "title": "SFT truncation has no guard when the target alone exhausts the sequence budget.",
+      "source": "drsi_7b_dev_curriculum.py:607-608",
+      "details": "If completion length >=2048, prompt slicing may produce an empty prompt or fail to bound total length. In this run the recorded maximum SFT completion is451 and maximum total is1976; this edge case was not triggered."
+    }
+  ],
+  "additional_method_limits": [
+    "25 of the final60 curriculum steps still use an external evidence map; scaffold withdrawal is partial.",
+    "The first-stage mean_r20=0 is a missing-reward default, not a capability measurement.",
+    "Single-seed, final-only adapters cannot establish the causal order in which abilities formed."
+  ],
+  "interpretation": "The positive evaluation results remain valid observations under this custom training recipe and scorer. Do not claim the entire implementation is error-free or that standard GRPO/developmental mechanism has been validated. Finish and preserve the running evaluation; fix the confirmed code/protocol issues in a separately versioned change before expanding training.",
+  "external_reference": "https://huggingface.co/docs/trl/grpo_trainer",
+  "execution": {
+    "pretrained_models_loaded": 0,
+    "gpu_used": false,
+    "running_process_changed": false
+  },
+  "status_at_final_capture": "Findings remain applicable; captured core and priority source hashes are unchanged. No historical source was silently repaired."
+}

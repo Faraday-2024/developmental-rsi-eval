@@ -2,6 +2,19 @@
 
 项目研究目标与边界以[科研宪法](RESEARCH_CONSTITUTION.md)为准。研究进展看可核查证据及减少的不确定性，不以代码量、commit 或排行榜成绩替代。
 
+## RF7B 最终复核（2026-12-09）
+
+课程训练在三个合成射频世界的原始历史 IoU 为 **0.67345**，stateless训练为 **0.44631**；有效输出90/90对59/90。共同有效59条的差仅+0.00091，主要观察收益是可靠性；错误先验+证据图条件仍有+0.05658的分数增益。
+官方长历史仍失败，且直接RL缺236条评测。**结果可复核，代码有已确认的续跑/概率一致性/种子问题；未证明Developmental RSI机制。**
+
+[审查报告](reports/GEMINI-RF7B-REVIEW-2026-12-09.md) · [原始源码及已知问题](research/gemini_rf7b_snapshot/README.md) · [结果与来源](evidence/GEMINI-RF7B-2026-12-09/manifest.json)
+
+```bash
+python scripts/verify_gemini_rf7b.py
+```
+
+本次仅发布已完成实验和事后核查，不新增模型调用。旧结果、失败及EXP-001独立人工评分PENDING均保留。
+
 ## Cycle2 评分与记录修复（2026-12-08）
 
 [独立修复版](integrations/drsi_code_confirmation/README.md)固定大整数评分，先记录完整原文/Token IDs再评分，并绑定代码、数据、权重和参数后恢复。默认仅文件检查；旧结果不导入、不覆盖。它不能恢复旧Cycle2缺失的生成原文，也没有重新训练或重新评测。训练预算按采样组数表述，任务bootstrap不代替种子不确定性；[验证范围](integrations/drsi_code_confirmation/VALIDATION.json)。
@@ -10,7 +23,7 @@
 
 [PhysVLM bridge 修复版](integrations/drsi_physvlm_bridge/README.md)已完成18项CPU回归与8项Linux启动/故障检查，零跳过；[验收记录](integrations/drsi_physvlm_bridge/VALIDATION.json)。三个基准接口、评分解析、数据隔离、续跑身份与资源清理已修正。真实VLM/CUDA及导出重载仍需在目标机先跑有界smoke，本次没有新增正式实验。训练拒绝覆盖旧目录，尚不支持优化器断点续训。
 
-## 最新进展：Step5–8 综合复核（2026-12-07）
+## 此前进展：Step5–8 综合复核（2026-12-07）
 
 Step5–8逐步加入共同错误集、去旧代码提示、匹配诊断格式、对比式训练、7B及自身错误对照。**原始记录可复核；尚未建立训练提高反馈利用能力或发展门槛的可靠证据。**
 

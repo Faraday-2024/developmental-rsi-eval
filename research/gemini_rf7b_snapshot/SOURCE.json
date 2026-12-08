@@ -1,0 +1,40 @@
+{
+  "captured_utc": "2026-12-08T16:36:46.743753+00:00",
+  "implementation": "Gemini implementation and execution; post-run review and publication prepared with Codex",
+  "purpose": "Historical experiment source, not a repaired or production-ready runner",
+  "files": {
+    "drsi_7b_dev_curriculum.py": {
+      "original_sha256": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+      "published_sha256": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+      "transformation": "none"
+    },
+    "eval_priority_dev7b.py": {
+      "original_sha256": "662f5dd13c6f7ab2be8b76c33d518fa9cc29427f03f9c10eca34ce502976c546",
+      "published_sha256": "662f5dd13c6f7ab2be8b76c33d518fa9cc29427f03f9c10eca34ce502976c546",
+      "transformation": "none"
+    },
+    "bsm_causal_ablation_7b.py": {
+      "original_sha256": "01a4126ca36c714a222f79908f1df993454bfbb82ce7d45d528bee6347a023da",
+      "published_sha256": "01a4126ca36c714a222f79908f1df993454bfbb82ce7d45d528bee6347a023da",
+      "transformation": "none"
+    },
+    "bsm_dgp/dgp.py": {
+      "original_sha256": "ad1b5937682a5f6569a38f5b4a26733652a54db664beac66a181e68ae9102f74",
+      "published_sha256": "39bcd8b51b5bc1ed45b1c21acb075ef49b612551d28cb4d7d0f3f619887d2b26",
+      "transformation": "CRLF to LF only"
+    }
+  },
+  "upstream_dgp": {
+    "repository": "https://github.com/pgasawa/continual-learning-bench/tree/5f8c50eb1e84b2eda2ef4faff757dfc812a0ea26",
+    "path": "src/tasks/blind_spectrum_monitoring/dgp.py",
+    "sha256_lf": "39bcd8b51b5bc1ed45b1c21acb075ef49b612551d28cb4d7d0f3f619887d2b26",
+    "license": "Apache-2.0",
+    "notice_file_at_repository_root": false
+  },
+  "not_included": [
+    "model and adapter weights",
+    "benchmark corpus and GSM8K parquet",
+    "unused upstream corpus.py/task.py",
+    "complete generation token journals"
+  ]
+}

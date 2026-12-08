@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "captured_utc": "2026-12-08T16:36:46.743753+00:00",
+  "publication_date_bjt": "2026-12-09",
+  "status": "REVIEWED_RESULTS_ARCHIVED_SOURCE_REQUIRES_REVISION",
+  "raw_capture_file_manifest": {
+    "drsi_7b_dev_curriculum.py": {
+      "sha256": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+      "bytes": 59076,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "eval_priority_dev7b.py": {
+      "sha256": "662f5dd13c6f7ab2be8b76c33d518fa9cc29427f03f9c10eca34ce502976c546",
+      "bytes": 7320,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "bsm_causal_ablation_7b.py": {
+      "sha256": "01a4126ca36c714a222f79908f1df993454bfbb82ce7d45d528bee6347a023da",
+      "bytes": 21384,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/priority_eval.log": {
+      "sha256": "47beab6d77b6b5a5180b6f9469315f566a60e8033e3d65bdcfdc0c40f6a6c5e4",
+      "bytes": 8476,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1.log": {
+      "sha256": "1be1f8e459a30e1296e2c63acec5f031c914d1b9578837d4660fe5a74cbe4a7a",
+      "bytes": 8511,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "bsm_official/mixed_grid_lifecycle.jsonl": {
+      "sha256": "89be0c2d1528c59ddae47b67747bbe551ca138a3f27fb6f2bcfdd496c5086ae7",
+      "bytes": 295364,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "bsm_official/mixed_grid_lifecycle_metadata.json": {
+      "sha256": "784723201c7fbe4572deecc3141eaab3365a2ca1a5070c5d5847bc2850ba1577",
+      "bytes": 6845,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "bsm_dgp/dgp.py": {
+      "sha256": "ad1b5937682a5f6569a38f5b4a26733652a54db664beac66a181e68ae9102f74",
+      "bytes": 12332,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "bsm_dgp/corpus.py": {
+      "sha256": "37e7870bc7622c485f9fbd964c8bdea736d6d9bc727160863260110538471e2a",
+      "bytes": 17974,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/run_manifest.json": {
+      "sha256": "7a0471724a199a046b4af59d115e8b200d39112be1cb47b640f693e59d12059c",
+      "bytes": 1596,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/eval_records.jsonl": {
+      "sha256": "eb88d071f1f5c97a4839e6c47e245582afd2ec0feb284412b468f536186e2de7",
+      "bytes": 2130253,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/eval_gsm8k_records.jsonl": {
+      "sha256": "8f18fffc7a0d45d17f934bd0ee3d9824da361a3ff5141070bc37650ae674765d",
+      "bytes": 69921,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/eval_gsm8k_generations.jsonl": {
+      "sha256": "261dc4c7f7386c64c25f8ea0dd369c79f975e087368f2d40a1bf4cde676157ac",
+      "bytes": 275101,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval/run_manifest.json": {
+      "sha256": "5146a693a4443e41c91ea8fb209e5c8a365371fbcd4b1f5bd9a7bb8d55b1ea6d",
+      "bytes": 1140,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval/summary.json": {
+      "sha256": "e9c56465c4474d3d7db2414ea331699de2512eea53dfce064e6d55f420fccc0f",
+      "bytes": 4635,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_records.jsonl": {
+      "sha256": "3f0a0e19ca4811ce683e3e8b106fb7ebf88f8d8fd809e63c8abd8255c80e557c",
+      "bytes": 2286301,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_gsm8k_records.jsonl": {
+      "sha256": "b4085b52be054105465afd821372edb97e7523b39f4cecfb90008685833099bf",
+      "bytes": 136974,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_gsm8k_generations.jsonl": {
+      "sha256": "91b72fc71ded08b93394413aeb9bbdbc16ad2099c3caa7d24aa488a3cb9779b2",
+      "bytes": 540351,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/direct_icl_rl/lora_adapter/train_stats.json": {
+      "sha256": "85c090ce40935463394971899e21dac27353cf30507d15d3f690c25768fcf48f",
+      "bytes": 420,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/dev_curriculum_7b/lora_adapter/train_stats.json": {
+      "sha256": "f9156fe0c1f0b3a03c32ff7c3c99d4a9f068189ad2610af00b9b56c516e323c1",
+      "bytes": 423,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/stateless_only/lora_adapter/train_stats.json": {
+      "sha256": "5b26d649aa638b80d4311d2b09dfc9ece806d91482b7c2c6f387dbcee9d5a4c9",
+      "bytes": 419,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/direct_icl_rl/train_steps.jsonl": {
+      "sha256": "8c3bc1e7860f2935eae3d5d72e395cbaa7d07883b21a6be9a2f98995297dad82",
+      "bytes": 1260623,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/dev_curriculum_7b/train_steps.jsonl": {
+      "sha256": "c463729241d041ee5576891e85d8d91cdb02f36022ae32cbdd475f90df997cc4",
+      "bytes": 1126758,
+      "dropped_incomplete_tail_bytes": 0
+    },
+    "results/drsi_7b_dev_curriculum_v1/stateless_only/train_steps.jsonl": {
+      "sha256": "a63b8eb55af564e3e5e7ebfdbaa95fe21c6bf37dd814c8bf920a64135c452a7a",
+      "bytes": 553089,
+      "dropped_incomplete_tail_bytes": 0
+    }
+  },
+  "projection": {
+    "rf_records.jsonl": "Every captured row, in main-then-priority order; remove raw text, add UTF-8 raw SHA and SHA of original JSON line bytes excluding newline.",
+    "gsm8k_records.jsonl": "Every captured row; remove raw, gold and pred; retain correctness, IDs and token count; add raw SHA and original-line SHA.",
+    "train_steps.jsonl": "All 540 steps; remove candidate raw texts and token-ID arrays only; add raw SHA, compact JSON token-array SHA and original-line SHA. Missing SFT text is not synthesized.",
+    "scope": "No official corpus, benchmark answers, weights or complete generation cache is redistributed. Public recomputation verifies statistics, not private raw rescoring."
+  },
+  "original_plan": {
+    "rf": 1800,
+    "math": 400
+  },
+  "captured": {
+    "rf": 1664,
+    "math": 300,
+    "train_steps": 540,
+    "rl_candidates": 1680
+  },
+  "missing": {
+    "synthetic_raw_history": 46,
+    "synthetic_corrupted_prior": 90,
+    "math": 100
+  },
+  "published_files": {
+    "evidence/GEMINI-RF7B-2026-12-09/cpu_checks.json": "f276cadbdfa9be4126c935db3b3cf6027a76f00b76bcb5b71aee847c4f0a9262",
+    "evidence/GEMINI-RF7B-2026-12-09/gsm8k_records.jsonl": "3335c961fb6f6912afc781e224380e2b3af2e88c7524bb12f89f5b2d3fdcb643",
+    "evidence/GEMINI-RF7B-2026-12-09/raw_audit_receipt.json": "9c4e03c174bd67189061eaff4af659b102f7348f4fcf94ba20f7a82db67fe981",
+    "evidence/GEMINI-RF7B-2026-12-09/review.json": "9f9dac781cc7810fab2d14e3fe54bcc6c8c6b1dc46710ef0c2117db1a4466148",
+    "evidence/GEMINI-RF7B-2026-12-09/rf_records.jsonl": "9053578bad0700af21adfa816bfc6f4ced2feca8e280955bc936cbc262081639",
+    "evidence/GEMINI-RF7B-2026-12-09/run_manifests.json": "23d32c260ac8f554ef5b304fdf6b2a38c0cd49225a4be00a344395c8dc53c229",
+    "evidence/GEMINI-RF7B-2026-12-09/technical_review.json": "858e1a1917f50b81fb0ea6c38b726b371ebe768340458f9e34ade5f2eb088c86",
+    "evidence/GEMINI-RF7B-2026-12-09/train_stats.json": "bf8cf65852aa29fb68c95835f91b96c1000a76aa4ab6562e2517c59cbc35075c",
+    "evidence/GEMINI-RF7B-2026-12-09/train_steps.jsonl": "5915747c318d9ee9b5a3ad0f74db5a895419793e16356b5de16cdf76a0434145",
+    "reports/GEMINI-RF7B-REVIEW-2026-12-09.md": "c4077d387b2212dde7ddaf77a93fa3e70f5b8bb6e3900c61fdaf1282a05c4d1c",
+    "research/gemini_rf7b_snapshot/bsm_causal_ablation_7b.py": "01a4126ca36c714a222f79908f1df993454bfbb82ce7d45d528bee6347a023da",
+    "research/gemini_rf7b_snapshot/bsm_dgp/dgp.py": "39bcd8b51b5bc1ed45b1c21acb075ef49b612551d28cb4d7d0f3f619887d2b26",
+    "research/gemini_rf7b_snapshot/bsm_dgp/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "research/gemini_rf7b_snapshot/bsm_dgp/THIRD_PARTY.md": "d16e0485092f84c82949653a45bd429d210ddf1136b456072a7f7a77338921da",
+    "research/gemini_rf7b_snapshot/drsi_7b_dev_curriculum.py": "8f26ab0c22d212bfdc4814a4a7f23312d69c6d4e1264816b9ed8b9975b7c8596",
+    "research/gemini_rf7b_snapshot/eval_priority_dev7b.py": "662f5dd13c6f7ab2be8b76c33d518fa9cc29427f03f9c10eca34ce502976c546",
+    "research/gemini_rf7b_snapshot/README.md": "52ea950a0f413e34490faf31c8302b98c3ed544a33af5af056edd2c4c18aebd6",
+    "research/gemini_rf7b_snapshot/SOURCE.json": "ec4fc96836698423c6a62b74ef71922b0bde057071134aba0516e89b95ad3484",
+    "scripts/audit_gemini_rf7b_raw.py": "08887b65271b41afbbe3d5d9fd3ca9616a5e4ffa3d01202ef7e79764219b43cd",
+    "scripts/verify_gemini_rf7b.py": "53acda4eeb95f5cba5565e77383b7654e203aae2d694abc2db63cf42540cd883"
+  }
+}

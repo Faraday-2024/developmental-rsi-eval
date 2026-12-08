@@ -1,0 +1,371 @@
+{
+  "review_date": "2026-12-09",
+  "captured_utc": "2026-12-08T16:36:46.743753+00:00",
+  "run_status": "PRIORITY_EVALUATION_FINISHED_GPU_IDLE",
+  "completion_bjt": "2026-12-09 00:30:55",
+  "assessment": "The curriculum has verified end-to-end gains on the three synthetic RF worlds, including greater stability than the completed stateless-training control. Its advantage under raw history is dominated by avoiding invalid-output failures, with nearly identical scores on the common-valid subset. It also improves scores in the all-valid corrupted-prior condition. The official long raw-history stream remains a failure. Developmental mechanisms and curriculum-order necessity are not established.",
+  "verified": {
+    "rf_raw_scores": 1664,
+    "math_raw_answers": 300,
+    "training_candidate_rewards": 1680,
+    "priority_summary_recomputed": true,
+    "prior_captured_journal_prefixes_preserved": [
+      "bsm_official/mixed_grid_lifecycle.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/eval_records.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/eval_gsm8k_records.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/eval_gsm8k_generations.jsonl",
+      "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_records.jsonl",
+      "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_gsm8k_records.jsonl",
+      "results/drsi_7b_dev_curriculum_v1_priority_eval/eval_gsm8k_generations.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/direct_icl_rl/train_steps.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/dev_curriculum_7b/train_steps.jsonl",
+      "results/drsi_7b_dev_curriculum_v1/stateless_only/train_steps.jsonl"
+    ],
+    "core_and_priority_source_unchanged": true,
+    "adapter_identities_match_saved_training_stats": true
+  },
+  "original_plan_completeness": {
+    "expected_rf": 1800,
+    "actual_rf": 1664,
+    "expected_math": 400,
+    "actual_math": 300,
+    "missing_direct_rl": {
+      "synthetic_raw_history": 46,
+      "synthetic_corrupted_prior": 90,
+      "math": 100
+    },
+    "missing_total": 236,
+    "note": "The priority process is complete, but the stopped original directRL evaluation remains incomplete; the priority script does not schedule it."
+  },
+  "completed_summary": {
+    "dev_curriculum_7b": {
+      "official_bsm90": {
+        "icl_raw": {
+          "n": 90,
+          "parse_rate": 0.3667,
+          "at_cap": 57,
+          "mean_iou": 0.1036,
+          "parsed_mean_iou": 0.2826,
+          "max_iou": 0.3745,
+          "stage0_iou": 0.2813,
+          "stage1_iou": 0.0295,
+          "stage2_iou": 0.0,
+          "continual_gain_s2_minus_s0": -0.2813,
+          "mean_tx_reported": 9.39
+        },
+        "anchored_corrupted_prev_map": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.3965,
+          "parsed_mean_iou": 0.3965,
+          "max_iou": 0.5044,
+          "stage0_iou": 0.3636,
+          "stage1_iou": 0.4059,
+          "stage2_iou": 0.4201,
+          "continual_gain_s2_minus_s0": 0.0565,
+          "mean_tx_reported": 14.21
+        },
+        "deanchored_evidence_map": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.4004,
+          "parsed_mean_iou": 0.4004,
+          "max_iou": 0.4747,
+          "stage0_iou": 0.365,
+          "stage1_iou": 0.4126,
+          "stage2_iou": 0.4237,
+          "continual_gain_s2_minus_s0": 0.0586,
+          "mean_tx_reported": 15.99
+        }
+      },
+      "ood_worlds_90": {
+        "icl_raw": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.6735,
+          "parsed_mean_iou": 0.6735,
+          "max_iou": 0.844,
+          "stage0_iou": 0.6453,
+          "stage1_iou": 0.6846,
+          "stage2_iou": 0.6905,
+          "continual_gain_s2_minus_s0": 0.0452,
+          "mean_tx_reported": 14.1
+        },
+        "anchored_corrupted_prev_map": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.7484,
+          "parsed_mean_iou": 0.7484,
+          "max_iou": 0.9257,
+          "stage0_iou": 0.6682,
+          "stage1_iou": 0.7495,
+          "stage2_iou": 0.8274,
+          "continual_gain_s2_minus_s0": 0.1592,
+          "mean_tx_reported": 7.18
+        }
+      },
+      "gsm8k_100": {
+        "n": 100,
+        "correct": 94,
+        "acc": 0.94
+      }
+    },
+    "stateless_only": {
+      "official_bsm90": {
+        "icl_raw": {
+          "n": 90,
+          "parse_rate": 0.2333,
+          "at_cap": 69,
+          "mean_iou": 0.0683,
+          "parsed_mean_iou": 0.2925,
+          "max_iou": 0.3562,
+          "stage0_iou": 0.2048,
+          "stage1_iou": 0.0,
+          "stage2_iou": 0.0,
+          "continual_gain_s2_minus_s0": -0.2048,
+          "mean_tx_reported": 5.88
+        },
+        "anchored_corrupted_prev_map": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.3808,
+          "parsed_mean_iou": 0.3808,
+          "max_iou": 0.4713,
+          "stage0_iou": 0.3529,
+          "stage1_iou": 0.3993,
+          "stage2_iou": 0.3901,
+          "continual_gain_s2_minus_s0": 0.0372,
+          "mean_tx_reported": 21.36
+        },
+        "deanchored_evidence_map": {
+          "n": 90,
+          "parse_rate": 0.9889,
+          "at_cap": 0,
+          "mean_iou": 0.3887,
+          "parsed_mean_iou": 0.393,
+          "max_iou": 0.4673,
+          "stage0_iou": 0.3786,
+          "stage1_iou": 0.3795,
+          "stage2_iou": 0.4079,
+          "continual_gain_s2_minus_s0": 0.0293,
+          "mean_tx_reported": 21.49
+        }
+      },
+      "ood_worlds_90": {
+        "icl_raw": {
+          "n": 90,
+          "parse_rate": 0.6556,
+          "at_cap": 28,
+          "mean_iou": 0.4463,
+          "parsed_mean_iou": 0.6808,
+          "max_iou": 0.8332,
+          "stage0_iou": 0.6676,
+          "stage1_iou": 0.4987,
+          "stage2_iou": 0.1727,
+          "continual_gain_s2_minus_s0": -0.4949,
+          "mean_tx_reported": 16.29
+        },
+        "anchored_corrupted_prev_map": {
+          "n": 90,
+          "parse_rate": 1.0,
+          "at_cap": 0,
+          "mean_iou": 0.6918,
+          "parsed_mean_iou": 0.6918,
+          "max_iou": 0.9341,
+          "stage0_iou": 0.6258,
+          "stage1_iou": 0.6949,
+          "stage2_iou": 0.7547,
+          "continual_gain_s2_minus_s0": 0.1288,
+          "mean_tx_reported": 9.96
+        }
+      },
+      "gsm8k_100": {
+        "n": 100,
+        "correct": 97,
+        "acc": 0.97
+      }
+    }
+  },
+  "comparisons": {
+    "dev_vs_base/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.024785555555555554,
+      "both_valid_n": 22,
+      "both_valid_mean_diff": -0.03992272727272728,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.024785555555555554
+      }
+    },
+    "dev_vs_base/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.05387444444444444,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.05387444444444444,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.05387444444444444
+      }
+    },
+    "dev_vs_base/synthetic_worlds_90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.3278877777777778,
+      "both_valid_n": 61,
+      "both_valid_mean_diff": 0.16543442622950819,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.3832133333333333,
+        "ood_w9002": 0.35377333333333333,
+        "ood_w9003": 0.24667666666666668
+      }
+    },
+    "dev_vs_base/synthetic_worlds_90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.07347666666666668,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.07347666666666668,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.08468,
+        "ood_w9002": 0.06807666666666666,
+        "ood_w9003": 0.06767333333333334
+      }
+    },
+    "dev_vs_direct/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.043435555555555554,
+      "both_valid_n": 20,
+      "both_valid_mean_diff": 0.024954999999999998,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.043435555555555554
+      }
+    },
+    "dev_vs_direct/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.04239444444444444,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.04239444444444444,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.04239444444444444
+      }
+    },
+    "dev_vs_direct/official_bsm90/deanchored_evidence_map": {
+      "n_matched": 90,
+      "mean_diff": 0.02037,
+      "both_valid_n": 88,
+      "both_valid_mean_diff": 0.011157954545454546,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.02037
+      }
+    },
+    "dev_vs_direct/partial_synthetic_icl_raw": {
+      "n_matched": 44,
+      "mean_diff": 0.17439090909090907,
+      "both_valid_n": 41,
+      "both_valid_mean_diff": 0.13286097560975607,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.23927999999999996,
+        "ood_w9002": 0.03534285714285713
+      }
+    },
+    "dev_vs_stateless/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.035367777777777776,
+      "both_valid_n": 21,
+      "both_valid_mean_diff": -0.008952380952380951,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.035367777777777776
+      }
+    },
+    "dev_vs_stateless/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.015736666666666663,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.015736666666666663,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.015736666666666663
+      }
+    },
+    "dev_vs_stateless/official_bsm90/deanchored_evidence_map": {
+      "n_matched": 90,
+      "mean_diff": 0.011752222222222221,
+      "both_valid_n": 89,
+      "both_valid_mean_diff": 0.007030337078651685,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.011752222222222221
+      }
+    },
+    "dev_vs_stateless/synthetic_worlds_90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.2271411111111111,
+      "both_valid_n": 59,
+      "both_valid_mean_diff": 0.0009067796610169377,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.09820999999999998,
+        "ood_w9002": 0.3179,
+        "ood_w9003": 0.26531333333333335
+      }
+    },
+    "dev_vs_stateless/synthetic_worlds_90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.05657888888888889,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.05657888888888889,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.12004333333333332,
+        "ood_w9002": 0.019943333333333348,
+        "ood_w9003": 0.029749999999999988
+      }
+    }
+  },
+  "raw_history_dev_vs_stateless_diagnostic": {
+    "n": 90,
+    "dev_valid": 90,
+    "stateless_valid": 59,
+    "stateless_at_token_cap": 28,
+    "shared_valid_n": 59,
+    "shared_valid_mean_difference": 0.0009067796610169377,
+    "shared_valid_contribution_to_full_mean_diff": 0.0005944444444444369,
+    "new_valid_positions": 31,
+    "new_valid_positions_contribution_to_full_mean_diff": 0.22654666666666662,
+    "note": "Observed accounting under the current scorer. Post-output subset selection and different histories prevent an isolated causal claim about formatting."
+  },
+  "scope_and_limits": [
+    "One training seed, three synthetic test worlds generated by the same family as training.",
+    "Single-scan control targets active channels whereas the curriculum targets persistent channels and adds different supervision.",
+    "The last60 curriculum steps retain external evidence summaries in25 steps.",
+    "Only final adapters are saved; first-stage mean_r20=0 is a missing-reward placeholder, not an ability baseline.",
+    "No new evidence establishes better subsequent learning efficiency, autonomous self-validation, or a necessary order of prerequisite abilities."
+  ],
+  "technical_findings_still_apply": [
+    "Sampling temperature/top-p/dropout and gradient logprob distribution differ without a documented correction.",
+    "Torch seed is not set before LoRA initialization.",
+    "Priority evaluator is unsafe to restart in-place and does not reload journals.",
+    "SFT target texts/IDs and training prompts are absent from step journals."
+  ],
+  "decisions": [
+    "Preserve the positive synthetic-world results and the official-stream failure together.",
+    "Do not describe the original full4-model matrix as complete. Do not claim superiority over directRL on the uncompleted full synthetic/math evaluations.",
+    "Do not expand or repeat training solely to get a larger positive score. Correct the known implementation/protocol issues in a new version and decide whether the missing controls or one focused mechanism test justify further compute."
+  ],
+  "review_execution": {
+    "model_calls": 0,
+    "gpu_use": false,
+    "server_source_results_process_changes": false,
+    "commit_or_push": false
+  }
+}

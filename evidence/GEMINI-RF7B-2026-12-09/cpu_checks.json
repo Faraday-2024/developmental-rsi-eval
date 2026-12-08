@@ -1,0 +1,28 @@
+{
+  "scope": "Previously completed CPU checks, no pretrained model or GPU; not a full 7B optimizer reproduction",
+  "training_math": {
+    "pretrained_models_loaded": 0,
+    "gpu_allocated": false,
+    "completion_token_alignment_matches_cross_entropy": true,
+    "gradient_reaches_completion_positions": true,
+    "prompt_and_unused_positions_excluded": true,
+    "temperature_08_sampling_probs": [
+      0.05997779220342636,
+      0.2093430757522583,
+      0.7306790947914124
+    ],
+    "temperature_1_loss_probs": [
+      0.09003057330846786,
+      0.2447284758090973,
+      0.6652409434318542
+    ],
+    "dropout_train_eval_can_change_same_input_probabilities": true,
+    "interpretation": "The logprob alignment and gradient path pass this small CPU check. The sampler/loss probability mismatch is a confirmed implementation property, not a measured estimate of its effect on the completed run."
+  },
+  "unsafe_restart": {
+    "old_manifest_was_overwritten": true,
+    "old_journal_remained": true,
+    "models_loaded": 0,
+    "fixture_only": true
+  }
+}

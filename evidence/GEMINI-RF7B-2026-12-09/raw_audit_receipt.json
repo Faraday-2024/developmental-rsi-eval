@@ -1,0 +1,562 @@
+{
+  "captured_utc": "2026-12-08T16:36:46.743753+00:00",
+  "status": "PASS_CAPTURED_SCORES_AND_REWARD_ARITHMETIC",
+  "snapshot_manifest_files": 24,
+  "rf_records_verified": 1664,
+  "math_records_verified": 300,
+  "training_candidates_verified": 1680,
+  "independent_interval_partition_rounding_ties": 1,
+  "manifests": {
+    "results/drsi_7b_dev_curriculum_v1": {
+      "fingerprint": "4962174974de3e6c929f2101c6c4958acb28882ecf5dc9aaa3610a2d2ab19346",
+      "rf_rows": 764,
+      "math_rows": 100,
+      "code_and_official_data_hashes_verified": true
+    },
+    "results/drsi_7b_dev_curriculum_v1_priority_eval": {
+      "fingerprint": "acb4e2162ca45a7b499579727f211967714f7db58cc27c87afdc87e84e2d02a8",
+      "rf_rows": 900,
+      "math_rows": 200,
+      "code_and_official_data_hashes_verified": true
+    }
+  },
+  "table": [
+    {
+      "model": "base_7b",
+      "domain": "official_bsm90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.34262888888888887,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.34262888888888887,
+      "stage_means": {
+        "0": 0.32715666666666665,
+        "1": 0.35122333333333333,
+        "2": 0.3495066666666667
+      }
+    },
+    {
+      "model": "base_7b",
+      "domain": "official_bsm90",
+      "condition": "deanchored_evidence_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.36542,
+      "parsed": 86,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.38241627906976744,
+      "stage_means": {
+        "0": 0.35496666666666665,
+        "1": 0.3442133333333333,
+        "2": 0.39708
+      }
+    },
+    {
+      "model": "base_7b",
+      "domain": "official_bsm90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.07883444444444444,
+      "parsed": 22,
+      "at_cap": 68,
+      "parsed_only_mean_iou": 0.32250454545454543,
+      "stage_means": {
+        "0": 0.23650333333333334,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    {
+      "model": "base_7b",
+      "domain": "synthetic_worlds_90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.6748811111111112,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.6748811111111112,
+      "stage_means": {
+        "0": 0.5536633333333333,
+        "1": 0.7119466666666666,
+        "2": 0.7590333333333333
+      }
+    },
+    {
+      "model": "base_7b",
+      "domain": "synthetic_worlds_90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.34556333333333333,
+      "parsed": 61,
+      "at_cap": 29,
+      "parsed_only_mean_iou": 0.5098475409836065,
+      "stage_means": {
+        "0": 0.5933766666666667,
+        "1": 0.4165433333333333,
+        "2": 0.02677
+      }
+    },
+    {
+      "model": "dev_curriculum_7b",
+      "domain": "official_bsm90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.3965033333333333,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.3965033333333333,
+      "stage_means": {
+        "0": 0.3635833333333333,
+        "1": 0.40586666666666665,
+        "2": 0.42006
+      }
+    },
+    {
+      "model": "dev_curriculum_7b",
+      "domain": "official_bsm90",
+      "condition": "deanchored_evidence_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.4004122222222222,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.4004122222222222,
+      "stage_means": {
+        "0": 0.36502666666666667,
+        "1": 0.4125566666666667,
+        "2": 0.4236533333333333
+      }
+    },
+    {
+      "model": "dev_curriculum_7b",
+      "domain": "official_bsm90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.10362,
+      "parsed": 33,
+      "at_cap": 57,
+      "parsed_only_mean_iou": 0.2826,
+      "stage_means": {
+        "0": 0.28134,
+        "1": 0.02952,
+        "2": 0.0
+      }
+    },
+    {
+      "model": "dev_curriculum_7b",
+      "domain": "synthetic_worlds_90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.7483577777777778,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.7483577777777778,
+      "stage_means": {
+        "0": 0.66821,
+        "1": 0.7494933333333333,
+        "2": 0.82737
+      }
+    },
+    {
+      "model": "dev_curriculum_7b",
+      "domain": "synthetic_worlds_90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.6734511111111111,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.6734511111111111,
+      "stage_means": {
+        "0": 0.64527,
+        "1": 0.6845733333333334,
+        "2": 0.69051
+      }
+    },
+    {
+      "model": "direct_icl_rl",
+      "domain": "official_bsm90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.35410888888888886,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.35410888888888886,
+      "stage_means": {
+        "0": 0.34956,
+        "1": 0.34719666666666665,
+        "2": 0.36557
+      }
+    },
+    {
+      "model": "direct_icl_rl",
+      "domain": "official_bsm90",
+      "condition": "deanchored_evidence_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.3800422222222222,
+      "parsed": 88,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.38867954545454547,
+      "stage_means": {
+        "0": 0.37512666666666666,
+        "1": 0.37154666666666664,
+        "2": 0.3934533333333333
+      }
+    },
+    {
+      "model": "direct_icl_rl",
+      "domain": "official_bsm90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.06018444444444444,
+      "parsed": 21,
+      "at_cap": 69,
+      "parsed_only_mean_iou": 0.25793333333333335,
+      "stage_means": {
+        "0": 0.17308,
+        "1": 0.0,
+        "2": 0.0074733333333333336
+      }
+    },
+    {
+      "model": "direct_icl_rl",
+      "domain": "synthetic_worlds_90",
+      "condition": "icl_raw",
+      "n": 44,
+      "expected": 90,
+      "complete": false,
+      "mean_iou": 0.5638340909090909,
+      "parsed": 41,
+      "at_cap": 3,
+      "parsed_only_mean_iou": 0.605090243902439,
+      "stage_means": {
+        "0": 0.65843,
+        "1": 0.5840714285714286,
+        "2": 0.34631
+      }
+    },
+    {
+      "model": "stateless_only",
+      "domain": "official_bsm90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.38076666666666664,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.38076666666666664,
+      "stage_means": {
+        "0": 0.35287,
+        "1": 0.39932666666666666,
+        "2": 0.39010333333333336
+      }
+    },
+    {
+      "model": "stateless_only",
+      "domain": "official_bsm90",
+      "condition": "deanchored_evidence_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.38866,
+      "parsed": 89,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.39302696629213485,
+      "stage_means": {
+        "0": 0.37861333333333336,
+        "1": 0.37949666666666665,
+        "2": 0.40787
+      }
+    },
+    {
+      "model": "stateless_only",
+      "domain": "official_bsm90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.06825222222222223,
+      "parsed": 21,
+      "at_cap": 69,
+      "parsed_only_mean_iou": 0.29250952380952383,
+      "stage_means": {
+        "0": 0.20475666666666667,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    {
+      "model": "stateless_only",
+      "domain": "synthetic_worlds_90",
+      "condition": "anchored_corrupted_prev_map",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.6917788888888889,
+      "parsed": 90,
+      "at_cap": 0,
+      "parsed_only_mean_iou": 0.6917788888888889,
+      "stage_means": {
+        "0": 0.62581,
+        "1": 0.6948733333333333,
+        "2": 0.7546533333333333
+      }
+    },
+    {
+      "model": "stateless_only",
+      "domain": "synthetic_worlds_90",
+      "condition": "icl_raw",
+      "n": 90,
+      "expected": 90,
+      "complete": true,
+      "mean_iou": 0.44631,
+      "parsed": 59,
+      "at_cap": 28,
+      "parsed_only_mean_iou": 0.6808118644067797,
+      "stage_means": {
+        "0": 0.6675800000000001,
+        "1": 0.4986566666666667,
+        "2": 0.17269333333333334
+      }
+    }
+  ],
+  "comparisons": {
+    "dev_vs_base/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.024785555555555554,
+      "both_valid_n": 22,
+      "both_valid_mean_diff": -0.03992272727272728,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.024785555555555554
+      }
+    },
+    "dev_vs_base/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.05387444444444444,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.05387444444444444,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.05387444444444444
+      }
+    },
+    "dev_vs_base/synthetic_worlds_90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.3278877777777778,
+      "both_valid_n": 61,
+      "both_valid_mean_diff": 0.16543442622950819,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.3832133333333333,
+        "ood_w9002": 0.35377333333333333,
+        "ood_w9003": 0.24667666666666668
+      }
+    },
+    "dev_vs_base/synthetic_worlds_90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.07347666666666668,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.07347666666666668,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.08468,
+        "ood_w9002": 0.06807666666666666,
+        "ood_w9003": 0.06767333333333334
+      }
+    },
+    "dev_vs_direct/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.043435555555555554,
+      "both_valid_n": 20,
+      "both_valid_mean_diff": 0.024954999999999998,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.043435555555555554
+      }
+    },
+    "dev_vs_direct/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.04239444444444444,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.04239444444444444,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.04239444444444444
+      }
+    },
+    "dev_vs_direct/official_bsm90/deanchored_evidence_map": {
+      "n_matched": 90,
+      "mean_diff": 0.02037,
+      "both_valid_n": 88,
+      "both_valid_mean_diff": 0.011157954545454546,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.02037
+      }
+    },
+    "dev_vs_direct/partial_synthetic_icl_raw": {
+      "n_matched": 44,
+      "mean_diff": 0.17439090909090907,
+      "both_valid_n": 41,
+      "both_valid_mean_diff": 0.13286097560975607,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.23927999999999996,
+        "ood_w9002": 0.03534285714285713
+      }
+    },
+    "dev_vs_stateless/official_bsm90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.035367777777777776,
+      "both_valid_n": 21,
+      "both_valid_mean_diff": -0.008952380952380951,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.035367777777777776
+      }
+    },
+    "dev_vs_stateless/official_bsm90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.015736666666666663,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.015736666666666663,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.015736666666666663
+      }
+    },
+    "dev_vs_stateless/official_bsm90/deanchored_evidence_map": {
+      "n_matched": 90,
+      "mean_diff": 0.011752222222222221,
+      "both_valid_n": 89,
+      "both_valid_mean_diff": 0.007030337078651685,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "official_bsm90": 0.011752222222222221
+      }
+    },
+    "dev_vs_stateless/synthetic_worlds_90/icl_raw": {
+      "n_matched": 90,
+      "mean_diff": 0.2271411111111111,
+      "both_valid_n": 59,
+      "both_valid_mean_diff": 0.0009067796610169377,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.09820999999999998,
+        "ood_w9002": 0.3179,
+        "ood_w9003": 0.26531333333333335
+      }
+    },
+    "dev_vs_stateless/synthetic_worlds_90/anchored_corrupted_prev_map": {
+      "n_matched": 90,
+      "mean_diff": 0.05657888888888889,
+      "both_valid_n": 90,
+      "both_valid_mean_diff": 0.05657888888888889,
+      "both_valid_note": "Post-output diagnostic subset, not an unbiased isolated causal effect of formatting.",
+      "per_world_or_suite_diff": {
+        "ood_w9001": 0.12004333333333332,
+        "ood_w9002": 0.019943333333333348,
+        "ood_w9003": 0.029749999999999988
+      }
+    }
+  },
+  "training": {
+    "direct_icl_rl": {
+      "steps": 180,
+      "effective_updates": 155,
+      "tokens": 128734,
+      "grpo_candidates": 720,
+      "sft_steps": 0,
+      "sft_target_raw_saved": false,
+      "stage_tags": {
+        "direct_icl_grpo": 180
+      },
+      "train_seconds": 2678.34,
+      "seed": 42
+    },
+    "stateless_only": {
+      "steps": 180,
+      "effective_updates": 128,
+      "tokens": 57357,
+      "grpo_candidates": 480,
+      "sft_steps": 60,
+      "sft_target_raw_saved": false,
+      "stage_tags": {
+        "stateless_sft": 60,
+        "stateless_grpo": 120
+      },
+      "train_seconds": 553.86,
+      "seed": 42
+    },
+    "dev_curriculum_7b": {
+      "steps": 180,
+      "effective_updates": 179,
+      "tokens": 134439,
+      "grpo_candidates": 480,
+      "sft_steps": 60,
+      "sft_target_raw_saved": false,
+      "stage_tags": {
+        "stage1_prereq_denoise": 30,
+        "stage1_prereq_critique": 30,
+        "stage2_scaffolded_grpo": 60,
+        "stage3_withdraw_icl_grpo": 35,
+        "stage3_withdraw_corrupted_grpo": 25
+      },
+      "train_seconds": 1809.61,
+      "seed": 42
+    }
+  },
+  "math": {
+    "base_7b": {
+      "n": 100,
+      "correct": 95
+    },
+    "dev_curriculum_7b": {
+      "n": 100,
+      "correct": 94
+    },
+    "stateless_only": {
+      "n": 100,
+      "correct": 97
+    }
+  },
+  "training_world_seeds_disjoint_from_three_test_seeds": true,
+  "one_test_bandwidth_present_in_training": 180.0,
+  "scientific_limits": [
+    "One training seed; no across-seed replication.",
+    "Curriculum, supervised labels, prompt/data mix, actual updates and training RNG differ across arms; stage ordering or prerequisites are not isolated.",
+    "Only final adapters were saved; no intermediate ability evaluation or checkpoints demonstrate gradual acquisition.",
+    "Official raw-history condition still collapses; 3 synthetic worlds are the complete new-world test set, not90 independent environments.",
+    "Synthetic worlds use the same generator as training; new seeds/layouts are not broad cross-domain transfer.",
+    "The stateless-training control is complete in this snapshot. Direct RL lacks full synthetic and math evaluation after the original queue was stopped.",
+    "Priority runner overwrites its manifest and does not reload journals on restart; do not restart into the same directory.",
+    "LoRA initialization is not explicitly torch-seeded in train_arm; seed42 is not a complete reproducibility guarantee.",
+    "GRPO candidate texts and IDs are present, but SFT target texts/IDs and training prompts are not in step journals."
+  ]
+}

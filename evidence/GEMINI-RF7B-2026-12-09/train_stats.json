@@ -1,0 +1,41 @@
+{
+  "direct_icl_rl": {
+    "run_fingerprint": "4962174974de3e6c929f2101c6c4958acb28882ecf5dc9aaa3610a2d2ab19346",
+    "arm": "direct_icl_rl",
+    "seed": 42,
+    "total_steps": 180,
+    "effective_updates": 155,
+    "skipped_zero_var": 25,
+    "mean_kl": 0.02882,
+    "total_completion_tokens": 128734,
+    "peak_vram_gb": 18.76,
+    "train_seconds": 2678.34,
+    "adapter_safetensors_sha256": "b73a3eb8a2c51a95ceab1889e91f86f6d3bec065afb342f9c84c2e5444c81093"
+  },
+  "stateless_only": {
+    "run_fingerprint": "4962174974de3e6c929f2101c6c4958acb28882ecf5dc9aaa3610a2d2ab19346",
+    "arm": "stateless_only",
+    "seed": 42,
+    "total_steps": 180,
+    "effective_updates": 128,
+    "skipped_zero_var": 52,
+    "mean_kl": 0.28899,
+    "total_completion_tokens": 57357,
+    "peak_vram_gb": 18.76,
+    "train_seconds": 553.86,
+    "adapter_safetensors_sha256": "bc7d9bab29619cad83067af1c38f90154d2e6d7ae1bf4607e2674bcef21c8094"
+  },
+  "dev_curriculum_7b": {
+    "run_fingerprint": "4962174974de3e6c929f2101c6c4958acb28882ecf5dc9aaa3610a2d2ab19346",
+    "arm": "dev_curriculum_7b",
+    "seed": 42,
+    "total_steps": 180,
+    "effective_updates": 179,
+    "skipped_zero_var": 1,
+    "mean_kl": 0.19637,
+    "total_completion_tokens": 134439,
+    "peak_vram_gb": 18.76,
+    "train_seconds": 1809.61,
+    "adapter_safetensors_sha256": "03e4746af0931eee786b74872062ac69efbafd0c46bb90f4655b9bb937c4dee4"
+  }
+}
