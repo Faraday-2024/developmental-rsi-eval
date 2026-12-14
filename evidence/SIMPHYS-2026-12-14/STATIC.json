@@ -1,0 +1,118 @@
+{
+  "unique_uids": 1048,
+  "unique_pixel_videos": 1048,
+  "unique_first_frames": 1048,
+  "correct": 1048,
+  "splits": {
+    "test120_s91000.npz": {
+      "correct": 120,
+      "n": 120,
+      "gold_pred": {
+        "AA": 30,
+        "BB": 30,
+        "CC": 30,
+        "DD": 30
+      }
+    },
+    "fixeddraft80_s92000.npz": {
+      "correct": 80,
+      "n": 80,
+      "gold_pred": {
+        "AA": 20,
+        "BB": 20,
+        "CC": 20,
+        "DD": 20
+      }
+    },
+    "xfertrain80_s93000.npz": {
+      "correct": 80,
+      "n": 80,
+      "gold_pred": {
+        "AA": 20,
+        "BB": 20,
+        "CC": 20,
+        "DD": 20
+      }
+    },
+    "train_s42_g0.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s42_g1.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s42_g2.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s42_g3.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s43_g0.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s43_g1.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s43_g2.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    },
+    "train_s43_g3.npz": {
+      "correct": 96,
+      "n": 96,
+      "gold_pred": {
+        "AA": 24,
+        "BB": 24,
+        "CC": 24,
+        "DD": 24
+      }
+    }
+  }
+}

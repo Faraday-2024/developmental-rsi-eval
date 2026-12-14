@@ -1,0 +1,340 @@
+{
+  "source": {
+    "prepare_simphys_rsi_datasets.py": {
+      "original_sha256": "a50823a1f60373e0068c839d0773d6ad288ef85ea804f4a0561fb45b2064592d",
+      "public_sha256": "9e44aec8f7e7346a3530b4e4913b57b98c28b8d642cf55ea3dc0c2d512438b5d",
+      "retained_functions": 1,
+      "changed_functions": [
+        "main"
+      ]
+    },
+    "simphys_mujoco_gen.py": {
+      "original_sha256": "8667ebbfc081b8d2be19f92530731de88c482aa36ca316b9ca73927d79006371",
+      "public_sha256": "051aa38c8dc9c99946e092a536274e250973f89ee40c4711604e573c9246c82d",
+      "retained_functions": 5,
+      "changed_functions": []
+    },
+    "simphys_mujoco_gen_grid512.py": {
+      "original_sha256": "0a2a091fdcd729893c2952e8225edd1093b73f7a0447d778633fffb174b1ee87",
+      "public_sha256": "02c53742ccbb4d1e8789176b18b5de700864944480f8089c39f4af20e5e8e1f3",
+      "retained_functions": 5,
+      "changed_functions": []
+    },
+    "vlm_simphys_coevolve_rsi_h100.py": {
+      "original_sha256": "33352015be7a5923642014db735cc16aa6d589dba38f71e446c42b5afded2c76",
+      "public_sha256": "2b94ef33a4ad3b00547238daeddeb4210d08cdcb1d78efd7bc0f3b861a0a28ec",
+      "retained_functions": 11,
+      "changed_functions": []
+    },
+    "vlm_simphys_probe_grid512_h100.py": {
+      "original_sha256": "9298028ca4044c701879ca8ec0246b14beebae33310611c595c922227c33dd77",
+      "public_sha256": "29b4ad1d15a61a84bb03958c1cd446b7553638d15e086ca2de57b85e7ca057a2",
+      "retained_functions": 3,
+      "changed_functions": [
+        "main"
+      ]
+    },
+    "vlm_simphys_probe_h100.py": {
+      "original_sha256": "fde59400b292321b215d899770408fbd5655b0e1cc62067bb86c4e958ff01a8e",
+      "public_sha256": "46b908f4b8e00505ae25bb35fcc00676e0780294051e74e2899db120958847ba",
+      "retained_functions": 3,
+      "changed_functions": [
+        "main"
+      ]
+    },
+    "vlm_phys_dev_h100.py": {
+      "original_sha256": "a540593e8a6fa60066300de9d3d598ff85231237abfdeba77dfe4e4013d05757",
+      "public_sha256": "4e5f0dbf36954f3bf2143dfed5f14605fd22d3e151ba56d43c8473af39b9ad89",
+      "retained_functions": 11,
+      "changed_functions": []
+    },
+    "vlm_contphy_rsi_probe_h100.py": {
+      "original_sha256": "e449624b0a866951b603fffcf7a0189d85bb3f961e4d3f4c9b4f1a4fc5916258",
+      "public_sha256": "457f11e2102af1d1e2937737181720352a4bae8bf5d876ee4816aa24216abb15",
+      "retained_functions": 1,
+      "changed_functions": []
+    }
+  },
+  "model": "Qwen/Qwen3.5-9B",
+  "seeds": {
+    "42": {
+      "fingerprint": "723d9ff1592582da6cbd1b7f7b837cfc87080bb800fc7d6445872dac12b8f144",
+      "config": {
+        "protocol": "Simulator-Verified 4-Gen x 4-Arm Deconfounded MuJoCo RSI + Codex L4 Fixed-Draft & Fixed-Student",
+        "script_sha256": "33352015be7a5923642014db735cc16aa6d589dba38f71e446c42b5afded2c76",
+        "model_config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+        "seed": 42,
+        "max_select": 48,
+        "max_new_tokens": 160,
+        "lr": 2e-05,
+        "beta_kl": 0.05,
+        "dataset_shas": {
+          "test120": "77228bdcca0936bed51b3eb01e2ea412bfe19598bd8441b55f1fc22acfc6b4ac",
+          "fixeddraft80": "415416de6171441921eecc38b7a13b3a4279861c3aa7d2a70c4ab8b67eb1f7b9",
+          "xfertrain80": "0c7763ba9eab31379838f8ee10dcba5f8899f72d138569ba366bffc246a6785d",
+          "gens": [
+            "4e941f61823b8f8f24bd16171fc04dc495109d30ea86f152aab6d68944c2872c",
+            "fa47c8bda6e150ab5493c894d26feeb03ea4a0d4eeaa9b983cb655b0f66c0fc4",
+            "65c2663bd89dd2a233f3c6e206010cb6641c3f842a22c68cd8308222cf469bfd",
+            "1bcf82311b58dc791514413676f4383af4c182f4189ee6b25d36b781857ca8ad"
+          ]
+        },
+        "versions": {
+          "torch": "2.7.1+cu128",
+          "transformers": "5.17.0",
+          "peft": "0.21.0"
+        }
+      },
+      "summary_sha256": "d8f0f1598ef14ad4821bdaa6228c9820e9bb60941465aad66cd3bf6e88404063"
+    },
+    "43": {
+      "fingerprint": "e973fe182c7ace1034088b80712b742878444d6272791fd362b2e38e1928a0ba",
+      "config": {
+        "protocol": "Simulator-Verified 4-Gen x 4-Arm Deconfounded MuJoCo RSI + Codex L4 Fixed-Draft & Fixed-Student",
+        "script_sha256": "33352015be7a5923642014db735cc16aa6d589dba38f71e446c42b5afded2c76",
+        "model_config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+        "seed": 43,
+        "max_select": 48,
+        "max_new_tokens": 160,
+        "lr": 2e-05,
+        "beta_kl": 0.05,
+        "dataset_shas": {
+          "test120": "77228bdcca0936bed51b3eb01e2ea412bfe19598bd8441b55f1fc22acfc6b4ac",
+          "fixeddraft80": "415416de6171441921eecc38b7a13b3a4279861c3aa7d2a70c4ab8b67eb1f7b9",
+          "xfertrain80": "0c7763ba9eab31379838f8ee10dcba5f8899f72d138569ba366bffc246a6785d",
+          "gens": [
+            "93b88eec86acdc9f01403934ebaa22ac4a3088a5f71dbfa4423d82d89424ad82",
+            "6c362dee342ff8c842032a51361dcd051e7246aa93ad26419559a38602523639",
+            "02aa0d65e3b6d86d2af5be84c16a4f5805fe4a0e700ff2e990dab52f5c4ea7a9",
+            "5a54d9274584814ada3ff19b871f5f4473411489bbf1c7d72253ee3a768b5603"
+          ]
+        },
+        "versions": {
+          "torch": "2.7.1+cu128",
+          "transformers": "5.17.0",
+          "peft": "0.21.0"
+        }
+      },
+      "summary_sha256": "6671839bdfeb923431d6268ebabdf91f4a987cda9461abaa657c7d13edb4bcd8"
+    }
+  },
+  "datasets": {
+    "splits": {
+      "test120_s91000.npz": {
+        "seed": 91000,
+        "total": 120,
+        "class_counts": {
+          "A": 30,
+          "B": 30,
+          "C": 30,
+          "D": 30
+        },
+        "subtype_counts": {
+          "A": 30,
+          "B": 30,
+          "C": 30,
+          "D_blk": 15,
+          "D_clean": 15
+        },
+        "npz_sha256": "77228bdcca0936bed51b3eb01e2ea412bfe19598bd8441b55f1fc22acfc6b4ac",
+        "meta_sha256": "391b92d31ab4b213bf987f327ad6fc394d297e12c5c8984c53874fa216255d6f"
+      },
+      "fixeddraft80_s92000.npz": {
+        "seed": 92000,
+        "total": 80,
+        "class_counts": {
+          "A": 20,
+          "B": 20,
+          "C": 20,
+          "D": 20
+        },
+        "subtype_counts": {
+          "A": 20,
+          "B": 20,
+          "C": 20,
+          "D_blk": 10,
+          "D_clean": 10
+        },
+        "npz_sha256": "415416de6171441921eecc38b7a13b3a4279861c3aa7d2a70c4ab8b67eb1f7b9",
+        "meta_sha256": "36b6019937a40f9727bd4c412e437d9ff92300b354aadb4504a8174bb59055e9"
+      },
+      "xfertrain80_s93000.npz": {
+        "seed": 93000,
+        "total": 80,
+        "class_counts": {
+          "A": 20,
+          "B": 20,
+          "C": 20,
+          "D": 20
+        },
+        "subtype_counts": {
+          "A": 20,
+          "B": 20,
+          "C": 20,
+          "D_blk": 10,
+          "D_clean": 10
+        },
+        "npz_sha256": "0c7763ba9eab31379838f8ee10dcba5f8899f72d138569ba366bffc246a6785d",
+        "meta_sha256": "a68299998fe6ea882c4780d66d59f9027a0d2a8764aeb2099106f0c837761359"
+      },
+      "train_s42_g0.npz": {
+        "seed": 11042,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "4e941f61823b8f8f24bd16171fc04dc495109d30ea86f152aab6d68944c2872c",
+        "meta_sha256": "8e68f24f0a17a60283341517b95c716b6edaa9a0d5d9a512e899fbd6ca51158d"
+      },
+      "train_s42_g1.npz": {
+        "seed": 12042,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "fa47c8bda6e150ab5493c894d26feeb03ea4a0d4eeaa9b983cb655b0f66c0fc4",
+        "meta_sha256": "e16570e0d52880c063f766a755d87e88b5b4f1aed59bb295013241dca0e5a718"
+      },
+      "train_s42_g2.npz": {
+        "seed": 13042,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "65c2663bd89dd2a233f3c6e206010cb6641c3f842a22c68cd8308222cf469bfd",
+        "meta_sha256": "84752c25d9119903746272b27554da0acc4c04fdaf7d92c8ca0a4924681f5599"
+      },
+      "train_s42_g3.npz": {
+        "seed": 14042,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "1bcf82311b58dc791514413676f4383af4c182f4189ee6b25d36b781857ca8ad",
+        "meta_sha256": "a1574d5f44fd87e5afa4cafe860ec914c3811139a22b0e34a610c4055dda748f"
+      },
+      "train_s43_g0.npz": {
+        "seed": 11043,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "93b88eec86acdc9f01403934ebaa22ac4a3088a5f71dbfa4423d82d89424ad82",
+        "meta_sha256": "d380757c4097f07a25af961accd40b7ac758f949391b68b829220b43a8025ba4"
+      },
+      "train_s43_g1.npz": {
+        "seed": 12043,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "6c362dee342ff8c842032a51361dcd051e7246aa93ad26419559a38602523639",
+        "meta_sha256": "d2be0ea8bac68c829df61ae01e3f692ba1e69c82956f9b3dc9f1d6a96c5d97af"
+      },
+      "train_s43_g2.npz": {
+        "seed": 13043,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "02aa0d65e3b6d86d2af5be84c16a4f5805fe4a0e700ff2e990dab52f5c4ea7a9",
+        "meta_sha256": "b5d116f863057746da80f2083c9a1cc55892815de3304859a8e6bdebee1930e7"
+      },
+      "train_s43_g3.npz": {
+        "seed": 14043,
+        "total": 96,
+        "class_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D": 24
+        },
+        "subtype_counts": {
+          "A": 24,
+          "B": 24,
+          "C": 24,
+          "D_blk": 12,
+          "D_clean": 12
+        },
+        "npz_sha256": "5a54d9274584814ada3ff19b871f5f4473411489bbf1c7d72253ee3a768b5603",
+        "meta_sha256": "8d48d18b42ab070746e4dba27b5476e7014cae5eeec02866279f9227f24fffb4"
+      }
+    },
+    "total_unique_scenes": 1048
+  },
+  "private_capture_sha256": "cf33ed5e9d2c71050c977a089a8dbbf0d3bbe93d52162b5cfce823ed30b821a7",
+  "original_audit_sha256": {
+    "audit.py": "9320c28238f8ed3e0c536b18d5e8652bc818007ef7c19cef2bc65a4d16e7b192",
+    "static_check.py": "b77d7ce407921de4d1e65880a6080d1546afdfc1abc01651560359d8e576278c"
+  }
+}
