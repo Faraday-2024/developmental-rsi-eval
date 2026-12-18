@@ -3,6 +3,7 @@ import tempfile
 import gzip
 import json
 import pytest
+from functools import partial
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -62,15 +63,39 @@ def test_sanitize_rule_blocks_leakage_and_matches_length():
     assert len(raw) == len(pb)
 
 
-def test_prepare_tasks_disjoint():
-    data = prepare_tasks(stage1_size=10, stage2_size=15)
+@pytest.fixture
+def mock_corpus(tmp_path, monkeypatch):
+    """Keep mock runs independent of the training server and its private cache."""
+    from experience_playbook import dataset, experiment
+
+    archive = tmp_path / "fixture.jsonl.gz"
+    with gzip.open(archive, "wt", encoding="utf-8") as stream:
+        for i in range(25):
+            name = f"offset_{i}"
+            task = {
+                "task_id": f"Fixture/{i}", "entry_point": name,
+                "prompt": f"def {name}(x):\n",
+                "canonical_solution": f"    return x + {i + 1}\n",
+                "base_input": [[0], [1]], "plus_input": [[-1], [10]], "atol": 0.0,
+            }
+            stream.write(json.dumps(task) + "\n")
+
+    prepare = partial(prepare_tasks, archive, tmp_path / "cache.json")
+    # The mock solver reads the same reference functions as the task builder.
+    monkeypatch.setattr(dataset, "DEFAULT_ARCHIVE", archive)
+    monkeypatch.setattr(experiment, "prepare_tasks", prepare)
+    return prepare
+
+
+def test_prepare_tasks_disjoint(mock_corpus):
+    data = mock_corpus(stage1_size=10, stage2_size=15)
     s1 = set(data["splits"]["stage1"])
     s2 = set(data["splits"]["stage2"])
     assert len(s1) == 10 and len(s2) == 15
     assert s1.isdisjoint(s2)
 
 
-def test_end_to_end_mock_dry_run():
+def test_end_to_end_mock_dry_run(mock_corpus):
     with tempfile.TemporaryDirectory() as tmp:
         args = SimpleNamespace(
             mode="smoke",
@@ -149,7 +174,7 @@ def test_unpaired_or_duplicate_tasks_rejected():
                           "b": [{"task_id": "a"}]})
 
 
-def test_failed_request_is_preserved_without_retry(tmp_path, monkeypatch):
+def test_failed_request_is_preserved_without_retry(tmp_path, monkeypatch, mock_corpus):
     from experience_playbook.backend import MockBackend
     def fail(*args, **kwargs):
         raise RuntimeError("injected backend failure")
