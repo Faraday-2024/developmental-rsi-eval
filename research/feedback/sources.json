@@ -1,0 +1,23 @@
+{
+  "predictions_sha256": "320110e56de1db9be140fa4e8454e5de489b4b6845ecb3683ea0c9b4b2a12702",
+  "source_sha256": {
+    "data/eval_blind_unseen.jsonl": "1d5c43637fc320890dcd482844410cc6101777a6dc00a62ad11ac7dcf76a2297",
+    "data/eval_dev_unseen.jsonl": "3d1e03cbc57db7f9df19effe15f2e6d1420ceb95d14fb0d429f5319c0161814f",
+    "data/train_clean_nohist.jsonl": "c38fe1b63c94f35151b3005c83c82691d255e7c06bce0a8064228ede51c91c2c",
+    "data/train_feedback.jsonl": "3bde0f726b4885bf463094af1a4384941529cb7360182f72f3af081095696dbc",
+    "data/train_shuffled.jsonl": "504d5fe536945f5ae1ef73fc4140b90136fe2f54d7af519999e8dbd7be9359f5",
+    "outputs/preds_Base_s0.json": "0352494ce0071db24b063b22347cd1c383600a624db6edd5562982fdda9b36a5",
+    "outputs/preds_Clean_NoHist_s42.json": "d3cad07c44aad4a4e0ecfe525a5ddb805c4d9540c6fda66a20b94b3beea33a54",
+    "outputs/preds_Clean_NoHist_s43.json": "aa080aa6fd7b6fd8c339ec5ba4c19d830a02e3eb9e8d51ad7a6242161de28568",
+    "outputs/preds_Clean_NoHist_s44.json": "231cde10a9853e9eb774d8a9cb24f0fa95a41bdf1ba33edb51a91e3f2b5c5b5a",
+    "outputs/preds_Feedback_ICL_s42.json": "b27bba20390e3633d7f218a9764554fdf9465dcf041a0927b6d22637c00ff3d8",
+    "outputs/preds_Feedback_ICL_s43.json": "ec34d1d8bf59d9de115e7ad898087da96d96701a64237e9b1f868774c95d054b",
+    "outputs/preds_Feedback_ICL_s44.json": "a3daf64a521236fa60865c3d3db9ef0d2cfa1722ca402f510da858b5f065c978",
+    "outputs/preds_Shuffled_Hist_s42.json": "5dfd06dde82ac98b33fd0c14d7b8990fb30c71cc70d2dbf6e1562bd4d3f826d8",
+    "outputs/preds_Shuffled_Hist_s43.json": "a478080ff20857063d69729a0fb9d54ecb2c6b11e033854c3fa17c30c1a0facd",
+    "outputs/preds_Shuffled_Hist_s44.json": "bd84211e42d2bc5e5b7fcf483eefe6655a758afea6791b74aa7c00ec336ad0bc",
+    "PROTOCOL_FROZEN_Q24.md": "4abe5a9b803bd4112fecc91d0dc7628bc62b628e2eb484c3c20fbd181691d758",
+    "q24_train_eval_h100.py": "91eb48879f1a31a4f5dfc177b4ef40dffe4750c8a81c6a251c18257d7a36f966",
+    "q24_world_gen_and_preflight.py": "cc1ac72c79f9130b7f5c268776445d47e668aba3bfbfe7621a6ec2e5037a6e33"
+  }
+}

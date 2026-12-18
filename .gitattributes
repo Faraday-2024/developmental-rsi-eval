@@ -7,3 +7,7 @@ evidence/CPU-AUDIT/exp001-v1/** -text
 # Preserve captured Gemini source bytes, including original newlines/EOF whitespace.
 research/gemini_playbook_snapshot/src/** -text -whitespace
 research/gemini_playbook_snapshot/ORIGINAL_README.md -text -whitespace
+
+*.npz binary
+research/wall_bounce/scores.csv linguist-generated=true
+research/wall_bounce/selection.json linguist-generated=true

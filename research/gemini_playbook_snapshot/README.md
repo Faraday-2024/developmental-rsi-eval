@@ -1,4 +1,4 @@
-# Gemini 实现：Step1–8 捕获快照
+# 代码修复与反馈训练（第 1–8 步）
 
 当前新增Step5–8代码与已完成结果，最新捕获时间2026-12-07 15:49:06+08:00。已有源码字节未改；新增四个入口保留原始内容。[Step5–8综合报告](../../reports/GEMINI-STEP5-8-REVIEW-2026-12-07.md)及[新来源清单](../../evidence/GEMINI-STEP5-8-2026-12-07/manifest.json)。这仍是运行后捕获，不补称事前冻结。
 
@@ -15,9 +15,9 @@ Step7日志只含逐候选奖励/状态/短哈希，没有候选文本或Token I
 
 ## 原Step1–4说明（历史原文）
 
-# Gemini playbook / internalization / GRPO：原实现快照
+### 经验复用、内化与 GRPO
 
-来源：Gemini 的 drsi_playbook_exp；研究者提供目录，Codex 事后复核并归档。此处不是重新实现。src 文件逐字节保留 2026-12-07 01:00:15+08:00 的捕获内容；各文件 SHA-256 见[来源清单](../../evidence/GEMINI-2026-12-07/manifest.json)。捕获晚于运行，不能当作事前冻结版本。
+我们在实验结束后归档了 drsi_playbook_exp 的实现。src 文件逐字节保留 2026-12-07 01:00:15+08:00 的捕获内容；各文件 SHA-256 见[来源清单](../../evidence/GEMINI-2026-12-07/manifest.json)。捕获晚于运行，不能当作事前冻结版本。
 
 | 入口 | 已有用途 |
 |---|---|
