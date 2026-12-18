@@ -74,7 +74,7 @@ def mock_corpus(tmp_path, monkeypatch):
             name = f"offset_{i}"
             task = {
                 "task_id": f"Fixture/{i}", "entry_point": name,
-                "prompt": f"def {name}(x):\n",
+                "prompt": f'def {name}(x):\n    """Add {i + 1} to x."""\n',
                 "canonical_solution": f"    return x + {i + 1}\n",
                 "base_input": [[0], [1]], "plus_input": [[-1], [10]], "atol": 0.0,
             }
